@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slop on the Menu — PSY1120 UX/HCI Case Study</title>
-  <meta name="description" content="A UX/HCI case study on AI-generated imagery in hospitality and food advertising: what it does to trust, and what to design about it. PSY1120 Psychology of User Experience portfolio.">
+  <title>Slop on the Menu: PSY1120 UX/HCI case study</title>
+  <meta name="description" content="A UX/HCI case study on AI-generated imagery in hospitality and food advertising. PSY1120 Psychology of User Experience portfolio.">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#0E1A1F">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
@@ -40,20 +40,16 @@
   <main id="main" tabindex="-1">
 
     <!-- ================================================================
-         Hero: title band, intro video, specimen strip, stat row
+         Hero: title band, intro video, prose, specimen analysis
          ================================================================ -->
     <section class="hero" aria-labelledby="project-title">
       <div class="hero__band">
         <div class="container">
-          <p class="hero__meta">
-            <span>PSY1120</span>
-            <span>Psychology of User Experience portfolio</span>
-            <span>UX / HCI case study</span>
-            <span><time datetime="2026-11">November 2026</time></span>
-          </p>
-          <h1 id="project-title" class="hero__title"><span class="hero__slop">Slop</span> on the Menu</h1>
+          <p class="hero__meta"><span data-editable>PSY1120</span><span data-editable>Psychology of User Experience portfolio</span></p>
+          <h1 id="project-title" class="hero__title" data-editable><span class="hero__slop">Slop</span> on the Menu</h1>
           <div class="hero__sub">
-            <p class="hero__lede">[One line on what this is: AI-generated imagery in hospitality and food advertising, what it does to the people who have to trust it, and what a designer can do about it.]</p>
+            <!-- EDIT: hero / subtitle -->
+            <p class="hero__lede" data-editable>[Write here: subtitle line]</p>
             <a class="hero__jump" href="#overview">Start reading <span aria-hidden="true">↓</span></a>
           </div>
         </div>
@@ -61,73 +57,90 @@
 
       <div class="hero__after">
         <div class="container">
-          <figure class="figure hero__video">
+          <div class="hero__video">
             <div class="media media--video" style="--ratio: 16 / 9" data-placeholder="Intro video · videos/intro.mp4 · 16:9">
               <video controls preload="metadata" playsinline poster="images/intro-poster.jpg">
                 <source src="videos/intro.mp4" type="video/mp4">
                 <track kind="captions" src="videos/intro.vtt" srclang="en" label="English" default>
-                <p>[Fallback for browsers that cannot play video: a one-line summary of the intro and a link to watch it elsewhere.]</p>
+                <p>Your browser cannot play this video.</p>
               </video>
             </div>
-            <figcaption><span class="figure__num"></span>[What the intro video shows, how long it runs, and what the viewer should take from it.]</figcaption>
+            <!-- Transcript box: hidden while empty. Paste <p> paragraphs
+                 inside .transcript__body and it appears. -->
             <details class="transcript">
               <summary>Transcript</summary>
-              <div class="transcript__body">
-                <p>[Full transcript of the intro video, including any on-screen text that is not spoken.]</p>
-              </div>
+              <div class="transcript__body"><!-- TRANSCRIPT: intro video --></div>
             </details>
-          </figure>
-
-          <div class="specimens" aria-labelledby="specimens-title">
-            <div class="specimens__head">
-              <h2 id="specimens-title" class="kicker">Specimens from the specimen analysis</h2>
-              <p class="meta">Tags say only what the evidence shows: a disclosure label, a marker score, or a known source. Venues are anonymised.</p>
-            </div>
-            <ul class="specimens__strip">
-              <li class="specimen">
-                <div class="media" style="--ratio: 4 / 5" data-placeholder="images/specimen-01.jpg">
-                  <img src="images/specimen-01.jpg" alt="[Describe the image: the dish, the platform, and the label or markers visible. Do not call it AI-generated unless a label or source says so.]">
-                </div>
-                <p class="specimen__tag"><span class="chip chip--brite">Labelled AI</span></p>
-                <p class="specimen__src meta">[Platform · Venue A] · [date captured]</p>
-              </li>
-              <li class="specimen">
-                <div class="media" style="--ratio: 4 / 5" data-placeholder="images/specimen-02.jpg">
-                  <img src="images/specimen-02.jpg" alt="[Describe the image and the markers you coded in it.]">
-                </div>
-                <p class="specimen__tag"><span class="chip">Unlabelled · marker score [n]/8</span></p>
-                <p class="specimen__src meta">[Platform · Venue B] · [date captured]</p>
-              </li>
-              <li class="specimen">
-                <div class="media" style="--ratio: 4 / 5" data-placeholder="images/specimen-03.jpg">
-                  <img src="images/specimen-03.jpg" alt="[Describe the image and the markers you coded in it.]">
-                </div>
-                <p class="specimen__tag"><span class="chip">Unlabelled · marker score [n]/8</span></p>
-                <p class="specimen__src meta">[Independent · Venue C] · [date captured]</p>
-              </li>
-              <li class="specimen">
-                <div class="media" style="--ratio: 4 / 5" data-placeholder="images/specimen-04.jpg">
-                  <img src="images/specimen-04.jpg" alt="[Describe the image and how its source is known to be a photograph.]">
-                </div>
-                <p class="specimen__tag"><span class="chip chip--line">Photographed (source known)</span></p>
-                <p class="specimen__src meta">[Independent · Venue D] · [date captured]</p>
-              </li>
-              <li class="specimen">
-                <div class="media" style="--ratio: 4 / 5" data-placeholder="images/specimen-05.jpg">
-                  <img src="images/specimen-05.jpg" alt="[Describe the image and the markers you coded in it.]">
-                </div>
-                <p class="specimen__tag"><span class="chip">Unlabelled · marker score [n]/8</span></p>
-                <p class="specimen__src meta">[Platform · Venue E] · [date captured]</p>
-              </li>
-            </ul>
           </div>
 
-          <dl class="stats">
-            <div class="stat"><dt>Specimens analysed</dt><dd>[N]</dd></div>
-            <div class="stat"><dt>Interview participants</dt><dd>2</dd></div>
-            <div class="stat stat--text"><dt>Headline finding</dt><dd>[Headline finding]</dd></div>
-            <div class="stat"><dt>Design iterations</dt><dd>[N]</dd></div>
-          </dl>
+          <div class="prose hero__prose">
+            <!-- EDIT: hero / under video 1 -->
+            <p data-editable>[Write here: under the video, paragraph 1]</p>
+            <!-- EDIT: hero / under video 2 -->
+            <p data-editable>[Write here: under the video, paragraph 2]</p>
+          </div>
+
+          <div class="specimens">
+            <!-- EDIT: specimen heading. To switch, change the text to "Proposed specimen analysis". -->
+            <h2 id="specimens-title" class="specimens__title" data-editable>Specimen analysis</h2>
+            <!-- Tags: "Labelled AI" only with a disclosure label, "Unlabelled, [n]/8"
+                 with a marker score, "Photographed" only with a known source. -->
+            <ul class="specimens__grid" aria-labelledby="specimens-title">
+              <li class="specimen">
+                <div class="media media--square" data-placeholder="images/specimen-01.jpg">
+                  <img src="images/specimen-01.jpg" alt="[Write here: alt text, specimen A]">
+                </div>
+                <p class="specimen__cap" data-editable>Specimen A: [source type], [date]</p>
+                <p class="specimen__tag"><span class="chip chip--brite" data-editable>Labelled AI</span></p>
+              </li>
+              <li class="specimen">
+                <div class="media media--square" data-placeholder="images/specimen-02.jpg">
+                  <img src="images/specimen-02.jpg" alt="[Write here: alt text, specimen B]">
+                </div>
+                <p class="specimen__cap" data-editable>Specimen B: [source type], [date]</p>
+                <p class="specimen__tag"><span class="chip" data-editable>Unlabelled, [n]/8</span></p>
+              </li>
+              <li class="specimen">
+                <div class="media media--square" data-placeholder="images/specimen-03.jpg">
+                  <img src="images/specimen-03.jpg" alt="[Write here: alt text, specimen C]">
+                </div>
+                <p class="specimen__cap" data-editable>Specimen C: [source type], [date]</p>
+                <p class="specimen__tag"><span class="chip" data-editable>Unlabelled, [n]/8</span></p>
+              </li>
+              <li class="specimen">
+                <div class="media media--square" data-placeholder="images/specimen-04.jpg">
+                  <img src="images/specimen-04.jpg" alt="[Write here: alt text, specimen D]">
+                </div>
+                <p class="specimen__cap" data-editable>Specimen D: [source type], [date]</p>
+                <p class="specimen__tag"><span class="chip chip--line" data-editable>Photographed</span></p>
+              </li>
+              <li class="specimen">
+                <div class="media media--square" data-placeholder="images/specimen-05.jpg">
+                  <img src="images/specimen-05.jpg" alt="[Write here: alt text, specimen E]">
+                </div>
+                <p class="specimen__cap" data-editable>Specimen E: [source type], [date]</p>
+                <p class="specimen__tag"><span class="chip" data-editable>Unlabelled, [n]/8</span></p>
+              </li>
+              <li class="specimen">
+                <div class="media media--square" data-placeholder="images/specimen-06.jpg">
+                  <img src="images/specimen-06.jpg" alt="[Write here: alt text, specimen F]">
+                </div>
+                <p class="specimen__cap" data-editable>Specimen F: [source type], [date]</p>
+                <p class="specimen__tag"><span class="chip" data-editable>Unlabelled, [n]/8</span></p>
+              </li>
+            </ul>
+
+            <div class="prose specimens__text">
+              <h3 data-editable>What a specimen analysis is</h3>
+              <!-- EDIT: specimen analysis / what it is 1 -->
+              <p data-editable>[Write here: what a specimen analysis is, paragraph 1]</p>
+              <!-- EDIT: specimen analysis / what it is 2 -->
+              <p data-editable>[Write here: what a specimen analysis is, paragraph 2]</p>
+              <h3 data-editable>How it was done</h3>
+              <!-- EDIT: specimen analysis / how it was done -->
+              <p data-editable>[Write here: how the specimen analysis was done]</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -139,199 +152,169 @@
       <div class="container section__grid">
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">01</span>
-          <p class="kicker">Overview</p>
-          <h2 id="overview-title">The problem on the plate</h2>
-          <p class="section__lede">[One sentence: what this section sets up.]</p>
+          <p class="kicker" data-editable>Overview</p>
+          <h2 id="overview-title" data-editable>The problem on the plate</h2>
         </aside>
 
         <div class="section__body">
-          <!-- Route map: one chip per section so a marker can find each
-               assessment ingredient in seconds. -->
-          <nav class="route" aria-labelledby="route-title">
-            <p id="route-title" class="kicker">Route map</p>
-            <ol class="route__list">
-              <li><a class="route__item" href="#overview"><span class="route__num">01</span><span class="route__name">Overview</span><span class="route__what">Problem statement, research questions, who this is for</span></a></li>
-              <li><a class="route__item" href="#evidence"><span class="route__num">02</span><span class="route__name">Evidence</span><span class="route__what">Psychological theory, taught UX laws, the Just Eat conveyor</span></a></li>
-              <li><a class="route__item" href="#methods"><span class="route__num">03</span><span class="route__name">Methods</span><span class="route__what">Three research strands, the 0–8 coding scheme, validity</span></a></li>
-              <li><a class="route__item" href="#findings"><span class="route__num">04</span><span class="route__name">Findings</span><span class="route__what">Specimen table, the classmate talk, key insights, limits</span></a></li>
-              <li><a class="route__item" href="#design"><span class="route__num">05</span><span class="route__name">Design</span><span class="route__what">Personas, maps, wireframes, iteration, evaluation, Spot the slop</span></a></li>
-              <li><a class="route__item" href="#reflection"><span class="route__num">06</span><span class="route__name">Reflection</span><span class="route__what">Design tensions, participation, ethics and consent</span></a></li>
-            </ol>
-            <p class="meta">References and the generative AI audit are at the end, under <a href="#references">References</a> and <a href="#appendix">Appendix</a>.</p>
-          </nav>
-
+          <h3 data-editable>Context</h3>
           <div class="prose">
-            <h3>Context</h3>
-            <p>[Two or three sentences on the rise of AI-generated imagery in advertising and why hospitality and food is the worked case. What "slop" means here, and why it matters to the people who see it.]</p>
-            <h3>The design challenge</h3>
-            <p>[What you were asked to do, or set yourself. Who the stakeholder is, what the brief was, and what constraints you worked within.]</p>
+            <!-- EDIT: overview / context 1 -->
+            <p data-editable>[Write here: context, paragraph 1]</p>
+            <!-- EDIT: overview / context 2 -->
+            <p data-editable>[Write here: context, paragraph 2]</p>
+          </div>
+
+          <h3 data-editable>The design challenge</h3>
+          <div class="prose">
+            <!-- EDIT: overview / design challenge 1 -->
+            <p data-editable>[Write here: design challenge, paragraph 1]</p>
+            <!-- EDIT: overview / design challenge 2 -->
+            <p data-editable>[Write here: design challenge, paragraph 2]</p>
           </div>
 
           <div class="statement">
-            <p class="kicker">Problem statement</p>
-            <p class="statement__text">[One or two sentences, e.g. "Diners who choose a venue from its imagery need to know what is real, because …"]</p>
+            <p class="kicker" data-editable>Problem statement</p>
+            <!-- EDIT: overview / problem statement -->
+            <p class="statement__text" data-editable>[Write here: problem statement]</p>
           </div>
 
-          <div class="rqs">
-            <p class="kicker">Research questions</p>
-            <ol class="rqs__list">
-              <li class="rq">
-                <span class="rq__id">RQ1</span>
-                <p class="rq__text">[What do AI-generated food images in hospitality listings look like, and how often are they labelled?]</p>
-                <p class="rq__where">Strand 1 · Specimen analysis</p>
-              </li>
-              <li class="rq">
-                <span class="rq__id">RQ2</span>
-                <p class="rq__text">[How do viewers describe their reaction when they suspect or learn an image is AI-generated?]</p>
-                <p class="rq__where">Strand 2 · Paired audio talk</p>
-              </li>
-              <li class="rq">
-                <span class="rq__id">RQ3</span>
-                <p class="rq__text">[What design response protects diner trust?]</p>
-                <p class="rq__where">Design outputs · Strand 3 protocol</p>
-              </li>
+          <h3 data-editable>Who this is for</h3>
+          <div class="who">
+            <article class="who__row">
+              <p class="kicker" data-editable>Primary user</p>
+              <h4 class="who__title" data-editable>[Write here: primary user group]</h4>
+              <!-- EDIT: overview / primary user -->
+              <p data-editable>[Write here: primary user, paragraph]</p>
+            </article>
+            <article class="who__row">
+              <p class="kicker" data-editable>Secondary user</p>
+              <h4 class="who__title" data-editable>[Write here: secondary user group]</h4>
+              <!-- EDIT: overview / secondary user -->
+              <p data-editable>[Write here: secondary user, paragraph]</p>
+            </article>
+            <article class="who__row">
+              <p class="kicker" data-editable>Stakeholder</p>
+              <h4 class="who__title" data-editable>[Write here: stakeholder]</h4>
+              <!-- EDIT: overview / stakeholder -->
+              <p data-editable>[Write here: stakeholder, paragraph]</p>
+            </article>
+          </div>
+
+          <h3 id="route-title" data-editable>Route map</h3>
+          <div class="prose">
+            <!-- EDIT: overview / route map, how to read the site -->
+            <p data-editable>[Write here: how to read the site]</p>
+          </div>
+          <nav class="route" aria-labelledby="route-title">
+            <ol class="route__list">
+              <li><a class="route__item" href="#overview"><span class="route__num">01</span><span class="route__name" data-editable>Overview</span><span class="route__what" data-editable>Context, the design challenge, the problem statement, who this is for and the research questions.</span></a></li>
+              <li><a class="route__item" href="#evidence"><span class="route__num">02</span><span class="route__name" data-editable>Evidence</span><span class="route__what" data-editable>The psychological theory and UX / HCI literature behind the questions, the framework, and the Just Eat conveyor.</span></a></li>
+              <li><a class="route__item" href="#methods"><span class="route__num">03</span><span class="route__name" data-editable>Methods</span><span class="route__what" data-editable>The specimen analysis and its coding scheme, the classmate recording, the stakeholder review, and the limits of the approach.</span></a></li>
+              <li><a class="route__item" href="#findings"><span class="route__num">04</span><span class="route__name" data-editable>Findings</span><span class="route__what" data-editable>The specimen table, quotes from classmates and the reviewer, three key insights, and what the evidence can and cannot show.</span></a></li>
+              <li><a class="route__item" href="#design"><span class="route__num">05</span><span class="route__name" data-editable>Design</span><span class="route__what" data-editable>Personas, the empathy map, journey maps, wireframes in two versions, the stakeholder evaluation, and Spot the slop.</span></a></li>
+              <li><a class="route__item" href="#reflection"><span class="route__num">06</span><span class="route__name" data-editable>Reflection</span><span class="route__what" data-editable>Reflection, ethics, and the wider ethics of the topic.</span></a></li>
+              <li><a class="route__item" href="#references"><span class="route__num">07</span><span class="route__name" data-editable>References</span><span class="route__what" data-editable>Every source cited on the page, in APA 7th style.</span></a></li>
+              <li><a class="route__item" href="#appendix"><span class="route__num">08</span><span class="route__name" data-editable>Appendix</span><span class="route__what" data-editable>The generative AI audit and the sources of every screenshot.</span></a></li>
             </ol>
+          </nav>
+          <div class="prose">
+            <!-- EDIT: overview / route map, how the sections build -->
+            <p data-editable>[Write here: how the sections build on each other]</p>
           </div>
 
-          <h3>Who this is for</h3>
-          <div class="cards">
-            <article class="card">
-              <p class="kicker">Primary user</p>
-              <h4>[User group]</h4>
-              <p>[One or two lines: who they are and what they are trying to do.]</p>
-            </article>
-            <article class="card">
-              <p class="kicker">Secondary user</p>
-              <h4>[User group]</h4>
-              <p>[One or two lines.]</p>
-            </article>
-            <article class="card">
-              <p class="kicker">Stakeholder</p>
-              <h4>[e.g. The venue, the platform]</h4>
-              <p>[Affected but not a user. One or two lines on what they stand to gain or lose.]</p>
-            </article>
-          </div>
+          <h3 data-editable>Research questions</h3>
+          <ol class="rqs">
+            <li class="rq"><span class="rq__id">RQ1</span><p class="rq__text" data-editable>[Write here: research question 1]</p></li>
+            <li class="rq"><span class="rq__id">RQ2</span><p class="rq__text" data-editable>[Write here: research question 2]</p></li>
+            <li class="rq"><span class="rq__id">RQ3</span><p class="rq__text" data-editable>[Write here: research question 3]</p></li>
+          </ol>
         </div>
       </div>
     </section>
 
     <!-- ================================================================
          02 Evidence base
-         In-text citations are APA 7th author–date. Each one links to its
+         In-text citations are APA 7th author-date. Each one links to its
          entry in References by id, e.g. href="#ref-califano-spence-2024".
          ================================================================ -->
     <section id="evidence" class="section" aria-labelledby="evidence-title">
       <div class="container section__grid">
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">02</span>
-          <p class="kicker">Evidence base</p>
-          <h2 id="evidence-title">What we already know</h2>
-          <p class="section__lede">[One sentence: the theory and literature that framed the research questions.]</p>
+          <p class="kicker" data-editable>Evidence base</p>
+          <h2 id="evidence-title" data-editable>What we already know</h2>
         </aside>
 
         <div class="section__body">
           <div class="prose">
-            <p>[Framing paragraph: what the evidence base covers and how it shaped the research questions.]</p>
+            <!-- EDIT: evidence / framing 1 -->
+            <p data-editable>[Write here: framing, paragraph 1]</p>
+            <!-- EDIT: evidence / framing 2 -->
+            <p data-editable>[Write here: framing, paragraph 2]</p>
           </div>
 
-          <h3>Psychological theory</h3>
-          <div class="cards cards--2">
+          <h3 data-editable>Psychological theory</h3>
+          <div class="cards">
             <article class="card">
-              <p class="kicker">Theory</p>
-              <h4>[e.g. Processing fluency]</h4>
-              <p>[One or two lines on what it predicts about smooth, too-perfect imagery.] <a class="cite" href="#ref-todo-theory-1">([Author], [Year])</a></p>
+              <p class="kicker" data-editable>Theory</p>
+              <h4 data-editable>Processing fluency</h4>
+              <!-- EDIT: evidence / theory card 1 -->
+              <p data-editable>[Write here: processing fluency card] <a class="cite" href="#ref-todo-theory-1">([Author], [Year])</a></p>
             </article>
             <article class="card">
-              <p class="kicker">Theory</p>
-              <h4>[e.g. Expectation–disconfirmation]</h4>
-              <p>[What happens when the plate that arrives does not match the plate that was promised.] <a class="cite" href="#ref-todo-theory-2">([Author], [Year])</a></p>
+              <p class="kicker" data-editable>Theory</p>
+              <h4 data-editable>Expectation–disconfirmation</h4>
+              <!-- EDIT: evidence / theory card 2 -->
+              <p data-editable>[Write here: expectations card] <a class="cite" href="#ref-todo-theory-2">([Author], [Year])</a></p>
             </article>
             <article class="card">
-              <p class="kicker">Theory</p>
-              <h4>[e.g. The uncanny valley]</h4>
-              <p>[Why almost-right is worse than clearly wrong.] <a class="cite" href="#ref-todo-theory-3">([Author], [Year])</a></p>
-            </article>
-            <article class="card">
-              <p class="kicker">Taught law</p>
-              <h4>Aesthetic–Usability Effect, and its boundary condition</h4>
-              <p>[What the law predicts: attractive designs are judged easier to use and more trustworthy. Then the boundary: the effect only holds while the viewer believes the image is authentic.] <a class="cite" href="#ref-todo-aesthetic-usability">([Author], [Year])</a></p>
+              <p class="kicker" data-editable>Theory</p>
+              <h4 data-editable>The uncanny valley</h4>
+              <!-- EDIT: evidence / theory card 3 -->
+              <p data-editable>[Write here: uncanny valley card] <a class="cite" href="#ref-todo-theory-3">([Author], [Year])</a></p>
             </article>
           </div>
 
-          <h3>UX / HCI literature</h3>
+          <h3 data-editable>UX / HCI: [Word]</h3>
           <div class="prose">
-            <p>[Trust and credibility of interface imagery, visual deception, and disclosure and labelling of synthetic food imagery <a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a>.]</p>
-            <p>[What the literature leaves open: the gap this case study addresses.]</p>
+            <!-- EDIT: evidence / UX HCI 1 -->
+            <p data-editable>[Write here: UX / HCI, paragraph 1] <a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a></p>
+            <!-- EDIT: evidence / UX HCI 2 -->
+            <p data-editable>[Write here: UX / HCI, paragraph 2]</p>
+            <!-- EDIT: evidence / UX HCI 3 -->
+            <p data-editable>[Write here: UX / HCI, paragraph 3]</p>
           </div>
 
           <figure class="figure">
-            <div class="media" style="--ratio: 16 / 10" data-placeholder="images/framework.png">
-              <img src="images/framework.png" alt="[Describe the diagram: what each box is and how the arrows connect theory to the three research strands.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Conceptual framework linking the theory above to the three research strands. Say what it shows and what follows from it.]</figcaption>
+            <a class="media figure__link" href="images/fig-01-framework.png" target="_blank" rel="noopener" data-placeholder="images/fig-01-framework.png">
+              <img src="images/fig-01-framework.png" alt="[Write here: alt text, framework figure]">
+              <span class="sr-only">(opens full size in a new tab)</span>
+            </a>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: framework figure caption]</span></figcaption>
           </figure>
 
-          <div class="table-wrap" role="region" aria-labelledby="principles-caption" tabindex="0">
-            <table class="table table--wide">
-              <caption id="principles-caption"><span class="table__num"></span>Taught UX principles tested against this case. The last column says whether each principle holds when the image on the menu may not be real. Principles as taught in the module <a class="cite" href="#ref-todo-laws">([Author], [Year])</a>.</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Taught principle</th>
-                  <th scope="col">Where it appears in this case</th>
-                  <th scope="col">Holds or breaks</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Interaction model <span class="table__sub">goal, perceive, interpret, act, feedback, evaluate</span></th>
-                  <td>[Where it appears in this case]</td>
-                  <td><span class="chip">Breaks</span> at "interpret" and "evaluate"</td>
-                </tr>
-                <tr>
-                  <th scope="row">Aesthetic–Usability Effect</th>
-                  <td>[Where it appears in this case]</td>
-                  <td><span class="chip chip--line">Holds, conditionally</span> only if the viewer believes the image is authentic (boundary condition)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Von Restorff effect</th>
-                  <td>[Where it appears in this case]</td>
-                  <td><span class="chip">Breaks</span> the distinctive glossy image stands out as "off"</td>
-                </tr>
-                <tr>
-                  <th scope="row">Jakob's law</th>
-                  <td>[Where it appears in this case]</td>
-                  <td><span class="chip">Breaks</span> diners expect a menu photo to depict the dish</td>
-                </tr>
-                <tr>
-                  <th scope="row">Tesler's law <span class="table__sub">conservation of complexity</span></th>
-                  <td>[Where it appears in this case]</td>
-                  <td>Complexity is moved onto the diner, who has to detect fakes</td>
-                </tr>
-                <tr>
-                  <th scope="row">Hick's law</th>
-                  <td>[Where it appears in this case]</td>
-                  <td>[Holds or breaks. This row may be cut.]</td>
-                </tr>
-                <tr>
-                  <th scope="row">Norman: cognition and emotion <a class="cite" href="#ref-todo-norman">([Norman], [Year])</a></th>
-                  <td>[Where it appears in this case]</td>
-                  <td>Emotion assigns value to what perception makes sense of</td>
-                </tr>
-                <tr>
-                  <th scope="row">Four threads of experience <span class="table__sub">sensual, emotional, compositional, spatio-temporal</span> <a class="cite" href="#ref-todo-threads">([Author], [Year])</a></th>
-                  <td>[Where it appears in this case]</td>
-                  <td>[Holds or breaks]</td>
-                </tr>
-              </tbody>
-            </table>
+          <h3 data-editable>The principles this case turns on</h3>
+          <div class="prose">
+            <!-- EDIT: evidence / principles 1 -->
+            <p data-editable>[Write here: principles, paragraph 1]</p>
+            <!-- EDIT: evidence / principles 2 -->
+            <p data-editable>[Write here: principles, paragraph 2]</p>
+            <!-- EDIT: evidence / principles 3 -->
+            <p data-editable>[Write here: principles, paragraph 3]</p>
           </div>
 
           <!-- Just Eat conveyor: CSS-only auto-scroll. Pauses on hover, on
                keyboard focus and with the Pause switch. Under reduced motion
-               it becomes a normal sideways-scrolling strip. The second set of
+               it becomes a still, sideways-scrolling strip. The second set of
                cards is a visual duplicate for the seamless loop: keep it
-               aria-hidden with empty alt text, and keep both sets in step. -->
-          <h3>The Just Eat conveyor</h3>
+               aria-hidden with empty alt text, and keep both sets in step
+               (edit mode copies the source lines across for you). -->
+          <h3 data-editable>The Just Eat conveyor</h3>
+          <div class="prose">
+            <!-- EDIT: evidence / conveyor intro -->
+            <p data-editable>[Write here: Just Eat conveyor, paragraph]</p>
+          </div>
           <figure class="figure">
             <div class="conveyor">
               <input type="checkbox" id="conveyor-pause" class="conveyor__toggle">
@@ -339,226 +322,159 @@
               <div class="conveyor__viewport" role="region" aria-label="Just Eat conveyor, image cards" tabindex="0">
                 <ul class="conveyor__track">
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.jpg"><img src="images/conveyor-01.jpg" alt="[Describe the card: dish, how it is styled, any label.]"></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.jpg"><img src="images/conveyor-01.jpg" alt="[Write here: alt text, conveyor card 1]"></div>
+                    <p class="conveyor__src" data-editable>Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.jpg"><img src="images/conveyor-02.jpg" alt="[Describe the card: dish, how it is styled, any label.]"></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.jpg"><img src="images/conveyor-02.jpg" alt="[Write here: alt text, conveyor card 2]"></div>
+                    <p class="conveyor__src" data-editable>Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.jpg"><img src="images/conveyor-03.jpg" alt="[Describe the card: dish, how it is styled, any label.]"></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.jpg"><img src="images/conveyor-03.jpg" alt="[Write here: alt text, conveyor card 3]"></div>
+                    <p class="conveyor__src" data-editable>Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.jpg"><img src="images/conveyor-04.jpg" alt="[Describe the card: dish, how it is styled, any label.]"></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.jpg"><img src="images/conveyor-04.jpg" alt="[Write here: alt text, conveyor card 4]"></div>
+                    <p class="conveyor__src" data-editable>Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.jpg"><img src="images/conveyor-05.jpg" alt="[Describe the card: dish, how it is styled, any label.]"></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.jpg"><img src="images/conveyor-05.jpg" alt="[Write here: alt text, conveyor card 5]"></div>
+                    <p class="conveyor__src" data-editable>Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.jpg"><img src="images/conveyor-06.jpg" alt="[Describe the card: dish, how it is styled, any label.]"></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.jpg"><img src="images/conveyor-06.jpg" alt="[Write here: alt text, conveyor card 6]"></div>
+                    <p class="conveyor__src" data-editable>Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <!-- Duplicate set for the loop (hidden from assistive tech) -->
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
                     <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.jpg"><img src="images/conveyor-01.jpg" alt=""></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <p class="conveyor__src">Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
                     <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.jpg"><img src="images/conveyor-02.jpg" alt=""></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <p class="conveyor__src">Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
                     <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.jpg"><img src="images/conveyor-03.jpg" alt=""></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <p class="conveyor__src">Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
                     <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.jpg"><img src="images/conveyor-04.jpg" alt=""></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <p class="conveyor__src">Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
                     <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.jpg"><img src="images/conveyor-05.jpg" alt=""></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <p class="conveyor__src">Just Eat: [listing, anonymised], [date]</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
                     <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.jpg"><img src="images/conveyor-06.jpg" alt=""></div>
-                    <p class="conveyor__src">Just Eat · [listing or page, anonymised]</p>
-                    <p class="meta">[Date captured]</p>
+                    <p class="conveyor__src">Just Eat: [listing, anonymised], [date]</p>
                   </li>
                 </ul>
               </div>
             </div>
-            <figcaption><span class="figure__num"></span>[What the conveyor is, where it appears on Just Eat, and what follows from seeing these images in motion and in bulk.]</figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: conveyor caption]</span></figcaption>
           </figure>
         </div>
       </div>
     </section>
 
     <!-- ================================================================
-         03 Research & methods
+         03 Research and methods
          ================================================================ -->
     <section id="methods" class="section" aria-labelledby="methods-title">
       <div class="container section__grid">
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">03</span>
-          <p class="kicker">Research &amp; methods</p>
-          <h2 id="methods-title">How I looked</h2>
-          <p class="section__lede">[One sentence: three strands. A specimen analysis of what is out there, a paired talk on how people react, and a detection test designed but not run.]</p>
+          <p class="kicker" data-editable>Research &amp; methods</p>
+          <h2 id="methods-title" data-editable>How I looked</h2>
         </aside>
 
         <div class="section__body">
-          <div class="method-grid method-grid--stack">
-            <article class="method">
-              <span class="method__index" aria-hidden="true">1</span>
-              <p class="kicker">Strand 1</p>
-              <h3 class="method__name">Specimen analysis</h3>
-              <dl class="method__fields">
-                <div><dt>Type</dt><dd>Qualitative case series: a coded visual analysis of a small purposive set of food images.</dd></div>
-                <div><dt>Sample</dt><dd>[N, about 12] food images from large platforms (Just Eat, Uber Eats) and independent venues (Google Business listings), captured [date range]. Venues are anonymised as Venue A, B and so on.</dd></div>
-                <div><dt>Produced</dt><dd>A marker score from 0 to 8 for each image, a record of whether a disclosure label is present, and the "tells" gallery below.</dd></div>
-              </dl>
-              <p class="method__limits"><strong>Limitations</strong> It codes visual markers, not ground truth. No image can be confirmed as AI-generated unless a label or its source says so. As a purposive case series it supports no percentages, averages or claims about how common AI imagery is.</p>
-            </article>
-
-            <article class="method">
-              <span class="method__index" aria-hidden="true">2</span>
-              <p class="kicker">Strand 2</p>
-              <h3 class="method__name">Paired audio talk</h3>
-              <dl class="method__fields">
-                <div><dt>Type</dt><dd>A paired conversation, audio only, analysed with thematic analysis [name the approach and the steps you followed].</dd></div>
-                <div><dt>Sample</dt><dd>Two classmates in one session. No names recorded. Consent obtained.</dd></div>
-                <div><dt>Produced</dt><dd>[N] themes with supporting quotes, presented in Findings with an audio excerpt and transcript.</dd></div>
-              </dl>
-              <p class="method__limits"><strong>Limitations</strong> Two classmates are not a sample of diners. [One more line: e.g. what the paired format and the shared module context may have done to what was said.]</p>
-            </article>
-
-            <article class="method method--planned">
-              <span class="method__index" aria-hidden="true">3</span>
-              <p class="kicker">Strand 3 <span class="badge">Designed, not run</span></p>
-              <h3 class="method__name">Detection test (A/B protocol)</h3>
-              <dl class="method__fields">
-                <div><dt>Type</dt><dd>A/B experiment protocol. Each participant is assigned to one version only.</dd></div>
-                <div><dt>Hypothesis</dt><dd>[e.g. Diners rate a dish image as less trustworthy when it carries an AI-generated label.]</dd></div>
-                <div><dt>Independent variable</dt><dd>[Image type, or disclosure label. Choose one.]</dd></div>
-                <div><dt>Dependent variable</dt><dd>Appeal and trust rating [scale, e.g. 1 to 7].</dd></div>
-                <div><dt>Control (A)</dt><dd>[e.g. The dish image with no label.]</dd></div>
-                <div><dt>Alternative (B)</dt><dd>[e.g. The same image with an AI-generated label.]</dd></div>
-                <div><dt>Assignment</dt><dd>One version only per participant, [randomly assigned, and how].</dd></div>
-                <div><dt>Sample</dt><dd>[Planned N and how you would recruit.]</dd></div>
-                <div><dt>Produced</dt><dd>This protocol, and the interactive Spot the slop prototype in <a href="#design">Design</a>. No data.</dd></div>
-              </dl>
-              <p class="method__limits"><strong>Limitations</strong> Not run, so it supports no claims. [Why it was not run within the module.]</p>
-            </article>
+          <div class="prose">
+            <!-- EDIT: methods / intro -->
+            <p data-editable>[Write here: methods intro]</p>
           </div>
 
-          <h3>The coding scheme</h3>
-          <div class="table-wrap" role="region" aria-labelledby="coding-caption" tabindex="0">
-            <table class="table table--wide">
-              <caption id="coding-caption"><span class="table__num"></span>The 0–8 coding scheme used in the specimen analysis. Each image gets one score; the disclosure label is recorded separately and does not count towards it.</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Marker</th>
-                  <th scope="col">What I looked for</th>
-                  <th scope="col">Scoring rule</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">Symmetry</th><td>[e.g. Mirror-perfect plating or garnish]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Gloss</th><td>[e.g. Uniform, plastic-looking sheen]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Lighting</th><td>[e.g. Light with no plausible source, missing or contradictory shadows]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Portion abundance</th><td>[e.g. More food than the plate or box could hold]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Texture impossibility</th><td>[e.g. Surfaces no real ingredient has]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Hand or utensil artefacts</th><td>[e.g. Extra fingers, fused cutlery]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Text corruption</th><td>[e.g. Letters on packaging or menus that are not words]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr><th scope="row">Orientation</th><td>[e.g. Impossible camera angle or plate geometry]</td><td>[1 if present, 0 if absent]</td></tr>
-                <tr class="table__aside"><th scope="row">Disclosure label</th><td>[e.g. "AI-generated" or similar wording on the image or listing]</td><td>Recorded as Yes or No. Not part of the score.</td></tr>
-              </tbody>
-            </table>
+          <h3 data-editable>Specimen analysis</h3>
+          <div class="prose">
+            <!-- EDIT: methods / specimen analysis 1 -->
+            <p data-editable>[Write here: specimen analysis method, paragraph 1]</p>
+            <!-- EDIT: methods / specimen analysis 2 -->
+            <p data-editable>[Write here: specimen analysis method, paragraph 2]</p>
           </div>
 
-          <figure class="figure">
-            <div class="media" data-placeholder="images/coding-sheet.png">
-              <img src="images/coding-sheet.png" alt="[Describe the completed coding sheet: the columns, an example row, and what a reader should notice.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Completed coding sheet from the specimen analysis. Say what it shows and what follows from it.]</figcaption>
-          </figure>
+          <aside class="coding" aria-labelledby="coding-title">
+            <p id="coding-title" class="kicker" data-editable>Coding scheme</p>
+            <dl class="coding__list">
+              <div><dt data-editable>Symmetry</dt><dd data-editable>Mirror-perfect plating or garnish.</dd></div>
+              <div><dt data-editable>Gloss</dt><dd data-editable>A uniform, plastic-looking sheen.</dd></div>
+              <div><dt data-editable>Lighting</dt><dd data-editable>Light with no plausible source, or missing or contradictory shadows.</dd></div>
+              <div><dt data-editable>Portion abundance</dt><dd data-editable>More food than the plate or box could hold.</dd></div>
+              <div><dt data-editable>Texture impossibility</dt><dd data-editable>Surfaces no real ingredient has.</dd></div>
+              <div><dt data-editable>Hand and utensil artefacts</dt><dd data-editable>Extra fingers or fused cutlery.</dd></div>
+              <div><dt data-editable>Text corruption</dt><dd data-editable>Letters on packaging or menus that are not words.</dd></div>
+              <div><dt data-editable>Orientation</dt><dd data-editable>An impossible camera angle or plate geometry.</dd></div>
+            </dl>
+            <p class="coding__note" data-editable>Each marker scores 0 or 1. A score is a count of visible markers, not proof that an image is AI-generated.</p>
+          </aside>
 
-          <h3>Field notes: the tells</h3>
-          <p class="meta">[One line: what the specimen analysis taught you to look for. Each tile is one recurring marker, with an example.]</p>
-          <div class="gallery">
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 4 / 3" data-placeholder="images/tell-01.jpg">
-                <img src="images/tell-01.jpg" alt="[Describe the image and point at the marker.]">
-              </div>
-              <figcaption><span class="chip chip--brite">[Tell 1]</span> [e.g. Cutlery that melts into the plate. What follows from it.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 4 / 3" data-placeholder="images/tell-02.jpg">
-                <img src="images/tell-02.jpg" alt="[Describe the image and point at the marker.]">
-              </div>
-              <figcaption><span class="chip chip--brite">[Tell 2]</span> [e.g. Text on packaging that is not words. What follows from it.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 4 / 3" data-placeholder="images/tell-03.jpg">
-                <img src="images/tell-03.jpg" alt="[Describe the image and point at the marker.]">
-              </div>
-              <figcaption><span class="chip chip--brite">[Tell 3]</span> [e.g. Impossible lighting, no shadows. What follows from it.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 4 / 3" data-placeholder="images/tell-04.jpg">
-                <img src="images/tell-04.jpg" alt="[Describe the image and point at the marker.]">
-              </div>
-              <figcaption><span class="chip chip--brite">[Tell 4]</span> [e.g. A portion no box could hold. What follows from it.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 4 / 3" data-placeholder="images/tell-05.jpg">
-                <img src="images/tell-05.jpg" alt="[Describe the image and point at the marker.]">
-              </div>
-              <figcaption><span class="chip chip--brite">[Tell 5]</span> [e.g. Food with no texture. What follows from it.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 4 / 3" data-placeholder="images/tell-06.jpg">
-                <img src="images/tell-06.jpg" alt="[Describe the image and point at the marker.]">
-              </div>
-              <figcaption><span class="chip chip--brite">[Tell 6]</span> [e.g. Too-perfect symmetry. What follows from it.]</figcaption>
-            </figure>
+          <h3 data-editable>Talking it through with classmates</h3>
+          <div class="prose">
+            <!-- EDIT: methods / classmates 1 -->
+            <p data-editable>[Write here: talking it through, paragraph 1]</p>
+            <!-- EDIT: methods / classmates 2 -->
+            <p data-editable>[Write here: talking it through, paragraph 2]</p>
           </div>
 
-          <div class="triangulate">
-            <p class="kicker">Triangulation and threats to validity</p>
-            <p class="triangulate__intro">[One or two sentences: why three strands, and which kind of triangulation this is, in the Week 3 terms.]</p>
-            <div class="triangulate__grid">
-              <div class="triangulate__item">
-                <h4>Strand 1 · Specimen analysis</h4>
-                <p><strong>Cannot show</strong> whether any unlabelled image is actually AI-generated, or how common AI imagery is.</p>
-                <p class="meta">Threat: [Week 3 term, e.g. construct validity: markers stand in for "AI-generated"]</p>
+          <!-- Classmate recording: supply EITHER media/classmates.mp4 (video)
+               OR media/classmates.mp3 (audio). The page shows whichever file
+               exists, preferring video. -->
+          <div class="recording">
+            <blockquote class="pullquote">
+              <!-- EDIT: methods / pull quote above recording -->
+              <p data-editable>[Write here: pull quote above the recording]</p>
+              <footer data-editable>Classmate A, audio talk</footer>
+            </blockquote>
+
+            <figure class="figure recording__figure">
+              <div class="recording__player" data-placeholder="Classmate recording · media/classmates.mp3 or media/classmates.mp4">
+                <video class="recording__video" controls preload="metadata" playsinline>
+                  <source src="media/classmates.mp4" type="video/mp4">
+                  <p>Your browser cannot play this recording.</p>
+                </video>
+                <audio class="recording__audio" controls preload="metadata">
+                  <source src="media/classmates.mp3" type="audio/mpeg">
+                  <p>Your browser cannot play this recording.</p>
+                </audio>
               </div>
-              <div class="triangulate__item">
-                <h4>Strand 2 · Paired audio talk</h4>
-                <p><strong>Cannot show</strong> how diners in general react. Two classmates speak only for themselves.</p>
-                <p class="meta">Threat: [Week 3 term, e.g. external validity]</p>
-              </div>
-              <div class="triangulate__item">
-                <h4>Strand 3 · Detection test</h4>
-                <p><strong>Cannot show</strong> anything yet. It was designed, not run.</p>
-                <p class="meta">Threat: [Week 3 term, e.g. what the protocol would need to control]</p>
-              </div>
-            </div>
-            <p class="triangulate__outro">[Where the strands agree, where they pull apart, and what that does to confidence in the findings.]</p>
+              <figcaption><span class="figure__num"></span><span data-editable>[Write here: recording caption]</span></figcaption>
+            </figure>
+
+            <blockquote class="pullquote">
+              <!-- EDIT: methods / pull quote below recording -->
+              <p data-editable>[Write here: pull quote below the recording]</p>
+              <footer data-editable>Classmate B, audio talk</footer>
+            </blockquote>
+
+            <details class="transcript">
+              <summary>Transcript</summary>
+              <div class="transcript__body"><!-- TRANSCRIPT: classmate recording --></div>
+            </details>
+          </div>
+
+          <h3 data-editable>Stakeholder review</h3>
+          <div class="prose">
+            <!-- EDIT: methods / stakeholder review -->
+            <p data-editable>[Write here: stakeholder review method]</p>
+          </div>
+
+          <h3 data-editable>Limits of this approach</h3>
+          <div class="prose">
+            <!-- EDIT: methods / limits 1 -->
+            <p data-editable>[Write here: limits, paragraph 1]</p>
+            <!-- EDIT: methods / limits 2 -->
+            <p data-editable>[Write here: limits, paragraph 2]</p>
           </div>
         </div>
       </div>
@@ -571,148 +487,121 @@
       <div class="container section__grid">
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">04</span>
-          <p class="kicker">Findings</p>
-          <h2 id="findings-title">What I found</h2>
-          <p class="section__lede">[One sentence: the headline result.]</p>
+          <p class="kicker" data-editable>Findings</p>
+          <h2 id="findings-title" data-editable>What I found</h2>
         </aside>
 
         <div class="section__body">
           <div class="prose">
-            <p>[Headline result in one paragraph. Lead with the pattern that matters most across specimens and the talk, and point at the table or quote that shows it. Describe specimens one by one or in groups; do not give totals or percentages.]</p>
+            <!-- EDIT: findings / headline 1 -->
+            <p data-editable>[Write here: headline, paragraph 1]</p>
+            <!-- EDIT: findings / headline 2 -->
+            <p data-editable>[Write here: headline, paragraph 2]</p>
           </div>
 
-          <h3>Specimen by specimen</h3>
-          <div class="table-wrap" role="region" aria-labelledby="specimens-caption" tabindex="0">
-            <table class="table table--wide">
-              <caption id="specimens-caption"><span class="table__num"></span>Coding for each specimen. This is a case series: read across a row, not down a column. There are no totals or percentages because the set is purposive, not a sample.</caption>
+          <h3 data-editable>Specimen by specimen</h3>
+          <div class="table-wrap" role="region" aria-labelledby="specimen-table-caption" tabindex="0">
+            <table class="table table--compact">
+              <caption id="specimen-table-caption"><span class="table__num"></span><span data-editable>[Write here: specimen table caption]</span></caption>
               <thead>
                 <tr>
-                  <th scope="col">Specimen</th>
-                  <th scope="col">Source type</th>
-                  <th scope="col">Markers present</th>
-                  <th scope="col" class="num">Marker score (0–8)</th>
-                  <th scope="col">Disclosure label?</th>
-                  <th scope="col">Note</th>
+                  <th scope="col" data-editable>Specimen</th>
+                  <th scope="col" data-editable>Markers seen</th>
+                  <th scope="col" data-editable>Label</th>
+                  <th scope="col" data-editable>Note</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">S01</th><td>[Platform · Venue A]</td><td>[e.g. gloss, symmetry]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S02</th><td>[Platform · Venue B]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S03</th><td>[Independent · Venue C]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S04</th><td>[Independent · Venue D]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S05</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S06</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S07</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S08</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S09</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S10</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S11</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[—]</td></tr>
-                <tr><th scope="row">S12</th><td>[Source type · Venue]</td><td>[Markers]</td><td class="num">[n]</td><td>[Yes / No]</td><td>[Add or delete rows to match your set.]</td></tr>
+                <tr><th scope="row" data-editable>A</th><td data-editable>[markers]</td><td data-editable>[label]</td><td data-editable>[note]</td></tr>
+                <tr><th scope="row" data-editable>B</th><td data-editable>[markers]</td><td data-editable>[label]</td><td data-editable>[note]</td></tr>
+                <tr><th scope="row" data-editable>C</th><td data-editable>[markers]</td><td data-editable>[label]</td><td data-editable>[note]</td></tr>
+                <tr><th scope="row" data-editable>D</th><td data-editable>[markers]</td><td data-editable>[label]</td><td data-editable>[note]</td></tr>
+                <tr><th scope="row" data-editable>E</th><td data-editable>[markers]</td><td data-editable>[label]</td><td data-editable>[note]</td></tr>
+                <tr><th scope="row" data-editable>F</th><td data-editable>[markers]</td><td data-editable>[label]</td><td data-editable>[note]</td></tr>
               </tbody>
             </table>
           </div>
 
-          <figure class="figure">
-            <div class="media" style="--ratio: 2 / 1" data-placeholder="images/marker-grid.png">
-              <img src="images/marker-grid.png" alt="[Describe the grid: specimens down the side, the eight markers across the top, and which cells are filled.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Which markers appear in which specimen, as a grid. Say what pattern a reader should see and what follows from it. Delete this figure if the table is enough.]</figcaption>
-          </figure>
-
-          <h3>Themes from the classmate talk</h3>
+          <h3 data-editable>In their words</h3>
           <div class="quotes">
-            <blockquote class="quote">
-              <p class="quote__theme">[Theme 1 name]</p>
-              <p>[A short verbatim quote that carries the theme. Do not invent.]</p>
-              <footer>[Classmate A], audio talk</footer>
-            </blockquote>
-            <blockquote class="quote">
-              <p class="quote__theme">[Theme 2 name]</p>
-              <p>[A short verbatim quote.]</p>
-              <footer>[Classmate B], audio talk</footer>
-            </blockquote>
-            <blockquote class="quote">
-              <p class="quote__theme">[Theme 3 name]</p>
-              <p>[A short verbatim quote.]</p>
-              <footer>[Classmate A / Classmate B], audio talk</footer>
-            </blockquote>
+            <figure class="quote-card">
+              <blockquote><p data-editable>[Write here: quote 1]</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Classmate A, audio talk</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote><p data-editable>[Write here: quote 2]</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote><p data-editable>[Write here: quote 3]</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Classmate A, audio talk</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote><p data-editable>[Write here: quote 4]</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote><p data-editable>[Write here: quote 5]</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Classmate A, audio talk</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote><p data-editable>[Write here: quote 6]</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Stakeholder reviewer</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+            </figure>
           </div>
 
-          <!-- Audio excerpt: the two chosen quotes sit above and below the
-               player. preload="none" so nothing downloads until play. -->
-          <div class="listen">
-            <p class="kicker">Listen</p>
-            <h4 class="listen__title">[Title for the excerpt, e.g. "Finding out it wasn't real"]</h4>
-            <blockquote class="quote quote--flat">
-              <p>[First chosen quote, verbatim.]</p>
-              <footer>[Classmate A], audio talk</footer>
-            </blockquote>
-            <div class="listen__player">
-              <audio controls preload="none">
-                <source src="audio/classmate-talk.mp3" type="audio/mpeg">
-                <p>[Fallback: your browser cannot play this audio. The transcript is below.]</p>
-              </audio>
-              <p class="meta">[Length, e.g. 1 min 20 s] · Audio only · No names</p>
-            </div>
-            <blockquote class="quote quote--flat">
-              <p>[Second chosen quote, verbatim.]</p>
-              <footer>[Classmate B], audio talk</footer>
-            </blockquote>
-            <details class="transcript">
-              <summary>Transcript</summary>
-              <div class="transcript__body">
-                <p>[Transcript of the excerpt. Label speakers Classmate A and Classmate B, and remove anything that could identify either of them.]</p>
-              </div>
-            </details>
-          </div>
-
-          <h3>Key insights</h3>
-          <div class="insight">
-            <span class="insight__num" aria-hidden="true">1</span>
-            <div>
-              <h4 class="insight__title">[Short, memorable name for the insight]</h4>
-              <p>[One to three sentences: what the evidence showed and what it means for the design. Point at the evidence: a specimen row, a theme, a quote.]</p>
-            </div>
-          </div>
-          <div class="insight">
-            <span class="insight__num" aria-hidden="true">2</span>
-            <div>
-              <h4 class="insight__title">[Short, memorable name for the insight]</h4>
-              <p>[One to three sentences, as above.]</p>
-            </div>
-          </div>
-          <div class="insight">
-            <span class="insight__num" aria-hidden="true">3</span>
-            <div>
-              <h4 class="insight__title">[Short, memorable name for the insight]</h4>
-              <p>[One to three sentences. Add a fourth block if you have one; delete this one if you do not.]</p>
-            </div>
-          </div>
-
-          <div class="limits">
-            <p class="kicker">What this evidence can and cannot show</p>
-            <div class="limits__grid">
+          <h3 data-editable>Key insights</h3>
+          <div class="insights">
+            <article class="insight">
+              <span class="insight__num" aria-hidden="true">1</span>
               <div>
-                <h4>Can show</h4>
-                <ul>
-                  <li>[e.g. Which markers recur across the specimens, and whether labels appear at all.]</li>
-                  <li>[e.g. The language two viewers use when they suspect an image is AI-generated.]</li>
-                </ul>
+                <h4 class="insight__title" data-editable>[Write here: insight 1 title]</h4>
+                <!-- EDIT: findings / insight 1 -->
+                <p data-editable>[Write here: insight 1, paragraph]</p>
               </div>
+            </article>
+            <article class="insight">
+              <span class="insight__num" aria-hidden="true">2</span>
               <div>
-                <h4>Cannot show</h4>
-                <ul>
-                  <li>Anything about prevalence. The set is small, [N, about 12] specimens, and chosen on purpose.</li>
-                  <li>Which unlabelled images are AI-generated. The specimen analysis codes markers, not ground truth.</li>
-                  <li>How diners in general react. Two classmates are not a sample.</li>
-                </ul>
+                <h4 class="insight__title" data-editable>[Write here: insight 2 title]</h4>
+                <!-- EDIT: findings / insight 2 -->
+                <p data-editable>[Write here: insight 2, paragraph]</p>
               </div>
-            </div>
+            </article>
+            <article class="insight">
+              <span class="insight__num" aria-hidden="true">3</span>
+              <div>
+                <h4 class="insight__title" data-editable>[Write here: insight 3 title]</h4>
+                <!-- EDIT: findings / insight 3 -->
+                <p data-editable>[Write here: insight 3, paragraph]</p>
+              </div>
+            </article>
           </div>
 
+          <h3 data-editable>What this evidence can show</h3>
           <div class="prose">
-            <h3>What this means for the design</h3>
-            <p>[How the insights translate into design requirements. This paragraph is the bridge into the next section.]</p>
+            <!-- EDIT: findings / can show 1 -->
+            <p data-editable>[Write here: what this evidence can show, paragraph 1]</p>
+            <!-- EDIT: findings / can show 2 -->
+            <p data-editable>[Write here: what this evidence can show, paragraph 2]</p>
+            <!-- EDIT: findings / can show 3 -->
+            <p data-editable>[Write here: what this evidence can show, paragraph 3]</p>
+          </div>
+
+          <h3 data-editable>What it cannot show</h3>
+          <div class="prose">
+            <!-- EDIT: findings / cannot show 1 -->
+            <p data-editable>[Write here: what it cannot show, paragraph 1]</p>
+            <!-- EDIT: findings / cannot show 2 -->
+            <p data-editable>[Write here: what it cannot show, paragraph 2]</p>
+            <!-- EDIT: findings / cannot show 3 -->
+            <p data-editable>[Write here: what it cannot show, paragraph 3]</p>
+          </div>
+
+          <h3 data-editable>What this means for the design</h3>
+          <div class="prose">
+            <!-- EDIT: findings / means for the design -->
+            <p data-editable>[Write here: what this means for the design]</p>
           </div>
         </div>
       </div>
@@ -725,383 +614,210 @@
       <div class="container section__grid">
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">05</span>
-          <p class="kicker">Design outputs</p>
-          <h2 id="design-title">What I made</h2>
-          <p class="section__lede">[One sentence: what you designed and for whom.]</p>
+          <p class="kicker" data-editable>Design outputs</p>
+          <h2 id="design-title" data-editable>What I made</h2>
         </aside>
 
         <div class="section__body">
           <div class="prose">
-            <p>[One paragraph on how the findings translated into the artefacts below: a labelling pattern, a listing page, a disclosure flow, etc.]</p>
+            <!-- EDIT: design / intro 1 -->
+            <p data-editable>[Write here: design intro, paragraph 1]</p>
+            <!-- EDIT: design / intro 2 -->
+            <p data-editable>[Write here: design intro, paragraph 2]</p>
           </div>
 
-          <h3>Personas</h3>
+          <h3 data-editable>Personas</h3>
           <div class="persona-grid">
             <article class="persona">
               <div class="persona__head">
                 <div class="persona__portrait" data-initials="P1">
-                  <img src="images/persona-01.png" alt="[Describe the portrait. Use an illustration or licensed stock image, not a real participant.]">
+                  <img src="images/persona-01.png" alt="[Write here: alt text, persona 1 portrait]">
                 </div>
                 <div>
-                  <h4 class="persona__name">[Persona name]</h4>
-                  <p class="persona__role">[One-line descriptor, e.g. 34, orders through delivery apps, eats out twice a month]</p>
+                  <h4 class="persona__name" data-editable>[Write here: persona 1 name]</h4>
+                  <p class="persona__role" data-editable>[Write here: persona 1 descriptor]</p>
                 </div>
               </div>
               <dl class="persona__fields">
-                <div><dt>Goals</dt><dd>[Two or three goals, grounded in the research]</dd></div>
-                <div><dt>Frustrations</dt><dd>[Two or three frustrations]</dd></div>
-                <div><dt>Behaviours</dt><dd>[How they actually find, judge and choose food and venues]</dd></div>
+                <div><dt data-editable>Goals</dt><dd data-editable>[Write here: persona 1 goals]</dd></div>
+                <div><dt data-editable>Frustrations</dt><dd data-editable>[Write here: persona 1 frustrations]</dd></div>
+                <div><dt data-editable>Behaviours</dt><dd data-editable>[Write here: persona 1 behaviours]</dd></div>
               </dl>
-              <blockquote class="persona__quote"><p>[A representative quote drawn from the classmate talk. Do not invent.]</p></blockquote>
+              <blockquote class="persona__quote"><p data-editable>[Write here: persona 1 quote]</p></blockquote>
             </article>
 
             <article class="persona">
               <div class="persona__head">
                 <div class="persona__portrait" data-initials="P2">
-                  <img src="images/persona-02.png" alt="[Describe the portrait. Use an illustration or licensed stock image, not a real participant.]">
+                  <img src="images/persona-02.png" alt="[Write here: alt text, persona 2 portrait]">
                 </div>
                 <div>
-                  <h4 class="persona__name">[Persona name]</h4>
-                  <p class="persona__role">[One-line descriptor]</p>
+                  <h4 class="persona__name" data-editable>[Write here: persona 2 name]</h4>
+                  <p class="persona__role" data-editable>[Write here: persona 2 descriptor]</p>
                 </div>
               </div>
               <dl class="persona__fields">
-                <div><dt>Goals</dt><dd>[Two or three goals]</dd></div>
-                <div><dt>Frustrations</dt><dd>[Two or three frustrations]</dd></div>
-                <div><dt>Behaviours</dt><dd>[Behaviours drawn from the research]</dd></div>
+                <div><dt data-editable>Goals</dt><dd data-editable>[Write here: persona 2 goals]</dd></div>
+                <div><dt data-editable>Frustrations</dt><dd data-editable>[Write here: persona 2 frustrations]</dd></div>
+                <div><dt data-editable>Behaviours</dt><dd data-editable>[Write here: persona 2 behaviours]</dd></div>
               </dl>
-              <blockquote class="persona__quote"><p>[A representative quote drawn from the classmate talk. Do not invent.]</p></blockquote>
+              <blockquote class="persona__quote"><p data-editable>[Write here: persona 2 quote]</p></blockquote>
             </article>
           </div>
 
-          <h3>Empathy map</h3>
+          <h3 data-editable>Empathy map</h3>
           <figure class="figure">
-            <div class="media" style="--ratio: 4 / 3" data-placeholder="images/empathy-map.png">
-              <img src="images/empathy-map.png" alt="[Describe the empathy map quadrants and the two or three entries that most shaped the design.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Empathy map for the primary persona. Say what it shows and what follows from it.]</figcaption>
+            <a class="media figure__link" href="images/fig-04-empathy-map.png" target="_blank" rel="noopener" data-placeholder="images/fig-04-empathy-map.png">
+              <img src="images/fig-04-empathy-map.png" alt="[Write here: alt text, empathy map]">
+              <span class="sr-only">(opens full size in a new tab)</span>
+            </a>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: empathy map caption]</span></figcaption>
           </figure>
-
-          <h3>Journey maps</h3>
-          <figure class="figure">
-            <div class="media" style="--ratio: 21 / 9" data-placeholder="images/journey-current.png">
-              <img src="images/journey-current.png" alt="[Describe the current-state journey: the stages, where trust is at stake, and the pain point the design targets.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Current-state journey map. Say what it shows and what follows from it.]</figcaption>
-          </figure>
-          <figure class="figure">
-            <div class="media" style="--ratio: 21 / 9" data-placeholder="images/journey-future.png">
-              <img src="images/journey-future.png" alt="[Describe the future-state journey and what changes at the stage the design intervenes.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Future-state journey map. Say what it shows and what follows from it.]</figcaption>
-          </figure>
-
-          <h3>Wireframes</h3>
-          <div class="gallery gallery--2">
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 9 / 16" data-placeholder="images/wire-01.png">
-                <img src="images/wire-01.png" alt="[Describe the screen and the element that carries the disclosure or labelling pattern.]">
-              </div>
-              <figcaption><span class="chip">[Screen 1]</span> [e.g. Venue listing. What it shows and why.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 9 / 16" data-placeholder="images/wire-02.png">
-                <img src="images/wire-02.png" alt="[Describe the screen.]">
-              </div>
-              <figcaption><span class="chip">[Screen 2]</span> [e.g. Image detail with provenance. What it shows and why.]</figcaption>
-            </figure>
-            <figure class="gallery__item">
-              <div class="media" style="--ratio: 9 / 16" data-placeholder="images/wire-03.png">
-                <img src="images/wire-03.png" alt="[Describe the screen.]">
-              </div>
-              <figcaption><span class="chip">[Screen 3]</span> [e.g. Order confirmation. What it shows and why.]</figcaption>
-            </figure>
+          <div class="prose">
+            <!-- EDIT: design / empathy map -->
+            <p data-editable>[Write here: empathy map, paragraph]</p>
           </div>
 
-          <!-- ------------------------------------------------------------
-               Before/after comparison: the iteration evidence.
-               data-view is "both" | "v1" | "v2"; the buttons change it.
-               ------------------------------------------------------------ -->
-          <h3>Iteration</h3>
-          <div class="compare" data-view="both">
-            <div class="compare__head">
-              <div>
-                <p class="kicker">Before / after</p>
-                <h4 class="compare__title">[Artefact name, e.g. Venue listing card]</h4>
-              </div>
-              <div class="compare__controls" role="group" aria-label="Choose which version to show">
-                <button type="button" data-view="both" aria-pressed="true">Side by side</button>
-                <button type="button" data-view="v1" aria-pressed="false">v1</button>
-                <button type="button" data-view="v2" aria-pressed="false">v2</button>
-              </div>
-            </div>
-
-            <div class="compare__panes">
-              <figure class="compare__pane compare__pane--v1">
-                <span class="compare__badge">v1</span>
-                <div class="media" style="--ratio: 4 / 3" data-placeholder="images/compare-01-v1.png">
-                  <img src="images/compare-01-v1.png" alt="[Describe the v1 artefact and the specific element you went on to change.]">
-                </div>
-                <figcaption class="compare__label">[v1: what it is, e.g. first wireframe]</figcaption>
-              </figure>
-              <figure class="compare__pane compare__pane--v2">
-                <span class="compare__badge">v2</span>
-                <div class="media" style="--ratio: 4 / 3" data-placeholder="images/compare-01-v2.png">
-                  <img src="images/compare-01-v2.png" alt="[Describe the v2 artefact and what is different from v1.]">
-                </div>
-                <figcaption class="compare__label">[v2: what prompted the revision]</figcaption>
-              </figure>
-            </div>
-
-            <div class="compare__note">
-              <p class="kicker">What changed and why</p>
-              <p>[What is different between v1 and v2, in one or two sentences.]</p>
-              <p>[Which finding drove the change, and what you expected it to fix. Point at the insight by name.]</p>
-            </div>
-          </div>
-
-          <!-- ------------------------------------------------------------
-               Evaluation. Say exactly what happened, no more.
-               - If a practitioner reviewed the work, the label is
-                 "Stakeholder review (n=1)", never "usability test", and the
-                 "With whom" line says they are not the target user.
-               - If no evaluation took place, set the label to
-                 "No user evaluation took place", say so in the note, and use
-                 the fields to show the protocol you would run instead.
-               ------------------------------------------------------------ -->
-          <h3>Evaluation</h3>
-          <ol class="loop" aria-label="The discover, design, evaluate loop">
-            <li class="loop__step"><span class="loop__pill">Discover</span></li>
-            <li class="loop__step"><span class="loop__pill">Design</span></li>
-            <li class="loop__step is-here" aria-current="step"><span class="loop__pill">Evaluate</span></li>
-            <li class="loop__back">then back to Discover</li>
-          </ol>
-          <article class="eval">
-            <p class="kicker">[Stakeholder review (n=1), or: No user evaluation took place]</p>
-            <h4 class="eval__title">[What was evaluated, e.g. v1 and v2 of the venue listing card]</h4>
-            <dl class="method__fields">
-              <div><dt>What was evaluated</dt><dd>[The artefact and version, and the question you asked about it.]</dd></div>
-              <div><dt>With whom</dt><dd>[Who, and how many. If a practitioner: "This person is not the target user."]</dd></div>
-              <div><dt>What they said</dt><dd><blockquote class="eval__quote"><p>[A verbatim quote from the review. Do not invent.]</p></blockquote></dd></div>
-              <div><dt>What changed, v1 to v2</dt><dd>[The change the evaluation led to, or "None: the review came after v2".]</dd></div>
-              <div><dt>What I would test next</dt><dd>[The next question, with whom, and how: e.g. run the Strand 3 protocol with diners.]</dd></div>
-            </dl>
-            <p class="eval__note">[If no user evaluation took place, say so plainly here, in one sentence, and turn the fields above into the protocol: participants, task, measures, success criteria.]</p>
-          </article>
-
-          <h3>Prototype</h3>
+          <h3 data-editable>Journey maps</h3>
           <figure class="figure">
-            <div class="media" style="--ratio: 16 / 9" data-placeholder="images/prototype.png">
-              <img src="images/prototype.png" alt="[Describe the prototype screen or flow and the state it is shown in.]">
-            </div>
-            <figcaption><span class="figure__num"></span>[Prototype. Say what it shows and what follows from it.]</figcaption>
+            <a class="media figure__link" href="images/fig-05-journey-current.png" target="_blank" rel="noopener" data-placeholder="images/fig-05-journey-current.png">
+              <img src="images/fig-05-journey-current.png" alt="[Write here: alt text, current journey map]">
+              <span class="sr-only">(opens full size in a new tab)</span>
+            </a>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: current journey map caption]</span></figcaption>
           </figure>
-
-          <!-- ------------------------------------------------------------
-               Spot the slop: an interactive prototype of the Strand 3
-               detection test. One <li class="spot__round"> per image pair.
-               data-answer="a" or "b" says which image is the labelled AI one.
-               Only use pairs where a label or a known source settles it.
-               Without JavaScript every pair and answer is shown.
-               ------------------------------------------------------------ -->
-          <div class="spot" aria-labelledby="spot-title">
-            <div class="spot__head">
-              <div>
-                <p class="kicker">Interactive prototype</p>
-                <h4 id="spot-title" class="spot__title">Spot the slop</h4>
-                <p class="meta">An interactive prototype of the detection test. Pick the image you think is AI-generated, then reveal the answer.</p>
-              </div>
-              <p class="spot__tally" aria-live="polite"></p>
-            </div>
-
-            <ol class="spot__deck">
-              <li class="spot__round" data-answer="b">
-                <p class="spot__count">Pair 1</p>
-                <div class="spot__pair">
-                  <figure class="spot__pane">
-                    <button type="button" class="spot__choice" data-choice="a" aria-pressed="false">
-                      <span class="media" style="--ratio: 4 / 3" data-placeholder="images/spot-01-a.jpg"><img src="images/spot-01-a.jpg" alt="[Describe this image without giving away which one it is.]"></span>
-                      <span class="spot__choice-label">Image A</span>
-                    </button>
-                    <figcaption><span class="chip chip--line spot__tag">[Photographed (source known)]</span> <span class="meta spot__src">[Source, date]</span></figcaption>
-                  </figure>
-                  <figure class="spot__pane">
-                    <button type="button" class="spot__choice" data-choice="b" aria-pressed="false">
-                      <span class="media" style="--ratio: 4 / 3" data-placeholder="images/spot-01-b.jpg"><img src="images/spot-01-b.jpg" alt="[Describe this image without giving away which one it is.]"></span>
-                      <span class="spot__choice-label">Image B</span>
-                    </button>
-                    <figcaption><span class="chip chip--brite spot__tag">[Labelled AI]</span> <span class="meta spot__src">[Source, date]</span></figcaption>
-                  </figure>
-                </div>
-                <div class="spot__actions">
-                  <button type="button" class="btn spot__reveal" disabled>Reveal</button>
-                  <p class="spot__result" tabindex="-1"></p>
-                </div>
-                <p class="spot__answer">[What settles it: the label or source, and the markers a viewer could have spotted.]</p>
-              </li>
-
-              <li class="spot__round" data-answer="a">
-                <p class="spot__count">Pair 2</p>
-                <div class="spot__pair">
-                  <figure class="spot__pane">
-                    <button type="button" class="spot__choice" data-choice="a" aria-pressed="false">
-                      <span class="media" style="--ratio: 4 / 3" data-placeholder="images/spot-02-a.jpg"><img src="images/spot-02-a.jpg" alt="[Describe this image without giving away which one it is.]"></span>
-                      <span class="spot__choice-label">Image A</span>
-                    </button>
-                    <figcaption><span class="chip chip--brite spot__tag">[Labelled AI]</span> <span class="meta spot__src">[Source, date]</span></figcaption>
-                  </figure>
-                  <figure class="spot__pane">
-                    <button type="button" class="spot__choice" data-choice="b" aria-pressed="false">
-                      <span class="media" style="--ratio: 4 / 3" data-placeholder="images/spot-02-b.jpg"><img src="images/spot-02-b.jpg" alt="[Describe this image without giving away which one it is.]"></span>
-                      <span class="spot__choice-label">Image B</span>
-                    </button>
-                    <figcaption><span class="chip chip--line spot__tag">[Photographed (source known)]</span> <span class="meta spot__src">[Source, date]</span></figcaption>
-                  </figure>
-                </div>
-                <div class="spot__actions">
-                  <button type="button" class="btn spot__reveal" disabled>Reveal</button>
-                  <p class="spot__result" tabindex="-1"></p>
-                </div>
-                <p class="spot__answer">[What settles it.]</p>
-              </li>
-
-              <li class="spot__round" data-answer="b">
-                <p class="spot__count">Pair 3</p>
-                <div class="spot__pair">
-                  <figure class="spot__pane">
-                    <button type="button" class="spot__choice" data-choice="a" aria-pressed="false">
-                      <span class="media" style="--ratio: 4 / 3" data-placeholder="images/spot-03-a.jpg"><img src="images/spot-03-a.jpg" alt="[Describe this image without giving away which one it is.]"></span>
-                      <span class="spot__choice-label">Image A</span>
-                    </button>
-                    <figcaption><span class="chip chip--line spot__tag">[Photographed (source known)]</span> <span class="meta spot__src">[Source, date]</span></figcaption>
-                  </figure>
-                  <figure class="spot__pane">
-                    <button type="button" class="spot__choice" data-choice="b" aria-pressed="false">
-                      <span class="media" style="--ratio: 4 / 3" data-placeholder="images/spot-03-b.jpg"><img src="images/spot-03-b.jpg" alt="[Describe this image without giving away which one it is.]"></span>
-                      <span class="spot__choice-label">Image B</span>
-                    </button>
-                    <figcaption><span class="chip chip--brite spot__tag">[Labelled AI]</span> <span class="meta spot__src">[Source, date]</span></figcaption>
-                  </figure>
-                </div>
-                <div class="spot__actions">
-                  <button type="button" class="btn spot__reveal" disabled>Reveal</button>
-                  <p class="spot__result" tabindex="-1"></p>
-                </div>
-                <p class="spot__answer">[What settles it. Add or delete pairs to reach your N.]</p>
-              </li>
-            </ol>
-
-            <div class="spot__nav">
-              <button type="button" class="btn btn--ghost spot__prev">Previous pair</button>
-              <p class="spot__pos" aria-live="polite"></p>
-              <button type="button" class="btn btn--ghost spot__next">Next pair</button>
-            </div>
-            <p class="spot__note">This is a prototype of the detection test, not data. Nothing you pick is recorded.</p>
+          <div class="prose">
+            <!-- EDIT: design / current journey -->
+            <p data-editable>[Write here: current journey, paragraph]</p>
           </div>
+          <figure class="figure">
+            <a class="media figure__link" href="images/fig-06-journey-future.png" target="_blank" rel="noopener" data-placeholder="images/fig-06-journey-future.png">
+              <img src="images/fig-06-journey-future.png" alt="[Write here: alt text, future journey map]">
+              <span class="sr-only">(opens full size in a new tab)</span>
+            </a>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: future journey map caption]</span></figcaption>
+          </figure>
+          <div class="prose">
+            <!-- EDIT: design / future journey -->
+            <p data-editable>[Write here: future journey, paragraph]</p>
+          </div>
+
+          <h3 data-editable>Wireframes</h3>
+          <div class="figure-row">
+            <figure class="figure">
+              <a class="media figure__link" style="--ratio: 9 / 16" href="images/wire-01.png" target="_blank" rel="noopener" data-placeholder="images/wire-01.png">
+                <img src="images/wire-01.png" alt="[Write here: alt text, wireframe 1]">
+                <span class="sr-only">(opens full size in a new tab)</span>
+              </a>
+              <figcaption><span class="figure__num"></span><span data-editable>[Write here: wireframe 1 caption]</span></figcaption>
+            </figure>
+            <figure class="figure">
+              <a class="media figure__link" style="--ratio: 9 / 16" href="images/wire-02.png" target="_blank" rel="noopener" data-placeholder="images/wire-02.png">
+                <img src="images/wire-02.png" alt="[Write here: alt text, wireframe 2]">
+                <span class="sr-only">(opens full size in a new tab)</span>
+              </a>
+              <figcaption><span class="figure__num"></span><span data-editable>[Write here: wireframe 2 caption]</span></figcaption>
+            </figure>
+            <figure class="figure">
+              <a class="media figure__link" style="--ratio: 9 / 16" href="images/wire-03.png" target="_blank" rel="noopener" data-placeholder="images/wire-03.png">
+                <img src="images/wire-03.png" alt="[Write here: alt text, wireframe 3]">
+                <span class="sr-only">(opens full size in a new tab)</span>
+              </a>
+              <figcaption><span class="figure__num"></span><span data-editable>[Write here: wireframe 3 caption]</span></figcaption>
+            </figure>
+          </div>
+          <div class="prose">
+            <!-- EDIT: design / wireframes -->
+            <p data-editable>[Write here: wireframes, paragraph]</p>
+          </div>
+
+          <h3 data-editable>Wireframes: version 1 and version 2</h3>
+          <figure class="figure">
+            <a class="media figure__link" style="--ratio: 4 / 3" href="images/wire-v1.png" target="_blank" rel="noopener" data-placeholder="images/wire-v1.png">
+              <img src="images/wire-v1.png" alt="[Write here: alt text, version 1]">
+              <span class="sr-only">(opens full size in a new tab)</span>
+            </a>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: version 1 caption]</span></figcaption>
+          </figure>
+          <figure class="figure">
+            <a class="media figure__link" style="--ratio: 4 / 3" href="images/wire-v2.png" target="_blank" rel="noopener" data-placeholder="images/wire-v2.png">
+              <img src="images/wire-v2.png" alt="[Write here: alt text, version 2]">
+              <span class="sr-only">(opens full size in a new tab)</span>
+            </a>
+            <figcaption><span class="figure__num"></span><span data-editable>[Write here: version 2 caption]</span></figcaption>
+          </figure>
+          <div class="prose">
+            <h4 data-editable>What changed and why</h4>
+            <!-- EDIT: design / what changed and why -->
+            <p data-editable>[Write here: what changed and why]</p>
+          </div>
+
+          <h3 data-editable>Evaluation (stakeholder review)</h3>
+          <div class="prose eval">
+            <h4 data-editable>What was evaluated</h4>
+            <!-- EDIT: design / evaluation, what was evaluated -->
+            <p data-editable>[Write here: what was evaluated]</p>
+            <h4 data-editable>What they said</h4>
+            <!-- EDIT: design / evaluation, what they said -->
+            <p data-editable>[Write here: what they said, paragraph]</p>
+            <blockquote class="pullquote pullquote--small">
+              <p data-editable>[Write here: reviewer quote]</p>
+              <footer data-editable>Stakeholder reviewer</footer>
+            </blockquote>
+            <h4 data-editable>What I changed</h4>
+            <!-- EDIT: design / evaluation, what I changed -->
+            <p data-editable>[Write here: what I changed, paragraph]</p>
+          </div>
+
+          <!-- Spot the slop: the pairs live in js/spot-pairs.js.
+               See the README for how to add one. -->
+          <h3 data-editable>Spot the slop</h3>
+          <div class="prose">
+            <!-- EDIT: design / spot the slop intro -->
+            <p data-editable>[Write here: Spot the slop, paragraph]</p>
+          </div>
+          <div class="spot" id="spot-game">
+            <noscript><p>Spot the slop needs JavaScript to run.</p></noscript>
+          </div>
+          <p class="spot__note" data-editable>This is a demonstration of the detection test, not data.</p>
         </div>
       </div>
     </section>
 
     <!-- ================================================================
-         06 Reflection & ethics
+         06 Reflection and ethics
          ================================================================ -->
     <section id="reflection" class="section" aria-labelledby="reflection-title">
       <div class="container section__grid">
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">06</span>
-          <p class="kicker">Reflection &amp; ethics</p>
-          <h2 id="reflection-title">What it cost, and what I'd change</h2>
-          <p class="section__lede">[One sentence.]</p>
+          <p class="kicker" data-editable>Reflection &amp; ethics</p>
+          <h2 id="reflection-title" data-editable>What it cost, and what I'd change</h2>
         </aside>
 
         <div class="section__body">
+          <h3 data-editable>Reflection</h3>
           <div class="prose">
-            <h3>Critical reflection</h3>
-            <p>[What worked, what did not, and what you would do differently. Be specific about one decision the evidence showed to be wrong, and how you found out.]</p>
+            <!-- EDIT: reflection / reflection 1 -->
+            <p data-editable>[Write here: reflection, paragraph 1]</p>
+            <!-- EDIT: reflection / reflection 2 -->
+            <p data-editable>[Write here: reflection, paragraph 2]</p>
+            <!-- EDIT: reflection / reflection 3 -->
+            <p data-editable>[Write here: reflection, paragraph 3]</p>
           </div>
 
-          <h3>Design tensions</h3>
-          <div class="cards">
-            <article class="card tension">
-              <p class="tension__pair"><span>Appeal</span><span class="tension__vs">vs</span><span>Honesty</span></p>
-              <p>[Where the pull in each direction came from, and how you resolved it or chose to hold it.]</p>
-            </article>
-            <article class="card tension">
-              <p class="tension__pair"><span>Disclosure</span><span class="tension__vs">vs</span><span>Friction</span></p>
-              <p>[As above.]</p>
-            </article>
-            <article class="card tension">
-              <p class="tension__pair"><span>[Tension 3]</span><span class="tension__vs">vs</span><span>[…]</span></p>
-              <p>[As above. Delete if you only have two.]</p>
-            </article>
-          </div>
-
-          <h3>Participation</h3>
-          <article class="participation">
-            <div class="participation__grid">
-              <figure class="figure ladder">
-                <ol class="ladder__rungs" reversed>
-                  <li class="ladder__rung ladder__rung--first" data-group="Citizen power">Citizen control</li>
-                  <li class="ladder__rung" data-group="Citizen power">Delegated power</li>
-                  <li class="ladder__rung" data-group="Citizen power">Partnership</li>
-                  <li class="ladder__rung ladder__rung--first" data-group="Tokenism">Placation</li>
-                  <li class="ladder__rung is-here" data-group="Tokenism">Consultation <span class="chip chip--brite">My classmates</span></li>
-                  <li class="ladder__rung" data-group="Tokenism">Informing</li>
-                  <li class="ladder__rung ladder__rung--first" data-group="Non-participation">Therapy</li>
-                  <li class="ladder__rung" data-group="Non-participation">Manipulation</li>
-                </ol>
-                <figcaption><span class="figure__num"></span>The ladder of participation <a class="cite" href="#ref-arnstein-1969">(Arnstein, 1969)</a>. My classmates were consulted, not co-designers. [Adjust the marked rung if your reading differs.]</figcaption>
-              </figure>
-              <div class="participation__text">
-                <p><strong>Where my classmates sat.</strong> [Why "consultation": what they were asked, and what they could not change.]</p>
-                <p><strong>Who had decision-making power.</strong> [State it plainly, e.g. "I did. They shaped what I heard, not what I decided."]</p>
-                <p><strong>Why that matters.</strong> [What consultation can and cannot claim about the people a design is for.]</p>
-                <p><strong>What genuine co-design would have required.</strong> [Who, at what stage, with what power, over how many sessions.]</p>
-              </div>
-            </div>
-
-            <div class="table-wrap" role="region" aria-labelledby="transparency-caption" tabindex="0">
-              <table class="table table--wide">
-                <caption id="transparency-caption"><span class="table__num"></span>This project against the five transparency points of <a class="cite" href="#ref-wacnik-et-al-2025">Wacnik et al. (2025)</a>.</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Transparency point</th>
-                    <th scope="col">This project</th>
-                    <th scope="col">Why</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row">Emergent vs predetermined</th><td>[Which]</td><td>[One line]</td></tr>
-                  <tr><th scope="row">Direct vs indirect</th><td>[Which]</td><td>[One line]</td></tr>
-                  <tr><th scope="row">Early vs late</th><td>[Which]</td><td>[One line]</td></tr>
-                  <tr><th scope="row">One-time vs iterative</th><td>[Which]</td><td>[One line]</td></tr>
-                  <tr><th scope="row">Singular vs multiple techniques</th><td>[Which]</td><td>[One line]</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </article>
-
-          <div class="statement statement--ink">
-            <p class="kicker">Ethics</p>
-            <p class="statement__text">[One sharp sentence that states your ethical position on the practice.]</p>
-          </div>
-
-          <div class="consent">
-            <p class="kicker">Ethics and consent</p>
-            <ul class="consent__list">
-              <li><strong>Audio only.</strong> The classmate talk was recorded as audio, with no video.</li>
-              <li><strong>No names.</strong> Speakers are Classmate A and Classmate B throughout.</li>
-              <li><strong>Consent in writing.</strong> Both classmates confirmed consent in writing.</li>
-              <li><strong>Public website.</strong> Both confirmed that excerpts can appear on this public site.</li>
-              <li><strong>No participant images.</strong> No images of participants were taken or stored.</li>
-              <li><strong>Venues anonymised.</strong> Specimens are labelled Venue A, B and so on. Coding a marker is not a claim that a business used AI.</li>
-            </ul>
-            <p class="consent__approval">[Approval or reference line, e.g. module ethics approval reference and date.]</p>
-            <p class="consent__position"><strong>Positionality.</strong> I have a personal connection to an advertising agency and one of its clients. Venues and people on this site are anonymised. [How that connection could bias my reading of the specimens and the talk, and what I did to check it.]</p>
-          </div>
-
+          <h3 data-editable>Ethics</h3>
           <div class="prose">
-            <p>[The wider ethics of the topic: consumer deception, disclosure norms, provenance of training data, effects on food photographers and small venues.]</p>
+            <!-- EDIT: reflection / ethics 1, consent and anonymity -->
+            <p data-editable>[Write here: ethics, consent and anonymity]</p>
+            <!-- EDIT: reflection / ethics 2, how AI was used -->
+            <p data-editable>[Write here: ethics, how AI was used]</p>
+          </div>
+
+          <h3 data-editable>Wider ethics</h3>
+          <div class="prose">
+            <!-- EDIT: reflection / wider ethics -->
+            <p data-editable>[Write here: wider ethics]</p>
           </div>
         </div>
       </div>
@@ -1120,22 +836,21 @@
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">07</span>
           <p class="kicker">References</p>
-          <h2 id="references-title">Sources</h2>
-          <p class="section__lede">APA 7th edition. In-text citations link to the entries below.</p>
+          <h2 id="references-title" data-editable>Sources</h2>
+          <p class="section__lede" data-editable>APA 7th edition. In-text citations link to the entries below.</p>
         </aside>
 
         <div class="section__body">
           <ul class="refs">
+            <li id="ref-califano-spence-2024" data-editable>Califano, [Initial]., &amp; Spence, [Initial]. (2024). [Title of the article]. <em>[Journal]</em>, <em>[volume]</em>([issue]), [pages]. [https://doi.org/…]</li>
+            <li id="ref-todo-theory-1" data-editable>[Write here: reference for theory card 1, processing fluency]</li>
+            <li id="ref-todo-theory-2" data-editable>[Write here: reference for theory card 2, expectations]</li>
+            <li id="ref-todo-theory-3" data-editable>[Write here: reference for theory card 3, uncanny valley]</li>
+            <!-- Not cited anywhere since v4, so not listed. Restore an entry in
+                 alphabetical order if you cite it again:
             <li id="ref-arnstein-1969">Arnstein, S. R. (1969). A ladder of citizen participation. <em>Journal of the American Institute of Planners</em>, <em>35</em>(4), 216–224. https://doi.org/10.1080/01944366908977225</li>
-            <li id="ref-califano-spence-2024">Califano, [Initial]., &amp; Spence, [Initial]. (2024). [Title of the article]. <em>[Journal]</em>, <em>[volume]</em>([issue]), [pages]. [https://doi.org/…]</li>
-            <li id="ref-todo-theory-1">[Author, A. A. (Year). Source for theory card 1, e.g. processing fluency. <em>Journal</em>, <em>volume</em>(issue), pages. https://doi.org/…]</li>
-            <li id="ref-todo-theory-2">[Author, B. B. (Year). Source for theory card 2, e.g. expectation–disconfirmation. <em>Journal</em>, <em>volume</em>(issue), pages. https://doi.org/…]</li>
-            <li id="ref-todo-theory-3">[Author, C. C. (Year). Source for theory card 3, e.g. the uncanny valley. <em>Journal</em>, <em>volume</em>(issue), pages. https://doi.org/…]</li>
-            <li id="ref-todo-aesthetic-usability">[Author, D. D. (Year). Source for the Aesthetic–Usability Effect. <em>Journal or book</em>. https://doi.org/…]</li>
-            <li id="ref-todo-laws">[Author, E. E. (Year). Source for the taught UX principles table, e.g. the module reading or lecture. <em>Title</em>. Publisher or URL.]</li>
-            <li id="ref-todo-norman">[Norman, D. A. (Year). Source for cognition and emotion. <em>Title</em>. Publisher.]</li>
-            <li id="ref-todo-threads">[Author, F. F. (Year). Source for the four threads of experience. <em>Title</em>. Publisher.]</li>
             <li id="ref-wacnik-et-al-2025">Wacnik, [Initial]., [Second Author, Initial]., [&amp; further authors]. (2025). [Title]. <em>[Journal or source]</em>, [volume(issue), pages]. [https://doi.org/…]</li>
+            -->
           </ul>
         </div>
       </div>
@@ -1149,64 +864,53 @@
         <aside class="section__aside">
           <span class="section__num" aria-hidden="true">08</span>
           <p class="kicker">Appendix</p>
-          <h2 id="appendix-title">Generative AI use and digital audit</h2>
-          <p class="section__lede">Every generative AI visual on this site, how AI was used in planning and research, and where every screenshot came from.</p>
+          <h2 id="appendix-title" data-editable>Generative AI use and digital audit</h2>
+          <p class="section__lede" data-editable>Every generative AI visual on this site, and where every screenshot came from.</p>
         </aside>
 
         <div class="section__body">
-          <h3>Generative AI visuals</h3>
+          <h3 data-editable>Generative AI visuals</h3>
           <div class="table-wrap" role="region" aria-labelledby="genai-caption" tabindex="0">
             <table class="table table--wide">
-              <caption id="genai-caption"><span class="table__num"></span>Digital audit of generative AI visuals on this site. [If there are none, replace the rows with one row that says so.]</caption>
+              <caption id="genai-caption"><span class="table__num"></span><span data-editable>Digital audit of generative AI visuals on this site.</span></caption>
               <thead>
                 <tr>
-                  <th scope="col">Asset</th>
-                  <th scope="col">Tool and version</th>
-                  <th scope="col">Prompt used</th>
-                  <th scope="col">Date generated</th>
-                  <th scope="col">Where it appears on the site</th>
+                  <th scope="col" data-editable>Asset</th>
+                  <th scope="col" data-editable>Tool</th>
+                  <th scope="col" data-editable>Prompt</th>
+                  <th scope="col" data-editable>Date</th>
+                  <th scope="col" data-editable>Where used</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">[File path, e.g. images/persona-01.png]</th><td>[Tool, version]</td><td>[Full prompt, verbatim]</td><td>[YYYY-MM-DD]</td><td>[Section and figure]</td></tr>
-                <tr><th scope="row">[File path]</th><td>[Tool, version]</td><td>[Full prompt, verbatim]</td><td>[YYYY-MM-DD]</td><td>[Section and figure]</td></tr>
-                <tr><th scope="row">[File path]</th><td>[Tool, version]</td><td>[Full prompt, verbatim]</td><td>[YYYY-MM-DD]</td><td>[Section and figure]</td></tr>
+                <tr><th scope="row" data-editable>[asset]</th><td data-editable>[tool, version]</td><td data-editable>[prompt]</td><td data-editable>[YYYY-MM-DD]</td><td data-editable>[where used]</td></tr>
+                <tr><th scope="row" data-editable>[asset]</th><td data-editable>[tool, version]</td><td data-editable>[prompt]</td><td data-editable>[YYYY-MM-DD]</td><td data-editable>[where used]</td></tr>
+                <tr><th scope="row" data-editable>[asset]</th><td data-editable>[tool, version]</td><td data-editable>[prompt]</td><td data-editable>[YYYY-MM-DD]</td><td data-editable>[where used]</td></tr>
               </tbody>
             </table>
           </div>
 
-          <div class="prose">
-            <h3>How AI was used in planning and research</h3>
-            <p class="meta">Sources found with AI were all read by me, and all text is written by me.</p>
-            <ul>
-              <li>[Planning: tool, what you asked it, and what you kept or rejected.]</li>
-              <li>[Finding sources: tool, the searches, and which references came from it. Each was read in full.]</li>
-              <li>[Site build: the HTML, CSS and JavaScript for this page were drafted with an AI coding assistant. Name the tool and say what you changed.]</li>
-            </ul>
-          </div>
-
-          <h3>Screenshot sources</h3>
+          <h3 data-editable>Screenshot sources</h3>
           <div class="table-wrap" role="region" aria-labelledby="screens-caption" tabindex="0">
             <table class="table table--wide">
-              <caption id="screens-caption"><span class="table__num"></span>Source of every screenshot used in the specimen analysis and on this site. [Where a full URL would identify an anonymised venue, give the platform's address here and keep the full URL in your private records.]</caption>
+              <caption id="screens-caption"><span class="table__num"></span><span data-editable>Source of every screenshot used on this site.</span></caption>
               <thead>
                 <tr>
-                  <th scope="col">Image</th>
-                  <th scope="col">Platform</th>
-                  <th scope="col">URL</th>
-                  <th scope="col">Date captured</th>
+                  <th scope="col" data-editable>Image</th>
+                  <th scope="col" data-editable>Platform</th>
+                  <th scope="col" data-editable>URL</th>
+                  <th scope="col" data-editable>Date captured</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row">images/specimen-01.jpg</th><td>[Platform]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/specimen-02.jpg</th><td>[Platform]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/specimen-03.jpg</th><td>[Platform]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/specimen-04.jpg</th><td>[Platform]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/specimen-05.jpg</th><td>[Platform]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/conveyor-01.jpg … conveyor-06.jpg</th><td>Just Eat</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/tell-01.jpg … tell-06.jpg</th><td>[Platform, one row each if they differ]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">images/spot-01-a.jpg … spot-03-b.jpg</th><td>[Platform, one row each if they differ]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
-                <tr><th scope="row">[Specimens S06–S12 not shown as images]</th><td>[Platform]</td><td>[URL]</td><td>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/specimen-01.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/specimen-02.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/specimen-03.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/specimen-04.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/specimen-05.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/specimen-06.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-01.jpg to conveyor-06.jpg</th><td data-editable>Just Eat</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
+                <tr><th scope="row" data-editable>images/spot-01-a.jpg to spot-03-b.jpg</th><td data-editable>[platform]</td><td data-editable>[URL]</td><td data-editable>[YYYY-MM-DD]</td></tr>
               </tbody>
             </table>
           </div>
@@ -1219,12 +923,13 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <p class="wordmark wordmark--footer"><span class="hero__slop">Slop</span> on the Menu</p>
-      <p class="meta">PSY1120 · Psychology of User Experience portfolio · <time datetime="2026-11">November 2026</time> · [One-line credit or rights note for the artefacts on this page]</p>
+      <p class="meta"><span data-editable>PSY1120 · Psychology of User Experience portfolio · November 2026</span> · <span data-editable>[Write here: footer credit line]</span></p>
     </div>
   </footer>
 
   <a class="btn to-top" href="#top">↑ Top</a>
 
+  <script src="js/spot-pairs.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

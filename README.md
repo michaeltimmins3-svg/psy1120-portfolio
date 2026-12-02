@@ -1,9 +1,11 @@
-# Slop on the Menu — PSY1120 case study site
+# Slop on the Menu: PSY1120 case study site
 
 A single-page UX/HCI portfolio on AI-generated ("AI slop") imagery in
 hospitality and food advertising. This site is the submission for PSY1120,
-Psychology of User Experience. It carries the argument in prose as well as the
-artefacts, and uses APA 7th referencing.
+Psychology of User Experience. It reads as a long document: mostly prose, with
+a few figures, three small tables and five feature components (intro video,
+Just Eat conveyor, classmate recording, Spot the slop, persona cards). It uses
+APA 7th referencing.
 
 Plain HTML, CSS and JavaScript. No framework, no build step, no dependencies.
 All paths are relative, so it works from a GitHub Pages subpath.
@@ -18,54 +20,114 @@ python3 -m http.server 8000
 
 then visit <http://localhost:8000>.
 
-The page is fully readable with JavaScript disabled. JS only adds the reading
-progress bar, scrollspy highlighting, the back-to-top control, the v1/v2 toggle,
-the Spot the slop game, and placeholder handling for missing images and video.
-The Just Eat conveyor is CSS only.
+The page is readable with JavaScript disabled. JS adds the reading progress
+bar, scrollspy highlighting, the back-to-top control, Spot the slop, the
+audio-or-video switch for the classmate recording, hiding empty transcripts,
+placeholder handling for missing images and video, and edit mode. The Just Eat
+conveyor is CSS only.
+
+## Editing the text
+
+### In VS Code
+
+Every prose block has a comment marker just above it, for example
+`<!-- EDIT: overview / context 1 -->`. Search for `EDIT:` to step through them.
+Every placeholder has the form `[Write here: ...]`, so search for
+`Write here` to find what is still to do. `CHECKLIST.md` lists them all by
+section.
+
+### In the browser (edit mode)
+
+1. Open the page with `?edit=1` on the end of the address, for example
+   `http://localhost:8000/?edit=1` or `index.html?edit=1`.
+2. Every editable piece of text gets a dashed outline. Click it and type.
+   This covers paragraphs, headings, the subtitle, captions, quotes, persona
+   fields, route map rows, table cells and the Spot the slop text.
+   Enter finishes a line; Shift+Enter adds a line break. Pasting drops any
+   formatting.
+3. Press **Download updated page** (bottom left). Your browser saves a new
+   `index.html` containing your edits, with no edit-mode code left in it.
+4. Replace the `index.html` in this folder with the downloaded file.
+5. Check it in VS Code (Source Control shows exactly what changed), then commit.
+
+Normal visitors never see edit mode. Things edit mode cannot change: image
+alt text, the Spot the slop pair notes (in `js/spot-pairs.js`), and
+transcripts (paste them into the HTML, see below). The browser warns you if you
+try to leave the page with edits you have not downloaded.
+
+### Transcripts
+
+The intro video and the classmate recording each have a collapsible
+"Transcript" box that stays hidden until it has text. To add one, find
+`TRANSCRIPT:` in `index.html` and put `<p>` paragraphs inside that
+`<div class="transcript__body">`.
+
+## Spot the slop: adding a pair
+
+The pairs live in one list in `js/spot-pairs.js`. To add a pair:
+
+1. Put the two images in `images/`, for example `images/spot-04-a.jpg` and
+   `images/spot-04-b.jpg`.
+2. Open `js/spot-pairs.js`, put a comma after the last entry, and add one line:
+
+   ```js
+   { a: "images/spot-04-a.jpg", b: "images/spot-04-b.jpg", ai: "a", note: "What settles it." }
+   ```
+
+   - `a` and `b` are the two images, shown as Image A and Image B.
+   - `ai` is `"a"` or `"b"`: the one that is AI-generated. Only use pairs where
+     a disclosure label or a known source settles it.
+   - `note` is shown after the reader presses Reveal.
+   - Optional: `altA` and `altB` give each image its own alt text.
+3. Add the new images to the screenshot sources table in the Appendix.
+
+It works with 1 to 8 pairs. To remove a pair, delete its line. The flow is:
+pick an image, press Reveal, press Next pair, and a final count ("You spotted
+3 of 5") at the end. Every control is a button, so it works by keyboard.
+
+## Classmate recording
+
+Supply **either** `media/classmates.mp4` (video) **or** `media/classmates.mp3`
+(audio). The page shows whichever exists, and prefers the video if both do.
+Until then it shows a labelled placeholder.
 
 ## File structure
 
 ```
-index.html        the whole page: hero, sections 01–07, appendix 08
-css/style.css     one stylesheet, ordered: tokens, reset, layout, typography,
-                  components, sections, responsive, colour scheme, print
-js/main.js        progressive enhancement only (see above)
-images/           screenshots, figures and portraits
-videos/           the intro video and its captions file
-audio/            the classmate talk excerpt
-CHECKLIST.md      every [placeholder] in index.html, by line
+index.html          the whole page: hero, sections 01 to 06, references 07, appendix 08
+css/style.css       one stylesheet, ordered: tokens, reset, layout, typography,
+                    components, sections, responsive, colour scheme, print
+js/main.js          progressive enhancement and edit mode (see above)
+js/spot-pairs.js    the Spot the slop pairs
+images/             figures, screenshots, wireframes and portraits
+videos/             the intro video, its captions file
+media/              the classmate recording (mp3 or mp4)
+CHECKLIST.md        every placeholder and asset still to supply, by section
 README.md
-.gitignore
 ```
 
-## Research framing the page enforces
+## Figures and tables
 
-- **Three strands.** Specimen analysis (a case series, coded 0–8 on visual
-  markers), a paired audio talk with two classmates (thematic analysis), and a
-  detection test that was designed, not run.
-- **No prevalence claims.** The specimen table has no totals or percentages,
-  and tags say only what a label or source shows.
-- **No personal names** appear anywhere on the site. Venues are Venue A, B, …;
-  classmates are Classmate A and Classmate B.
+Figure and table numbers are generated by CSS counters in page order, so a
+caption always carries the right number. The figure files that carry numbers
+in their names line up with that order: `fig-01-framework.png` is Figure 1,
+`fig-04-empathy-map.png` is Figure 4, and the journey maps are Figures 5 and
+6 (the Just Eat conveyor is Figure 2 and the classmate recording Figure 3).
+If you add or remove a figure before the journey maps, rename the files to
+match. Clicking a figure image opens it full size in a new tab.
 
-## Placeholders
-
-Everything in square brackets, `[like this]`, is a placeholder describing what
-belongs there. `CHECKLIST.md` lists every one by line number. Image `alt`
-attributes are written as instructions for what to describe.
-
-Figure and table numbers are generated by CSS counters in page order, so they
-always match the page. Filenames carry no figure numbers, so they can never
-disagree with a caption.
+The site has three tables: the specimen table (Findings), and the generative
+AI audit and screenshot sources tables (Appendix).
 
 ## References (APA 7th)
 
-In-text citations are author–date links, for example
+In-text citations are author-date links, for example
 `<a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a>`.
 Each points at an entry in References whose id has the form
 `ref-author-year`. Entries starting `ref-todo-` are placeholders: when you fill
 one in, rename its id to `ref-author-year`, update its in-text link, and move it
-into alphabetical order.
+into alphabetical order. Arnstein (1969) and Wacnik et al. (2025) are commented
+out in the list because nothing cites them now; restore them if you do.
 
 ## Assets to supply
 
@@ -74,28 +136,23 @@ into alphabetical order.
 | `videos/intro.mp4` | Intro video in the hero (16:9, under 50 MB) |
 | `videos/intro.vtt` | Captions for the intro video (WebVTT) |
 | `images/intro-poster.jpg` | Still frame shown before the video plays |
-| `images/specimen-01.jpg` … `specimen-05.jpg` | Hero specimen strip |
-| `images/framework.png` | Evidence: conceptual framework |
-| `images/conveyor-01.jpg` … `conveyor-06.jpg` | Evidence: Just Eat conveyor |
-| `images/coding-sheet.png` | Methods: completed coding sheet |
-| `images/tell-01.jpg` … `tell-06.jpg` | Methods: "Field notes: the tells" |
-| `images/marker-grid.png` | Findings: specimen-by-marker grid (optional) |
-| `audio/classmate-talk.mp3` | Findings: classmate talk excerpt (mp3 or m4a) |
+| `images/specimen-01.jpg` to `specimen-06.jpg` | Specimen analysis tiles (shown square, cropped to fit) |
+| `images/conveyor-01.jpg` to `conveyor-06.jpg` | Evidence: Just Eat conveyor |
+| `media/classmates.mp3` or `media/classmates.mp4` | Methods: classmate recording |
 | `images/persona-01.png`, `persona-02.png` | Persona portraits |
-| `images/empathy-map.png` | Design: empathy map |
-| `images/journey-current.png`, `journey-future.png` | Design: journey maps |
-| `images/wire-01.png` … `wire-03.png` | Design: wireframes |
-| `images/compare-01-v1.png`, `compare-01-v2.png` | Design: before/after |
-| `images/prototype.png` | Design: prototype |
-| `images/spot-01-a.jpg` … `spot-03-b.jpg` | Design: Spot the slop pairs |
+| `images/wire-01.png` to `wire-03.png` | Design: wireframes |
+| `images/wire-v1.png`, `wire-v2.png` | Design: wireframes, version 1 and version 2 |
+| `images/spot-01-a.jpg` to `spot-03-b.jpg` | Design: Spot the slop pairs |
 
-Until a file exists its slot shows a labelled placeholder. For an m4a audio
-file, change the `<source>` to `src="audio/classmate-talk.m4a" type="audio/mp4"`.
+Already supplied: `images/fig-01-framework.png`, `fig-04-empathy-map.png`,
+`fig-05-journey-current.png`, `fig-06-journey-future.png`.
+
+Until a file exists its slot shows a labelled placeholder.
 
 ## Compressing media
 
 GitHub rejects files over 100 MB; keep each one under 50 MB. These need
-[ffmpeg](https://ffmpeg.org) (`brew install ffmpeg` on a Mac).
+[ffmpeg](https://ffmpeg.org).
 
 Video, 1080p H.264, starts playing before it has fully downloaded:
 
@@ -103,7 +160,9 @@ Video, 1080p H.264, starts playing before it has fully downloaded:
 ffmpeg -i input.mov -vf "scale=-2:1080" -c:v libx264 -crf 26 -preset slow -c:a aac -b:a 128k -movflags +faststart videos/intro.mp4
 ```
 
-If it is still over 50 MB, raise `-crf` to 28–30 or use `scale=-2:720`.
+If it is still over 50 MB, raise `-crf` to 28 to 30 or use `scale=-2:720`.
+The same command, with `media/classmates.mp4` as the output, works for a video
+recording of the classmate talk.
 
 Poster frame from two seconds in:
 
@@ -111,10 +170,10 @@ Poster frame from two seconds in:
 ffmpeg -ss 2 -i videos/intro.mp4 -frames:v 1 -q:v 3 images/intro-poster.jpg
 ```
 
-Audio excerpt, mono speech mp3, with metadata stripped:
+Audio recording, mono speech mp3, with metadata stripped:
 
 ```bash
-ffmpeg -i talk.wav -map_metadata -1 -ac 1 -c:a libmp3lame -b:a 96k audio/classmate-talk.mp3
+ffmpeg -i talk.wav -map_metadata -1 -ac 1 -c:a libmp3lame -b:a 96k media/classmates.mp3
 ```
 
 ## Deployment

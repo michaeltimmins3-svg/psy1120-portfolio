@@ -1,453 +1,176 @@
-# Placeholder checklist
+# Placeholder and asset checklist
 
-Every `[placeholder]` in `index.html`, by line number and section. Line numbers shift as you edit, so search for the text if a line has moved.
+Everything still to supply, by section. Search `index.html` for the exact text (every prose placeholder starts `[Write here:`). Edit mode (`?edit=1`, see README) covers all visible text; alt text, transcripts and the Spot the slop notes are edited in the files.
 
+## Hero and specimen analysis
 
-## Hero
-
-- [ ] L56: [One line on what this is: AI-generated imagery in hospitality and food advertising, what it does to the people who have to trust it, and what a designer can do about it.]
-- [ ] L69: [Fallback for browsers that cannot play video: a one-line summary of the intro and a link to watch it elsewhere.]
-- [ ] L72: [What the intro video shows, how long it runs, and what the viewer should take from it.]
-- [ ] L76: [Full transcript of the intro video, including any on-screen text that is not spoken.]
-- [ ] L89: [Describe the image: the dish, the platform, and the label or markers visible. Do not call it AI-generated unless a label or source says so.]
-- [ ] L92: [Platform · Venue A]
-- [ ] L92: [date captured]
-- [ ] L96: [Describe the image and the markers you coded in it.]
-- [ ] L98: [n]
-- [ ] L99: [Platform · Venue B]
-- [ ] L99: [date captured]
-- [ ] L103: [Describe the image and the markers you coded in it.]
-- [ ] L105: [n]
-- [ ] L106: [Independent · Venue C]
-- [ ] L106: [date captured]
-- [ ] L110: [Describe the image and how its source is known to be a photograph.]
-- [ ] L113: [Independent · Venue D]
-- [ ] L113: [date captured]
-- [ ] L117: [Describe the image and the markers you coded in it.]
-- [ ] L119: [n]
-- [ ] L120: [Platform · Venue E]
-- [ ] L120: [date captured]
-- [ ] L126: [N]
-- [ ] L128: [Headline finding]
-- [ ] L129: [N]
+- [ ] `[Write here: subtitle line]`
+- [ ] `[Write here: under the video, paragraph 1]`
+- [ ] `[Write here: under the video, paragraph 2]`
+- [ ] `[Write here: what a specimen analysis is, paragraph 1]`
+- [ ] `[Write here: what a specimen analysis is, paragraph 2]`
+- [ ] `[Write here: how the specimen analysis was done]`
+- [ ] Alt text: `[Write here: alt text, specimen A]`, `[Write here: alt text, specimen B]`, `[Write here: alt text, specimen C]`, `[Write here: alt text, specimen D]`, `[Write here: alt text, specimen E]`, `[Write here: alt text, specimen F]`
+- [ ] Fields: `[source type]` x6, `[date]` x6, `[n]` x4
 
 ## 01 Overview
 
-- [ ] L144: [One sentence: what this section sets up.]
-- [ ] L165: [Two or three sentences on the rise of AI-generated imagery in advertising and why hospitality and food is the worked case. What "slop" means here, and why it matters to the people who see it.]
-- [ ] L167: [What you were asked to do, or set yourself. Who the stakeholder is, what the brief was, and what constraints you worked within.]
-- [ ] L172: [One or two sentences, e.g. "Diners who choose a venue from its imagery need to know what is real, because …"]
-- [ ] L180: [What do AI-generated food images in hospitality listings look like, and how often are they labelled?]
-- [ ] L185: [How do viewers describe their reaction when they suspect or learn an image is AI-generated?]
-- [ ] L190: [What design response protects diner trust?]
-- [ ] L200: [User group]
-- [ ] L201: [One or two lines: who they are and what they are trying to do.]
-- [ ] L205: [User group]
-- [ ] L206: [One or two lines.]
-- [ ] L210: [e.g. The venue, the platform]
-- [ ] L211: [Affected but not a user. One or two lines on what they stand to gain or lose.]
+- [ ] `[Write here: context, paragraph 1]`
+- [ ] `[Write here: context, paragraph 2]`
+- [ ] `[Write here: design challenge, paragraph 1]`
+- [ ] `[Write here: design challenge, paragraph 2]`
+- [ ] `[Write here: problem statement]`
+- [ ] `[Write here: primary user group]`
+- [ ] `[Write here: primary user, paragraph]`
+- [ ] `[Write here: secondary user group]`
+- [ ] `[Write here: secondary user, paragraph]`
+- [ ] `[Write here: stakeholder]`
+- [ ] `[Write here: stakeholder, paragraph]`
+- [ ] `[Write here: how to read the site]`
+- [ ] `[Write here: how the sections build on each other]`
+- [ ] `[Write here: research question 1]`
+- [ ] `[Write here: research question 2]`
+- [ ] `[Write here: research question 3]`
 
 ## 02 Evidence
 
-- [ ] L229: [One sentence: the theory and literature that framed the research questions.]
-- [ ] L234: [Framing paragraph: what the evidence base covers and how it shaped the research questions.]
-- [ ] L241: [e.g. Processing fluency]
-- [ ] L242: [One or two lines on what it predicts about smooth, too-perfect imagery.]
-- [ ] L242: [Author]
-- [ ] L242: [Year]
-- [ ] L246: [e.g. Expectation–disconfirmation]
-- [ ] L247: [What happens when the plate that arrives does not match the plate that was promised.]
-- [ ] L247: [Author]
-- [ ] L247: [Year]
-- [ ] L251: [e.g. The uncanny valley]
-- [ ] L252: [Why almost-right is worse than clearly wrong.]
-- [ ] L252: [Author]
-- [ ] L252: [Year]
-- [ ] L257: [What the law predicts: attractive designs are judged easier to use and more trustworthy. Then the boundary: the effect only holds while the viewer believes the image is authentic.]
-- [ ] L257: [Author]
-- [ ] L257: [Year]
-- [ ] L263: [Trust and credibility of interface imagery, visual deception, and disclosure and labelling of synthetic food imagery (Califano & Spence, 2024).]
-- [ ] L264: [What the literature leaves open: the gap this case study addresses.]
-- [ ] L269: [Describe the diagram: what each box is and how the arrows connect theory to the three research strands.]
-- [ ] L271: [Conceptual framework linking the theory above to the three research strands. Say what it shows and what follows from it.]
-- [ ] L276: [Author]
-- [ ] L276: [Year]
-- [ ] L287: [Where it appears in this case]
-- [ ] L292: [Where it appears in this case]
-- [ ] L297: [Where it appears in this case]
-- [ ] L302: [Where it appears in this case]
-- [ ] L307: [Where it appears in this case]
-- [ ] L312: [Where it appears in this case]
-- [ ] L313: [Holds or breaks. This row may be cut.]
-- [ ] L316: [Norman]
-- [ ] L316: [Year]
-- [ ] L317: [Where it appears in this case]
-- [ ] L321: [Author]
-- [ ] L321: [Year]
-- [ ] L322: [Where it appears in this case]
-- [ ] L323: [Holds or breaks]
-- [ ] L342: [Describe the card: dish, how it is styled, any label.]
-- [ ] L343: [listing or page, anonymised]
-- [ ] L344: [Date captured]
-- [ ] L347: [Describe the card: dish, how it is styled, any label.]
-- [ ] L348: [listing or page, anonymised]
-- [ ] L349: [Date captured]
-- [ ] L352: [Describe the card: dish, how it is styled, any label.]
-- [ ] L353: [listing or page, anonymised]
-- [ ] L354: [Date captured]
-- [ ] L357: [Describe the card: dish, how it is styled, any label.]
-- [ ] L358: [listing or page, anonymised]
-- [ ] L359: [Date captured]
-- [ ] L362: [Describe the card: dish, how it is styled, any label.]
-- [ ] L363: [listing or page, anonymised]
-- [ ] L364: [Date captured]
-- [ ] L367: [Describe the card: dish, how it is styled, any label.]
-- [ ] L368: [listing or page, anonymised]
-- [ ] L369: [Date captured]
-- [ ] L374: [listing or page, anonymised]
-- [ ] L375: [Date captured]
-- [ ] L379: [listing or page, anonymised]
-- [ ] L380: [Date captured]
-- [ ] L384: [listing or page, anonymised]
-- [ ] L385: [Date captured]
-- [ ] L389: [listing or page, anonymised]
-- [ ] L390: [Date captured]
-- [ ] L394: [listing or page, anonymised]
-- [ ] L395: [Date captured]
-- [ ] L399: [listing or page, anonymised]
-- [ ] L400: [Date captured]
-- [ ] L405: [What the conveyor is, where it appears on Just Eat, and what follows from seeing these images in motion and in bulk.]
+- [ ] `[Write here: framing, paragraph 1]`
+- [ ] `[Write here: framing, paragraph 2]`
+- [ ] `[Write here: processing fluency card]`
+- [ ] `[Write here: expectations card]`
+- [ ] `[Write here: uncanny valley card]`
+- [ ] `[Write here: UX / HCI, paragraph 1]`
+- [ ] `[Write here: UX / HCI, paragraph 2]`
+- [ ] `[Write here: UX / HCI, paragraph 3]`
+- [ ] `[Write here: framework figure caption]`
+- [ ] `[Write here: principles, paragraph 1]`
+- [ ] `[Write here: principles, paragraph 2]`
+- [ ] `[Write here: principles, paragraph 3]`
+- [ ] `[Write here: Just Eat conveyor, paragraph]`
+- [ ] `[Write here: conveyor caption]`
+- [ ] Alt text: `[Write here: alt text, framework figure]`, `[Write here: alt text, conveyor card 1]`, `[Write here: alt text, conveyor card 2]`, `[Write here: alt text, conveyor card 3]`, `[Write here: alt text, conveyor card 4]`, `[Write here: alt text, conveyor card 5]`, `[Write here: alt text, conveyor card 6]`
+- [ ] Fields: `[Author]` x3, `[Year]` x3, `[Word]`, `[listing, anonymised]` and `[date]` on each of the 6 conveyor cards (the 6 hidden loop duplicates must match; edit mode copies them for you)
 
 ## 03 Methods
 
-- [ ] L420: [One sentence: three strands. A specimen analysis of what is out there, a paired talk on how people react, and a detection test designed but not run.]
-- [ ] L431: [N, about 12]
-- [ ] L431: [date range]
-- [ ] L442: [name the approach and the steps you followed]
-- [ ] L444: [N]
-- [ ] L446: [One more line: e.g. what the paired format and the shared module context may have done to what was said.]
-- [ ] L455: [e.g. Diners rate a dish image as less trustworthy when it carries an AI-generated label.]
-- [ ] L456: [Image type, or disclosure label. Choose one.]
-- [ ] L457: [scale, e.g. 1 to 7]
-- [ ] L458: [e.g. The dish image with no label.]
-- [ ] L459: [e.g. The same image with an AI-generated label.]
-- [ ] L460: [randomly assigned, and how]
-- [ ] L461: [Planned N and how you would recruit.]
-- [ ] L464: [Why it was not run within the module.]
-- [ ] L480: [e.g. Mirror-perfect plating or garnish]
-- [ ] L480: [1 if present, 0 if absent]
-- [ ] L481: [e.g. Uniform, plastic-looking sheen]
-- [ ] L481: [1 if present, 0 if absent]
-- [ ] L482: [e.g. Light with no plausible source, missing or contradictory shadows]
-- [ ] L482: [1 if present, 0 if absent]
-- [ ] L483: [e.g. More food than the plate or box could hold]
-- [ ] L483: [1 if present, 0 if absent]
-- [ ] L484: [e.g. Surfaces no real ingredient has]
-- [ ] L484: [1 if present, 0 if absent]
-- [ ] L485: [e.g. Extra fingers, fused cutlery]
-- [ ] L485: [1 if present, 0 if absent]
-- [ ] L486: [e.g. Letters on packaging or menus that are not words]
-- [ ] L486: [1 if present, 0 if absent]
-- [ ] L487: [e.g. Impossible camera angle or plate geometry]
-- [ ] L487: [1 if present, 0 if absent]
-- [ ] L488: [e.g. "AI-generated" or similar wording on the image or listing]
-- [ ] L495: [Describe the completed coding sheet: the columns, an example row, and what a reader should notice.]
-- [ ] L497: [Completed coding sheet from the specimen analysis. Say what it shows and what follows from it.]
-- [ ] L501: [One line: what the specimen analysis taught you to look for. Each tile is one recurring marker, with an example.]
-- [ ] L505: [Describe the image and point at the marker.]
-- [ ] L507: [Tell 1]
-- [ ] L507: [e.g. Cutlery that melts into the plate. What follows from it.]
-- [ ] L511: [Describe the image and point at the marker.]
-- [ ] L513: [Tell 2]
-- [ ] L513: [e.g. Text on packaging that is not words. What follows from it.]
-- [ ] L517: [Describe the image and point at the marker.]
-- [ ] L519: [Tell 3]
-- [ ] L519: [e.g. Impossible lighting, no shadows. What follows from it.]
-- [ ] L523: [Describe the image and point at the marker.]
-- [ ] L525: [Tell 4]
-- [ ] L525: [e.g. A portion no box could hold. What follows from it.]
-- [ ] L529: [Describe the image and point at the marker.]
-- [ ] L531: [Tell 5]
-- [ ] L531: [e.g. Food with no texture. What follows from it.]
-- [ ] L535: [Describe the image and point at the marker.]
-- [ ] L537: [Tell 6]
-- [ ] L537: [e.g. Too-perfect symmetry. What follows from it.]
-- [ ] L543: [One or two sentences: why three strands, and which kind of triangulation this is, in the Week 3 terms.]
-- [ ] L548: [Week 3 term, e.g. construct validity: markers stand in for "AI-generated"]
-- [ ] L553: [Week 3 term, e.g. external validity]
-- [ ] L558: [Week 3 term, e.g. what the protocol would need to control]
-- [ ] L561: [Where the strands agree, where they pull apart, and what that does to confidence in the findings.]
+- [ ] `[Write here: methods intro]`
+- [ ] `[Write here: specimen analysis method, paragraph 1]`
+- [ ] `[Write here: specimen analysis method, paragraph 2]`
+- [ ] `[Write here: talking it through, paragraph 1]`
+- [ ] `[Write here: talking it through, paragraph 2]`
+- [ ] `[Write here: pull quote above the recording]`
+- [ ] `[Write here: recording caption]`
+- [ ] `[Write here: pull quote below the recording]`
+- [ ] `[Write here: stakeholder review method]`
+- [ ] `[Write here: limits, paragraph 1]`
+- [ ] `[Write here: limits, paragraph 2]`
 
 ## 04 Findings
 
-- [ ] L576: [One sentence: the headline result.]
-- [ ] L581: [Headline result in one paragraph. Lead with the pattern that matters most across specimens and the talk, and point at the table or quote that shows it. Describe specimens one by one or in groups; do not give totals or percentages.]
-- [ ] L599: [Platform · Venue A]
-- [ ] L599: [e.g. gloss, symmetry]
-- [ ] L599: [n]
-- [ ] L599: [Yes / No]
-- [ ] L599: [—]
-- [ ] L600: [Platform · Venue B]
-- [ ] L600: [Markers]
-- [ ] L600: [n]
-- [ ] L600: [Yes / No]
-- [ ] L600: [—]
-- [ ] L601: [Independent · Venue C]
-- [ ] L601: [Markers]
-- [ ] L601: [n]
-- [ ] L601: [Yes / No]
-- [ ] L601: [—]
-- [ ] L602: [Independent · Venue D]
-- [ ] L602: [Markers]
-- [ ] L602: [n]
-- [ ] L602: [Yes / No]
-- [ ] L602: [—]
-- [ ] L603: [Source type · Venue]
-- [ ] L603: [Markers]
-- [ ] L603: [n]
-- [ ] L603: [Yes / No]
-- [ ] L603: [—]
-- [ ] L604: [Source type · Venue]
-- [ ] L604: [Markers]
-- [ ] L604: [n]
-- [ ] L604: [Yes / No]
-- [ ] L604: [—]
-- [ ] L605: [Source type · Venue]
-- [ ] L605: [Markers]
-- [ ] L605: [n]
-- [ ] L605: [Yes / No]
-- [ ] L605: [—]
-- [ ] L606: [Source type · Venue]
-- [ ] L606: [Markers]
-- [ ] L606: [n]
-- [ ] L606: [Yes / No]
-- [ ] L606: [—]
-- [ ] L607: [Source type · Venue]
-- [ ] L607: [Markers]
-- [ ] L607: [n]
-- [ ] L607: [Yes / No]
-- [ ] L607: [—]
-- [ ] L608: [Source type · Venue]
-- [ ] L608: [Markers]
-- [ ] L608: [n]
-- [ ] L608: [Yes / No]
-- [ ] L608: [—]
-- [ ] L609: [Source type · Venue]
-- [ ] L609: [Markers]
-- [ ] L609: [n]
-- [ ] L609: [Yes / No]
-- [ ] L609: [—]
-- [ ] L610: [Source type · Venue]
-- [ ] L610: [Markers]
-- [ ] L610: [n]
-- [ ] L610: [Yes / No]
-- [ ] L610: [Add or delete rows to match your set.]
-- [ ] L617: [Describe the grid: specimens down the side, the eight markers across the top, and which cells are filled.]
-- [ ] L619: [Which markers appear in which specimen, as a grid. Say what pattern a reader should see and what follows from it. Delete this figure if the table is enough.]
-- [ ] L625: [Theme 1 name]
-- [ ] L626: [A short verbatim quote that carries the theme. Do not invent.]
-- [ ] L627: [Classmate A]
-- [ ] L630: [Theme 2 name]
-- [ ] L631: [A short verbatim quote.]
-- [ ] L632: [Classmate B]
-- [ ] L635: [Theme 3 name]
-- [ ] L636: [A short verbatim quote.]
-- [ ] L637: [Classmate A / Classmate B]
-- [ ] L645: [Title for the excerpt, e.g. "Finding out it wasn't real"]
-- [ ] L647: [First chosen quote, verbatim.]
-- [ ] L648: [Classmate A]
-- [ ] L653: [Fallback: your browser cannot play this audio. The transcript is below.]
-- [ ] L655: [Length, e.g. 1 min 20 s]
-- [ ] L658: [Second chosen quote, verbatim.]
-- [ ] L659: [Classmate B]
-- [ ] L664: [Transcript of the excerpt. Label speakers Classmate A and Classmate B, and remove anything that could identify either of them.]
-- [ ] L673: [Short, memorable name for the insight]
-- [ ] L674: [One to three sentences: what the evidence showed and what it means for the design. Point at the evidence: a specimen row, a theme, a quote.]
-- [ ] L680: [Short, memorable name for the insight]
-- [ ] L681: [One to three sentences, as above.]
-- [ ] L687: [Short, memorable name for the insight]
-- [ ] L688: [One to three sentences. Add a fourth block if you have one; delete this one if you do not.]
-- [ ] L698: [e.g. Which markers recur across the specimens, and whether labels appear at all.]
-- [ ] L699: [e.g. The language two viewers use when they suspect an image is AI-generated.]
-- [ ] L705: [N, about 12]
-- [ ] L715: [How the insights translate into design requirements. This paragraph is the bridge into the next section.]
+- [ ] `[Write here: headline, paragraph 1]`
+- [ ] `[Write here: headline, paragraph 2]`
+- [ ] `[Write here: specimen table caption]`
+- [ ] `[Write here: quote 1]`
+- [ ] `[Write here: what this quote shows]` (one under each of the 6 quotes)
+- [ ] `[Write here: quote 2]`
+- [ ] `[Write here: quote 3]`
+- [ ] `[Write here: quote 4]`
+- [ ] `[Write here: quote 5]`
+- [ ] `[Write here: quote 6]`
+- [ ] `[Write here: insight 1 title]`
+- [ ] `[Write here: insight 1, paragraph]`
+- [ ] `[Write here: insight 2 title]`
+- [ ] `[Write here: insight 2, paragraph]`
+- [ ] `[Write here: insight 3 title]`
+- [ ] `[Write here: insight 3, paragraph]`
+- [ ] `[Write here: what this evidence can show, paragraph 1]`
+- [ ] `[Write here: what this evidence can show, paragraph 2]`
+- [ ] `[Write here: what this evidence can show, paragraph 3]`
+- [ ] `[Write here: what it cannot show, paragraph 1]`
+- [ ] `[Write here: what it cannot show, paragraph 2]`
+- [ ] `[Write here: what it cannot show, paragraph 3]`
+- [ ] `[Write here: what this means for the design]`
+- [ ] Fields: `[markers]` x6, `[label]` x6, `[note]` x6
 
 ## 05 Design
 
-- [ ] L730: [One sentence: what you designed and for whom.]
-- [ ] L735: [One paragraph on how the findings translated into the artefacts below: a labelling pattern, a listing page, a disclosure flow, etc.]
-- [ ] L743: [Describe the portrait. Use an illustration or licensed stock image, not a real participant.]
-- [ ] L746: [Persona name]
-- [ ] L747: [One-line descriptor, e.g. 34, orders through delivery apps, eats out twice a month]
-- [ ] L751: [Two or three goals, grounded in the research]
-- [ ] L752: [Two or three frustrations]
-- [ ] L753: [How they actually find, judge and choose food and venues]
-- [ ] L755: [A representative quote drawn from the classmate talk. Do not invent.]
-- [ ] L761: [Describe the portrait. Use an illustration or licensed stock image, not a real participant.]
-- [ ] L764: [Persona name]
-- [ ] L765: [One-line descriptor]
-- [ ] L769: [Two or three goals]
-- [ ] L770: [Two or three frustrations]
-- [ ] L771: [Behaviours drawn from the research]
-- [ ] L773: [A representative quote drawn from the classmate talk. Do not invent.]
-- [ ] L780: [Describe the empathy map quadrants and the two or three entries that most shaped the design.]
-- [ ] L782: [Empathy map for the primary persona. Say what it shows and what follows from it.]
-- [ ] L788: [Describe the current-state journey: the stages, where trust is at stake, and the pain point the design targets.]
-- [ ] L790: [Current-state journey map. Say what it shows and what follows from it.]
-- [ ] L794: [Describe the future-state journey and what changes at the stage the design intervenes.]
-- [ ] L796: [Future-state journey map. Say what it shows and what follows from it.]
-- [ ] L803: [Describe the screen and the element that carries the disclosure or labelling pattern.]
-- [ ] L805: [Screen 1]
-- [ ] L805: [e.g. Venue listing. What it shows and why.]
-- [ ] L809: [Describe the screen.]
-- [ ] L811: [Screen 2]
-- [ ] L811: [e.g. Image detail with provenance. What it shows and why.]
-- [ ] L815: [Describe the screen.]
-- [ ] L817: [Screen 3]
-- [ ] L817: [e.g. Order confirmation. What it shows and why.]
-- [ ] L830: [Artefact name, e.g. Venue listing card]
-- [ ] L843: [Describe the v1 artefact and the specific element you went on to change.]
-- [ ] L845: [v1: what it is, e.g. first wireframe]
-- [ ] L850: [Describe the v2 artefact and what is different from v1.]
-- [ ] L852: [v2: what prompted the revision]
-- [ ] L858: [What is different between v1 and v2, in one or two sentences.]
-- [ ] L859: [Which finding drove the change, and what you expected it to fix. Point at the insight by name.]
-- [ ] L880: [Stakeholder review (n=1), or: No user evaluation took place]
-- [ ] L881: [What was evaluated, e.g. v1 and v2 of the venue listing card]
-- [ ] L883: [The artefact and version, and the question you asked about it.]
-- [ ] L884: [Who, and how many. If a practitioner: "This person is not the target user."]
-- [ ] L885: [A verbatim quote from the review. Do not invent.]
-- [ ] L886: [The change the evaluation led to, or "None: the review came after v2".]
-- [ ] L887: [The next question, with whom, and how: e.g. run the Strand 3 protocol with diners.]
-- [ ] L889: [If no user evaluation took place, say so plainly here, in one sentence, and turn the fields above into the protocol: participants, task, measures, success criteria.]
-- [ ] L895: [Describe the prototype screen or flow and the state it is shown in.]
-- [ ] L897: [Prototype. Say what it shows and what follows from it.]
-- [ ] L923: [Describe this image without giving away which one it is.]
-- [ ] L926: [Photographed (source known)]
-- [ ] L926: [Source, date]
-- [ ] L930: [Describe this image without giving away which one it is.]
-- [ ] L933: [Labelled AI]
-- [ ] L933: [Source, date]
-- [ ] L940: [What settles it: the label or source, and the markers a viewer could have spotted.]
-- [ ] L948: [Describe this image without giving away which one it is.]
-- [ ] L951: [Labelled AI]
-- [ ] L951: [Source, date]
-- [ ] L955: [Describe this image without giving away which one it is.]
-- [ ] L958: [Photographed (source known)]
-- [ ] L958: [Source, date]
-- [ ] L965: [What settles it.]
-- [ ] L973: [Describe this image without giving away which one it is.]
-- [ ] L976: [Photographed (source known)]
-- [ ] L976: [Source, date]
-- [ ] L980: [Describe this image without giving away which one it is.]
-- [ ] L983: [Labelled AI]
-- [ ] L983: [Source, date]
-- [ ] L990: [What settles it. Add or delete pairs to reach your N.]
+- [ ] `[Write here: design intro, paragraph 1]`
+- [ ] `[Write here: design intro, paragraph 2]`
+- [ ] `[Write here: persona 1 name]`
+- [ ] `[Write here: persona 1 descriptor]`
+- [ ] `[Write here: persona 1 goals]`
+- [ ] `[Write here: persona 1 frustrations]`
+- [ ] `[Write here: persona 1 behaviours]`
+- [ ] `[Write here: persona 1 quote]`
+- [ ] `[Write here: persona 2 name]`
+- [ ] `[Write here: persona 2 descriptor]`
+- [ ] `[Write here: persona 2 goals]`
+- [ ] `[Write here: persona 2 frustrations]`
+- [ ] `[Write here: persona 2 behaviours]`
+- [ ] `[Write here: persona 2 quote]`
+- [ ] `[Write here: empathy map caption]`
+- [ ] `[Write here: empathy map, paragraph]`
+- [ ] `[Write here: current journey map caption]`
+- [ ] `[Write here: current journey, paragraph]`
+- [ ] `[Write here: future journey map caption]`
+- [ ] `[Write here: future journey, paragraph]`
+- [ ] `[Write here: wireframe 1 caption]`
+- [ ] `[Write here: wireframe 2 caption]`
+- [ ] `[Write here: wireframe 3 caption]`
+- [ ] `[Write here: wireframes, paragraph]`
+- [ ] `[Write here: version 1 caption]`
+- [ ] `[Write here: version 2 caption]`
+- [ ] `[Write here: what changed and why]`
+- [ ] `[Write here: what was evaluated]`
+- [ ] `[Write here: what they said, paragraph]`
+- [ ] `[Write here: reviewer quote]`
+- [ ] `[Write here: what I changed, paragraph]`
+- [ ] `[Write here: Spot the slop, paragraph]`
+- [ ] Alt text: `[Write here: alt text, persona 1 portrait]`, `[Write here: alt text, persona 2 portrait]`, `[Write here: alt text, empathy map]`, `[Write here: alt text, current journey map]`, `[Write here: alt text, future journey map]`, `[Write here: alt text, wireframe 1]`, `[Write here: alt text, wireframe 2]`, `[Write here: alt text, wireframe 3]`, `[Write here: alt text, version 1]`, `[Write here: alt text, version 2]`
 
 ## 06 Reflection and ethics
 
-- [ ] L1014: [One sentence.]
-- [ ] L1020: [What worked, what did not, and what you would do differently. Be specific about one decision the evidence showed to be wrong, and how you found out.]
-- [ ] L1027: [Where the pull in each direction came from, and how you resolved it or chose to hold it.]
-- [ ] L1031: [As above.]
-- [ ] L1034: [Tension 3]
-- [ ] L1034: […]
-- [ ] L1035: [As above. Delete if you only have two.]
-- [ ] L1053: [Adjust the marked rung if your reading differs.]
-- [ ] L1056: [Why "consultation": what they were asked, and what they could not change.]
-- [ ] L1057: [State it plainly, e.g. "I did. They shaped what I heard, not what I decided."]
-- [ ] L1058: [What consultation can and cannot claim about the people a design is for.]
-- [ ] L1059: [Who, at what stage, with what power, over how many sessions.]
-- [ ] L1074: [Which]
-- [ ] L1074: [One line]
-- [ ] L1075: [Which]
-- [ ] L1075: [One line]
-- [ ] L1076: [Which]
-- [ ] L1076: [One line]
-- [ ] L1077: [Which]
-- [ ] L1077: [One line]
-- [ ] L1078: [Which]
-- [ ] L1078: [One line]
-- [ ] L1086: [One sharp sentence that states your ethical position on the practice.]
-- [ ] L1099: [Approval or reference line, e.g. module ethics approval reference and date.]
-- [ ] L1100: [How that connection could bias my reading of the specimens and the talk, and what I did to check it.]
-- [ ] L1104: [The wider ethics of the topic: consumer deception, disclosure norms, provenance of training data, effects on food photographers and small venues.]
+- [ ] `[Write here: reflection, paragraph 1]`
+- [ ] `[Write here: reflection, paragraph 2]`
+- [ ] `[Write here: reflection, paragraph 3]`
+- [ ] `[Write here: ethics, consent and anonymity]`
+- [ ] `[Write here: ethics, how AI was used]`
+- [ ] `[Write here: wider ethics]`
 
 ## 07 References
 
-- [ ] L1130: [Initial]
-- [ ] L1130: [Initial]
-- [ ] L1130: [Title of the article]
-- [ ] L1130: [Journal]
-- [ ] L1130: [volume]
-- [ ] L1130: [issue]
-- [ ] L1130: [pages]
-- [ ] L1130: [https://doi.org/…]
-- [ ] L1131: [Author, A. A. (Year). Source for theory card 1, e.g. processing fluency. Journal, volume(issue), pages. https://doi.org/…]
-- [ ] L1132: [Author, B. B. (Year). Source for theory card 2, e.g. expectation–disconfirmation. Journal, volume(issue), pages. https://doi.org/…]
-- [ ] L1133: [Author, C. C. (Year). Source for theory card 3, e.g. the uncanny valley. Journal, volume(issue), pages. https://doi.org/…]
-- [ ] L1134: [Author, D. D. (Year). Source for the Aesthetic–Usability Effect. Journal or book. https://doi.org/…]
-- [ ] L1135: [Author, E. E. (Year). Source for the taught UX principles table, e.g. the module reading or lecture. Title. Publisher or URL.]
-- [ ] L1136: [Norman, D. A. (Year). Source for cognition and emotion. Title. Publisher.]
-- [ ] L1137: [Author, F. F. (Year). Source for the four threads of experience. Title. Publisher.]
-- [ ] L1138: [Initial]
-- [ ] L1138: [Second Author, Initial]
-- [ ] L1138: [& further authors]
-- [ ] L1138: [Title]
-- [ ] L1138: [Journal or source]
-- [ ] L1138: [volume(issue), pages]
-- [ ] L1138: [https://doi.org/…]
+- [ ] `[Write here: reference for theory card 1, processing fluency]`
+- [ ] `[Write here: reference for theory card 2, expectations]`
+- [ ] `[Write here: reference for theory card 3, uncanny valley]`
+- [ ] Fields: `[Initial]` x2, `[Title of the article]`, `[Journal]`, `[volume]`, `[issue]`, `[pages]`, `[https://doi.org/…]`
 
 ## 08 Appendix
 
-- [ ] L1160: [If there are none, replace the rows with one row that says so.]
-- [ ] L1171: [File path, e.g. images/persona-01.png]
-- [ ] L1171: [Tool, version]
-- [ ] L1171: [Full prompt, verbatim]
-- [ ] L1171: [YYYY-MM-DD]
-- [ ] L1171: [Section and figure]
-- [ ] L1172: [File path]
-- [ ] L1172: [Tool, version]
-- [ ] L1172: [Full prompt, verbatim]
-- [ ] L1172: [YYYY-MM-DD]
-- [ ] L1172: [Section and figure]
-- [ ] L1173: [File path]
-- [ ] L1173: [Tool, version]
-- [ ] L1173: [Full prompt, verbatim]
-- [ ] L1173: [YYYY-MM-DD]
-- [ ] L1173: [Section and figure]
-- [ ] L1182: [Planning: tool, what you asked it, and what you kept or rejected.]
-- [ ] L1183: [Finding sources: tool, the searches, and which references came from it. Each was read in full.]
-- [ ] L1184: [Site build: the HTML, CSS and JavaScript for this page were drafted with an AI coding assistant. Name the tool and say what you changed.]
-- [ ] L1191: [Where a full URL would identify an anonymised venue, give the platform's address here and keep the full URL in your private records.]
-- [ ] L1201: [Platform]
-- [ ] L1201: [URL]
-- [ ] L1201: [YYYY-MM-DD]
-- [ ] L1202: [Platform]
-- [ ] L1202: [URL]
-- [ ] L1202: [YYYY-MM-DD]
-- [ ] L1203: [Platform]
-- [ ] L1203: [URL]
-- [ ] L1203: [YYYY-MM-DD]
-- [ ] L1204: [Platform]
-- [ ] L1204: [URL]
-- [ ] L1204: [YYYY-MM-DD]
-- [ ] L1205: [Platform]
-- [ ] L1205: [URL]
-- [ ] L1205: [YYYY-MM-DD]
-- [ ] L1206: [URL]
-- [ ] L1206: [YYYY-MM-DD]
-- [ ] L1207: [Platform, one row each if they differ]
-- [ ] L1207: [URL]
-- [ ] L1207: [YYYY-MM-DD]
-- [ ] L1208: [Platform, one row each if they differ]
-- [ ] L1208: [URL]
-- [ ] L1208: [YYYY-MM-DD]
-- [ ] L1209: [Specimens S06–S12 not shown as images]
-- [ ] L1209: [Platform]
-- [ ] L1209: [URL]
-- [ ] L1209: [YYYY-MM-DD]
+- [ ] Fields: `[asset]` x3, `[tool, version]` x3, `[prompt]` x3, `[YYYY-MM-DD]` x11, `[where used]` x3, `[platform]` x7, `[URL]` x8
 
 ## Footer
 
-- [ ] L1222: [One-line credit or rights note for the artefacts on this page]
+- [ ] `[Write here: footer credit line]`
+
+## Spot the slop (js/spot-pairs.js)
+
+- [ ] `[Write here: what settles pair 1]`, `[Write here: what settles pair 2]`, `[Write here: what settles pair 3]`
+- [ ] Set `ai: "a"` or `"b"` for each pair to match the real answer (the current values are only examples)
+
+## Transcripts (optional, hidden until filled)
+
+- [ ] Intro video: search `TRANSCRIPT: intro video`
+- [ ] Classmate recording: search `TRANSCRIPT: classmate recording`
+
+## Assets to supply
+
+- [ ] `videos/intro.mp4`, `videos/intro.vtt`, `images/intro-poster.jpg`
+- [ ] `images/specimen-01.jpg` to `images/specimen-06.jpg`
+- [ ] `images/conveyor-01.jpg` to `images/conveyor-06.jpg`
+- [ ] `media/classmates.mp3` **or** `media/classmates.mp4`
+- [ ] `images/persona-01.png`, `images/persona-02.png`
+- [ ] `images/wire-01.png`, `images/wire-02.png`, `images/wire-03.png`
+- [ ] `images/wire-v1.png`, `images/wire-v2.png`
+- [ ] `images/spot-01-a.jpg`, `spot-01-b.jpg`, `spot-02-a.jpg`, `spot-02-b.jpg`, `spot-03-a.jpg`, `spot-03-b.jpg`
+
+Already supplied: `images/fig-01-framework.png`, `images/fig-04-empathy-map.png`, `images/fig-05-journey-current.png`, `images/fig-06-journey-future.png`.
