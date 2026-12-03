@@ -27,6 +27,13 @@
     .yt__frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .yt__label { margin: .5rem 0 0; text-align: center; }
     @media (prefers-reduced-motion: reduce) { .yt__icon { transition: none; } }
+    /* Citation links inside the teal problem statement box */
+    .statement .cite { color: #fff; text-decoration: underline; }
+    @media print { .statement .cite { color: var(--accent); } }
+    /* Spot the slop: key indicators table, compact and phone-friendly */
+    .table--indicators { font-size: .9rem; margin-bottom: var(--space-m); }
+    .table--indicators th, .table--indicators td { padding-top: .45rem; padding-bottom: .45rem; }
+    .table--indicators tbody th { width: 34%; }
   </style>
 </head>
 <body id="top">
@@ -57,7 +64,7 @@
   <main id="main" tabindex="-1">
 
     <!-- ================================================================
-         Hero: title band, intro video, prose, visual content analysis (pilot)
+         Hero: title band, intro video, prose, visual content analysis (proposed)
          ================================================================ -->
     <section class="hero" aria-labelledby="project-title">
       <div class="hero__band">
@@ -66,7 +73,7 @@
           <h1 id="project-title" class="hero__title" data-editable><span class="hero__slop">Slop</span> on the Menu</h1>
           <div class="hero__sub">
             <!-- EDIT: hero / subtitle -->
-            <p class="hero__lede" data-editable>AI-generated food imagery in delivery apps and menus, and how design can keep diners' trust.</p>
+            <p class="hero__lede" data-editable>How AI-made beverage and meal photos are changing what consumer trust, think and act upon and what media designers can do about it</p>
             <a class="hero__jump" href="#overview">Start reading <span aria-hidden="true">↓</span></a>
           </div>
         </div>
@@ -93,24 +100,24 @@
 
           <div class="prose hero__prose">
             <!-- EDIT: hero / under video 1 -->
-            <p data-editable>I kept getting the same small "ick" from AI-generated food adverts, and wondered whether an image like that would pull me towards a restaurant or push me away. This site is a UX case study of that question, built around Just Eat's 2026 AI menu trial. My argument: a polished image only earns trust while people believe it is real, and a label did not rescue clearly flawed images.</p>
+            <p data-editable>Everytime i scroll or walk past an AI-generated hospitality advert, I get the same small, almost unexplainable, ‘ick’. And as the advent of generative AI in marketing grows exponentially, it poses the question: If you were choosing a restaurant or bar, what would seeing that image encourage you to do? Sway towards that venue or sway you further away.</p>
             <!-- EDIT: hero / under video 2 -->
-            <p data-editable>About 15 to 20 minutes, top to bottom. The interactive parts are the Just Eat conveyor, the classmate recordings and Spot the slop.</p>
+            <p data-editable>This site is a UX case study of that question, using Just Eat’s 2026 AI menu as a working case. My argument is that a polished image only earns trust as long as viewers believe what they are seeing is authentic, and a label did not rescue clearly flawed images.</p>
           </div>
 
           <div class="specimens">
             <!-- EDIT: visual content analysis heading -->
-            <h2 id="analysis-title" class="specimens__title" data-editable>Visual content analysis (piloted on seven labelled images)</h2>
+            <h2 id="analysis-title" class="specimens__title" data-editable>Visual content analysis (proposed)</h2>
 
             <div class="prose specimens__text">
               <h3 data-editable>What a visual content analysis is</h3>
               <!-- EDIT: visual content analysis / what it is 1 -->
-              <p data-editable>A visual content analysis would score about twelve real listing images, from platforms and independent venues, against eight visible markers. It is a case series, not a survey: it shows what AI food imagery looks like and how it is labelled, not how common it is.</p>
+              <p data-editable>A proposed visual content analysis would examine a small, deliberately chosen set of real listing images (around 12) from large platforms and independent venues, scoring each against a fixed list of visible markers. It is a case study rather than a survey where the aim is to see what AI food imagery looks like in the world of marketing and how it is labelled, not to count how common it is.</p>
               <!-- EDIT: visual content analysis / what it is 2 -->
-              <p data-editable>It has two limits: it cannot prove that an unlabelled image is AI, and a chosen sample cannot measure how widespread AI imagery is.</p>
-              <h3 data-editable>How it was piloted</h3>
-              <!-- EDIT: visual content analysis / how it was piloted -->
-              <p data-editable>I piloted the method on the seven Just Eat images, all labelled as AI, scoring each against the eight markers. The full analysis, about twelve mixed images from platforms and independent venues with a second coder, remains future work.</p>
+              <p data-editable>The method has two clear limits. It cannot prove that an unlabelled image is AIgenerated, and because the sample is chosen on purpose, it cannot say how widespread AI imagery is.</p>
+              <h3 data-editable>Why it is proposed</h3>
+              <!-- EDIT: visual content analysis / why it is proposed -->
+              <p data-editable>I planned to capture and code these images, but due to a heavy load of college assignments I ran out of time before submission. So this section describes the method and outlines the analysis rather than reporting results.</p>
             </div>
           </div>
         </div>
@@ -132,23 +139,23 @@
           <h3 data-editable>Context</h3>
           <div class="prose">
             <!-- EDIT: overview / context 1 -->
-            <p data-editable>Generative AI has made polished imagery cheap and instant, and advertisers have noticed. In food and hospitality the stakes are higher than usual, because a photo is often the only thing a diner has to judge a dish by before paying for it. In this project, "AI slop" means imagery made cheaply, at volume and without care, that misrepresents what is actually being sold. It also has a feel. Looking at it, I know something is wrong before I can say what. The image is clearly trying to tell me something, yet there is nothing behind it: no weight, no sign that anyone made it or meant it. That emptiness leaves room for the ick, a faint, almost physical unease close to the uncanny valley (<a class="cite" href="#ref-mori-2012">Mori, 2012</a>; <a class="cite" href="#ref-diel-et-al-2025">Diel et al., 2025</a>).</p>
+            <p data-editable>The use of Generative AI in marketing has made tidy, polished imagery cheap and instant, which advertisers eagerly implemented at the expense of quality and trust. Important to note that in food and hospitality the states are higher than usual, because a photo is often the ‘thing’ a diner has to judge a dish, the aesthetic, the atmosphere before deciding to dine or attend. Now due to the ambiguous nature of the term ‘AI Slop’, it is best to narrow down a definition to ensure consistent flow and understanding of the site. In this project, ‘AI Slop’ means marketing imagery made cheaply, at volume and lacking care and meaning which results in a misrepresentation of what is being sold. It also has a feel. Looking at it, you know something isn’t right before you can say what that is. An image is there to convey something to the consumer yet there is nothing behind it. No weight, no sign that someone made it, whether it be drinks, food, events, or meant it. That emptiness leaves space for the ‘ick’, a faint almost physical unease close to the uncanny valley idea (<a class="cite" href="#ref-mori-2012">Mori, 2012</a>, <a class="cite" href="#ref-diel-et-al-2025">Diel et al., 2025</a>).</p>
             <!-- EDIT: overview / context 2 -->
-            <p data-editable>The clearest evidence that this is more than a matter of taste came in October 2026, when Just Eat trialled AI-generated menu images. The images were labelled as AI and had been checked, yet still showed dishes that could not exist, and Just Eat apologised and paused the trial <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a>. A label tells diners what an image is; it does not put anything behind it. If labelling and checking together still failed, the problem is not only one of disclosure.</p>
+            <p data-editable>The most notable piece of evidence that this is more than a matter of taste and feeling came recently in OCtober 2026. Where Just Eat trialled AI-generated menu images. The images were labelled as AI and claimed to have been checked yet still showed dishes that could not exist. Just Eat apologies and paused the trial <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a>. See a label tells diners what an image is but fails to project the persuasive enticing feeling demonstrating that is labelling and checking together failed for just eat then the problem is not only one of disclosure</p>
           </div>
 
           <h3 data-editable>The design challenge</h3>
           <div class="prose">
             <!-- EDIT: overview / design challenge 1 -->
-            <p data-editable>How can hospitality imagery stay appealing without misleading the people who order from it? Diners, independent venues and platforms all have a stake in the answer.</p>
+            <p data-editable>Within the design challenge, I identified three stakeholder groups within the answer to how can hospitality marketing imagery stay appealing without misleading the people. Diners, Independent Venues, the Platforms that list them</p>
             <!-- EDIT: overview / design challenge 2 -->
-            <p data-editable>Three aspects are woven through any answer, and they pull against each other. Independent venues rarely have the budget for professional photography, and often lack the time, or the desire, to make extra meals purely to photograph them. Platforms tend to want listings that look enticing, and as many of them as possible, which makes cheap AI imagery attractive. And since August 2026, Article 50(4) of the EU AI Act has required anyone using AI to create images that would falsely appear authentic to disclose them <a class="cite" href="#ref-european-parliament-council-2024">(European Parliament and Council, 2024)</a>, which works against that appeal. The law assumes a label solves the problem; Just Eat suggests it does not. It is like spinning plates: steady one and another wobbles.</p>
+            <p data-editable>Three aspects are woven through any answer, and they pull against each other. Independent venues rarely have the budget for professional photography, and often lack the time, or the desire, to make extra meals purely to photograph them. Platforms tend to want listings that look enticing, and as many of them as possible, which makes cheap AI imagery attractive. And since August 2026, Article 50(4) of the EU AI Act has required anyone using AI to create images that would falsely appear authentic to disclose them <a class="cite" href="#ref-european-parliament-council-2024">(European Parliament and Council, 2024)</a>, which works against that appeal. The law assumes a label solves the problem, Just Eat suggests it does not. It is like spinning plates: steady one and another wobbles.</p>
           </div>
 
           <div class="statement">
             <p class="kicker" data-editable>Problem statement</p>
             <!-- EDIT: overview / problem statement -->
-            <p class="statement__text" data-editable>Diners choosing food from images need to know whether what they see is what they will get. A photo does more than inform: it sets the mood, suggests how fresh and natural the food is, and gets passed to friends. Because emotion is how we assign value <a class="cite" href="#ref-norman-2013">(Norman, 2013)</a>, polished AI imagery, and labels that don't fill the space behind it, leave diners with conflicting feelings and a heavier cognitive load, so choosing gets harder and the venue's advert loses its pull.</p>
+            <p class="statement__text" data-editable>Diners choosing food from images need to know whether what they see is what they will get. A photo does more than inform. It sets the mood, suggests how fresh and natural the food is and gets passed to friends. Because emotion is how we assign value <a class="cite" href="#ref-norman-2013">(Norman, 2013)</a>, polished AI imagery and labels that don't fill the space behind it, leave diners with conflicting feelings and a heavier cognitive load. Choosing gets harder and the venue's advert loses its pull.</p>
           </div>
 
           <h3 data-editable>Who this is for</h3>
@@ -157,26 +164,26 @@
               <p class="kicker" data-editable>Primary user</p>
               <h4 class="who__title" data-editable>Diners who choose by photo</h4>
               <!-- EDIT: overview / primary user -->
-              <p data-editable>Diners like Ewan order quickly, often after work, and decide mostly from photos. When the dish that arrives doesn't match the picture, he feels misled and starts second-guessing every listing. Showing what each image really is would let him choose quickly and confidently again, and keep ordering from independent places.</p>
+              <p data-editable>Diners like Ewan order quickly, often after work and decide mostly from Photos from local websites or delivery platforms. When the dish that arrives doesn't match the picture, he feels misled and starts second-guessing every listing. A design that shows what each image really is would let him choose quickly and confidently again as well as keep ordering from independent places, they trust.</p>
             </article>
             <article class="who__row">
               <p class="kicker" data-editable>Secondary user</p>
               <h4 class="who__title" data-editable>Independent venues</h4>
               <!-- EDIT: overview / secondary user -->
-              <p data-editable>Owners like Pamela need to look as appealing as the chains on a fraction of the budget. AI images are offered to her as the cheap, easy option, but if regulars spot them she risks the trust her business depends on, and she now has a legal duty to disclose realistic AI images without clear guidance on how.</p>
+              <p data-editable>Owners like Pamela need to look as appealing as the chains on a fraction of the budget. AI images are increasingly offered to her as the cheap, easy Option but if regulars spot them she risks the trust her business depends on. She now also has a legal duty to disclose realistic AI images, without clear guidance on how.</p>
             </article>
             <article class="who__row">
               <p class="kicker" data-editable>Stakeholder</p>
               <h4 class="who__title" data-editable>Delivery platforms</h4>
               <!-- EDIT: overview / stakeholder -->
-              <p data-editable>Platforms don't cook the dish, but they carry the trust of the whole marketplace, as Just Eat's apology showed. When they generate or publish realistic AI images, they also take on the AI Act's duty to disclose. Food photographers are affected too, losing work as AI imagery gets cheaper.</p>
+              <p data-editable>Platforms don't choose the dish, but they carry the trust of the whole marketplace, as Just Eat's apology showed. When they generate or publish realistic AI images, they also take on the AI Act's duty to disclose. Food photographers are also losing work as AI imagery gets cheaper.</p>
             </article>
           </div>
 
           <h3 id="route-title" data-editable>Route map</h3>
           <div class="prose">
             <!-- EDIT: overview / route map, how to read the site -->
-            <p data-editable>Read from top to bottom: each section builds on the one before, and the interactive parts sit where they support the argument.</p>
+            <p data-editable>Read from top to bottom, each section builds on the one before, and the interactive parts sit where they support the argument.</p>
             <h4 data-editable>The site itself is part of the work</h4>
             <!-- EDIT: overview / route map, the site itself is part of the work -->
             <p data-editable>This site is part of the work, not just a container for it. Its layout, navigation and video apply the same module principles the case study discusses, and the end of the Design section explains how each choice was made.</p>
@@ -185,7 +192,7 @@
             <ol class="route__list">
               <li><a class="route__item" href="#overview"><span class="route__num">01</span><span class="route__name" data-editable>Overview</span><span class="route__what" data-editable>The problem and who it affects.</span></a></li>
               <li><a class="route__item" href="#evidence"><span class="route__num">02</span><span class="route__name" data-editable>Evidence</span><span class="route__what" data-editable>The psychology, UX research and the Just Eat conveyor.</span></a></li>
-              <li><a class="route__item" href="#methods"><span class="route__num">03</span><span class="route__name" data-editable>Methods</span><span class="route__what" data-editable>Classmate talks, stakeholder review and a pilot image analysis.</span></a></li>
+              <li><a class="route__item" href="#methods"><span class="route__num">03</span><span class="route__name" data-editable>Methods</span><span class="route__what" data-editable>Classmate talks, stakeholder review and the proposed image analysis.</span></a></li>
               <li><a class="route__item" href="#findings"><span class="route__num">04</span><span class="route__name" data-editable>Findings</span><span class="route__what" data-editable>Quotes, three insights, and what the evidence can and cannot show.</span></a></li>
               <li><a class="route__item" href="#design"><span class="route__num">05</span><span class="route__name" data-editable>Design</span><span class="route__what" data-editable>Personas, maps, wireframes, the evaluation and Spot the slop.</span></a></li>
               <li><a class="route__item" href="#reflection"><span class="route__num">06</span><span class="route__name" data-editable>Reflection</span><span class="route__what" data-editable>What worked, what didn't, and the ethics.</span></a></li>
@@ -195,7 +202,7 @@
           </nav>
           <div class="prose">
             <!-- EDIT: overview / route map, how the sections build -->
-            <p data-editable>The sections follow the module's discover, design, evaluate loop: Overview to Findings discover the problem, Design responds to it, and the stakeholder review and Reflection evaluate the response.</p>
+            <p data-editable>The sections follow the module's discover, design, evaluate loop, Overview to Findings discover the problem, Design responds to it, and the stakeholder review and Reflection evaluate the response.</p>
           </div>
 
           <h3 data-editable>Research questions</h3>
@@ -224,9 +231,9 @@
         <div class="section__body">
           <div class="prose">
             <!-- EDIT: evidence / framing 1 -->
-            <p data-editable>This section draws on three psychological ideas, the HCI research on authenticity, and the module principles this case puts under pressure.</p>
+            <p data-editable>Thus sections draws on three Psychological ideas, HCI research on authenticity and module principles this case puts under pressure</p>
             <!-- EDIT: evidence / framing 2 -->
-            <p data-editable>My thesis is that the Aesthetic–Usability effect has a hidden condition: polished images are trusted more only while the viewer believes they are authentic. The rest of the site tests that claim.</p>
+            <p data-editable>The thesis of the portfolio is that the Aesthetic Usability effect has a hidden condition in relation to AI-Generated imagery. Polished images are trusted only when the iewe believes they are authentic, the moment they observe the image and heuristics take over is test as to whether they feel more or less inclined to visit based upon the feeling teh image provides. The rest of the site tests this claim.</p>
           </div>
 
           <h3 data-editable>Psychological theory</h3>
@@ -235,13 +242,13 @@
               <p class="kicker" data-editable>Theory</p>
               <h4 data-editable>Processing fluency</h4>
               <!-- EDIT: evidence / theory card 1 -->
-              <p data-editable>Images that are easy to process feel good, and we mistake that feeling for quality. A too-smooth food image appeals at first, then small errors create a "something's off" feeling that is hard to name. <a class="cite" href="#ref-reber-et-al-2004">(Reber et al., 2004)</a></p>
+              <p data-editable>Images that are easy to process with minimal cognitive processing feel good and we convert (or mistake) that feeling to quality. A hyper-synthetic image may appeal at first glance but then small off putting features create that ‘ick’ feeling that is hard to describe. <a class="cite" href="#ref-reber-et-al-2004">(Reber et al., 2004)</a></p>
             </article>
             <article class="card">
               <p class="kicker" data-editable>Theory</p>
               <h4 data-editable>Expectation–disconfirmation</h4>
               <!-- EDIT: evidence / theory card 2 -->
-              <p data-editable>We judge an experience against what we expected. The photo sets the expectation, so a dish that doesn't match disappoints, even when it tastes fine. <a class="cite" href="#ref-oliver-1980">(Oliver, 1980)</a></p>
+              <p data-editable>We judge an experience against what we expected. The photo sets the expectation. A dish or environment that doesn't match results in disappointment, even if the experience is fine it's not what was expected. On the other hand, an image that promotes no feeling or experience has no basis and extracts any value in the advertisement. <a class="cite" href="#ref-oliver-1980">(Oliver, 1980)</a></p>
             </article>
             <article class="card">
               <p class="kicker" data-editable>Theory</p>
@@ -254,11 +261,11 @@
           <h3 data-editable>UX / HCI: Authenticity</h3>
           <div class="prose">
             <!-- EDIT: evidence / UX HCI 1 -->
-            <p data-editable>HCI has long recognised that how something looks shapes how good we think it is <a class="cite" href="#ref-yablonski-2024">(Yablonski, 2024)</a>, and that experience is emotional as well as functional <a class="cite" href="#ref-norman-2013">(Norman, 2013)</a>. These accounts take authenticity for granted, and research on AI food shows how fragile it is: AI food images were rated more appealing than real ones when their origin was hidden, but rated about as appealing as real ones once it was disclosed <a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a>.</p>
+            <p data-editable>HCI has long recognised that how something looks shapes how good we think it is <a class="cite" href="#ref-yablonski-2024">(Yablonski, 2024)</a>, and that experience is emotional as well as functional <a class="cite" href="#ref-norman-2013">(Norman, 2013)</a>. These accounts take authenticity for granted, and research on AI food shows how fragile it is. AI food images were rated more appealing than real ones when their origin was hidden, but rated about as appealing as real ones once it was disclosed <a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a>.</p>
             <!-- EDIT: evidence / UX HCI 2 -->
-            <p data-editable><a class="cite" href="#ref-diel-et-al-2025">Diel et al. (2025)</a> add that near-realistic, slightly flawed food images were the most unsettling, while stylised ones were not. Disclosure matters beyond food too: across sixteen experiments, <a class="cite" href="#ref-raj-et-al-2026">Raj, Berg and Seamans (2026)</a> found readers rated the same creative writing lower once told it was AI-generated, and the penalty held even when human involvement was added. Either way, what people react to is where something comes from, not only how it looks.</p>
+            <p data-editable>Near realistic looking but slightly flawed images were the most unsettling while stylised ones were not <a class="cite" href="#ref-diel-et-al-2025">(Diel et al., 2025)</a>. However the overall picture is contested in research. Across sixteen experiments, <a class="cite" href="#ref-raj-et-al-2026">Raj, Berg and Seamans (2026)</a> found readers rated the same creative writing lower once told it was AI-generated, and the penalty held even when human involvement was added. Either way it is clear that what people react to is where an image comes from not only how the design looks.</p>
             <!-- EDIT: evidence / UX HCI 3 -->
-            <p data-editable>These studies test images in isolation, not at the moment of choice inside a real listing where labels and checks are already in place. That is exactly where Just Eat failed. I would argue that authenticity, then, is not only whether an image is real, but whether it feels like there is something behind it, or whether it feels empty.</p>
+            <p data-editable>These studies tested images in isolation rather than the moment of choice that exists only within a real listing and advertisement where now labels and checks must already be in place. And that is where Just eating failed. I would argue that authenticity is not only whether an image is real but whether it feels like there is something behind it, a process woven in care for the image and feeling it carries or whether it feels empty.</p>
           </div>
 
           <figure class="figure">
@@ -266,17 +273,17 @@
               <img src="images/fig-01-framework.png" alt="Conceptual framework diagram in five columns joined by arrows: taught principles, psychology underneath, the case (Just Eat, October 2026: labelled, checked, still failed), how I looked, and design response. Below, the central claim: the Aesthetic–Usability effect holds only while the viewer believes the image is authentic.">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
-            <figcaption><span class="figure__num"></span><span data-editable>How the case fits together: principles and psychology frame the Just Eat case, which shapes the methods and the design response, all tied to one claim about authenticity.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>How the case fits together. Principles and psychology frame the Just Eat case, which shapes the methods and the design response, all tied to one claim, Authenticity</span></figcaption>
           </figure>
 
           <h3 data-editable>The principles this case turns on</h3>
           <div class="prose">
             <!-- EDIT: evidence / principles 1 -->
-            <p data-editable>The module's interaction model (goal, perceive, interpret, act, feedback, evaluate) shows that this case breaks down early. The diner perceives the image, but at interpret finds nothing to take in, no sense of "this looks nice, I want to go". There is no question, just a sigh of "AI slop", and the thought of going is dismissed before it ever reaches act. Diners who don't spot it fail later, at evaluate, when the dish doesn't match. Either way, the venue loses.</p>
+            <p data-editable>The module's interaction model (goal, perceive, interpret, act, feedback, evaluate) shows that this case breaks down early. The diner perceives the image but at ‘interpret’ finds nothing to take in, no sense of "This looks nice, I want to go". There is no question, just a sigh of "AI slop", and the thought of going is dismissed before it ever reaches act. Diners who don't spot it fail later, at ‘evaluate’ when the dish doesn't match. Either way, the venue loses!</p>
             <!-- EDIT: evidence / principles 2 -->
-            <p data-editable>The Aesthetic–Usability effect predicts that polish raises perceived quality, but this case shows its boundary: when viewers sense the polish wasn't earned through skill, hours or craft, that there is no process behind it <a class="cite" href="#ref-kruger-et-al-2004">(Kruger et al., 2004)</a>, the effect reverses. The Von Restorff effect further illuminates this: the glossy image still stands out, but for the wrong reason, as a feigned polish that leaves a hollow feeling.</p>
+            <p data-editable>The Aestheitc-Usability effect predicts that polish raises perceived quality but this case highlights its boundaries. Viewers suspect the polish isn’t honest and the effect reverses. The Von Restorff effect further illuminates this because the glossy image still stands out but for the wrong reasons, something feigned that leaves a hollow feeling.</p>
             <!-- EDIT: evidence / principles 3 -->
-            <p data-editable>Tesler's law states that every system has an inherent amount of irreducible complexity that cannot be eliminated, only shifted between the system, the designer and the user <a class="cite" href="#ref-yablonski-2024">(Yablonski, 2024)</a>. Glossy, hyper-polished, synthetic images shift the work of checking onto the diner, when the designer should have carried it by making something real. So are these laws? In status they are heuristics, rules of thumb that hold most of the time. In practice they behave like principles with conditions, meaning they only hold when certain assumptions are also held true. The Aesthetic–Usability effect says that things which look good seem to work better and feel more trustworthy. It quietly assumes that the good looks are real: that they came from care, skill and time. When a diner suspects an image was generated rather than made, that assumption fails, and the effect fails with it. The polish stops being reassuring and starts to put them off.</p>
+            <p data-editable>Tesler's law states that every system has an inherent amount of irreducible complexity that cannot be eliminated, only shifted between the system, the designer and the user <a class="cite" href="#ref-yablonski-2024">(Yablonski, 2024)</a>. Glossy, hyper-polished, synthetic images shift the work of ‘checking’ onto the diner. But the designer should have carried it by making something real. In status theses ‘laws’ are heuristics, rules of thumb that hold most of the time. In practice they behave like principles with conditions, meaning they only hold when certain assumptions are also held true. The Aesthetic-usability effect says that things which look good seem to work better and feel more trustworthy. It assumes that the good looks are real and that they came from care, skill and time. When the consumer suspects an image was generated rather than made the assumption fails and the effect fails with it.</p>
           </div>
 
           <!-- Just Eat conveyor: CSS-only auto-scroll. Pauses on hover, on
@@ -321,7 +328,7 @@
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-07.png"><img src="images/conveyor-07.png" alt="Just Eat listing, labelled "Generata da IA": Cheese Roll, six sushi maki rolls with a yellow filling on a white plate, £3.50."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-07.png"><img src="images/conveyor-07.png" alt="Just Eat listing, labelled &quot;Generata da IA&quot;: Cheese Roll, six sushi maki rolls with a yellow filling on a white plate, £3.50."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <!-- Duplicate set for the loop (hidden from assistive tech) -->
@@ -356,7 +363,7 @@
                 </ul>
               </div>
             </div>
-            <figcaption><span class="figure__num"></span><span data-editable>Images from the Just Eat AI menu trial, as reported by Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a>.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>Images from the Just Eat AI-Generated menu, as reported by Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></span></figcaption>
           </figure>
         </div>
       </div>
@@ -376,13 +383,13 @@
         <div class="section__body">
           <div class="prose">
             <!-- EDIT: methods / intro -->
-            <p data-editable>Two small methods and one documented case, each answering a research question: the case shows what happened, the talks show how people react, and the review tests the design.</p>
+            <p data-editable>Two small methods and one documented case, each answering a research question. The case shows what happened, the talks show how people react, and the review tests the design.</p>
           </div>
 
-          <h3 data-editable>Visual content analysis (piloted on seven labelled images)</h3>
+          <h3 data-editable>Visual content analysis (proposed)</h3>
           <div class="prose">
             <!-- EDIT: methods / visual content analysis 1 -->
-            <p data-editable>I piloted the visual content analysis on the seven Just Eat images, all labelled as AI, using the coding scheme below. The results are in Findings; a fuller analysis is future work.</p>
+            <p data-editable>The proposed visual content analysis at the top of the site is not completed but as mentioned, Proposed. Upon completion it would give Research question 1 a widener base than one case using a similar coding scheme below.</p>
           </div>
 
           <aside class="coding" aria-labelledby="coding-title">
@@ -403,9 +410,9 @@
           <h3 data-editable>Talking it through with classmates</h3>
           <div class="prose">
             <!-- EDIT: methods / classmates 1 -->
-            <p data-editable>I recorded two short conversations with classmates, each under six minutes, asking deliberately provoking questions such as "[your real question]". Both agreed to public use; the recordings appear as faceless video with a consented cover image of each speaker.</p>
+            <p data-editable>I recorded two short conversations with classmates, each under six minutes, asking deliberately provoking questions such as "As you said your bar promotes many events, when they are doing this, would someone have to make the drinks and food?” and “As a mixologist, when on holidays or looking to go out in a new spot, what entices you to want to go to a certain venue” (both paraphrased due to conversational build up and friendly discourse). Both agreed to public use. The recordings appear as faceless video with a consented cover image of each speaker.</p>
             <!-- EDIT: methods / classmates 2 -->
-            <p data-editable>I listened back and picked out moments of noticing, distrust or acceptance. These were informal conversations, not an interview study.</p>
+            <p data-editable>I listened back, reviewed and picked out moments of noticing, distrust, frustration and acceptance. These were informal conversations as mentioned and not an interview or focus group.</p>
           </div>
 
           <!-- Classmate recordings: two YouTube videos, click to play.
@@ -458,15 +465,15 @@
           <h3 data-editable>Stakeholder review</h3>
           <div class="prose">
             <!-- EDIT: methods / stakeholder review -->
-            <p data-editable>A product manager in enterprise software reviewed the live site and the wireframe captions by email on 3 December 2026, answering six set questions; the full exchange is in the linked transcript. Because of an injury, he dictated his reply using an AI assistant. As one practitioner who also helped me develop the ideas, this is informed feedback, not independent evaluation.</p>
+            <p data-editable>A product manager in enterprise software reviewed the live site and the wireframe captions by email on 3 December 2026, answering six set questions, the full exchange is in the linked transcript. Because of an injury, he dictated his reply using an AI assistant. As one practitioner who also helped me develop the ideas, this is informed feedback, not independent evaluation.</p>
           </div>
 
           <h3 data-editable>Limits of this approach</h3>
           <div class="prose">
             <!-- EDIT: methods / limits 1 -->
-            <p data-editable>With only two short talks and one professional reviewer, my sample is very small and was chosen by convenience, so I acknowledge that these findings cannot be generalised beyond this project. Classmates who know me may have been polite. They understand the project and how stressful it is at this time of year, and may have given answers that supported my ideas, a risk known as social desirability bias. The reviewer was not independent, because I reached them through a personal connection. A friendly reviewer may soften criticism, and I may read their feedback more favourably than a stranger's. I also coded only seven labelled images, so my claims about AI imagery rest on a small pilot, one documented case and what people told me.</p>
+            <p data-editable>With only two short talks and one professional reviewer, my sample is very small and was chosen by convenience, so I acknowledge that these findings cannot be generalised beyond this project. Classmates who know me may have been polite. They understand the project and how stressful it is at this time of year, and may have given answers that supported my ideas, a risk known as social desirability bias. The reviewer was not independent, because I reached them through a personal connection. A friendly reviewer may soften criticism, and I may read their feedback more favourably than a stranger's. I also did not collect or analyse a systematic sample of images myself, so my claims about AI imagery rest on one documented case and on what people told me.</p>
             <!-- EDIT: methods / limits 2 -->
-            <p data-editable>For a future study, with a clear schedule, I would run the visual content analysis with a second coder I trust, so we could check how closely our scores agree. I would also run an A/B test where half the participants see a real photo and the other half an AI image of the same dish, and each rates appeal and trust. The reviewer suggested the same direction: two coders, a test crossing labelled and unlabelled images with faithful and flawed ones, and a journey map for venue owners. I would be interested in withholding where each image came from until after the ratings, then asking whether participants noticed. As mentioned in Evidence, <a class="cite" href="#ref-califano-spence-2024">Califano and Spence (2024)</a> did something similar, comparing people who weren't told an image's origin with people who were. My version would need ethical approval and a debrief afterwards.</p>
+            <p data-editable>For a future study, with a clear schedule, I would run the visual content analysis with a second coder I trust, so we could check how closely our scores agree. I would also run an A/B test where half the participants see a real photo and the other half an AI image of the same dish, and each rates appeal and trust. The reviewer suggested the same direction, two coders, a test crossing labelled and unlabelled images with faithful and flawed ones, and a journey map for venue owners. I would be interested in withholding where each image came from until after the ratings, then asking whether participants noticed. As mentioned in Evidence, <a class="cite" href="#ref-califano-spence-2024">Califano and Spence (2024)</a> did something similar, comparing people who weren't told an image's origin with people who were. My version would need ethical approval and a debrief afterwards.</p>
           </div>
         </div>
       </div>
@@ -486,43 +493,17 @@
         <div class="section__body">
           <div class="prose">
             <!-- EDIT: findings / headline 1 -->
-            <p data-editable>People trusted food when they could see a real person and a real process behind it, and dismissed it when they couldn't. In the talks, an AI image was called "just a mock-up of what an AI thinks a human would find enticing instead of what's actually being produced", while a real venue earned trust because "there's a real person behind the food that's being made".</p>
+            <p data-editable>People trusted food when they could see a real person and a real process behind it, and dismissed it when they couldn't. In the talks, an AI image was called "just a mock-up of what an AI thinks a human would find enticing instead of what's actually being produced". The other venue earned trust because "there's a real person behind the food that's being made".</p>
             <!-- EDIT: findings / headline 2 -->
-            <p data-editable>The review supports the thesis, with one refinement: what matters is whether people believe an image shows what the kitchen actually makes, not simply whether it is labelled. That also marks a limit. Just Eat's labels failed on clearly flawed images; nobody here tested a label on a faithful, well-made AI image.</p>
+            <p data-editable>The review supports the thesis, with one refinement, what matters is whether people believe an image shows what the kitchen actually makes, not simply whether it is labelled. That also marks a limit. Just Eat's labels failed on clearly flawed images, nobody here tested a label on a faithful, well-made AI image.</p>
           </div>
 
-          <div class="table-wrap" role="region" aria-labelledby="coding-table-caption" tabindex="0">
-            <table class="table table--compact">
-              <caption id="coding-table-caption"><span class="table__num"></span><span data-editable>Just Eat images coded against the marker scheme (n=7, all labelled AI)</span></caption>
-              <thead>
-                <tr>
-                  <th scope="col" data-editable>Image</th>
-                  <th scope="col" data-editable>Markers seen</th>
-                  <th scope="col" data-editable>Score /8</th>
-                  <th scope="col" data-editable>Note</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row" data-editable>JE1</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-                <tr><th scope="row" data-editable>JE2</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-                <tr><th scope="row" data-editable>JE3</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-                <tr><th scope="row" data-editable>JE4</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-                <tr><th scope="row" data-editable>JE5</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-                <tr><th scope="row" data-editable>JE6</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-                <tr><th scope="row" data-editable>JE7</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="prose">
-            <!-- EDIT: findings / what the coding shows -->
-            <p data-editable>[Write here: what the coding shows]</p>
-          </div>
 
           <h3 data-editable>In their words</h3>
           <div class="quotes">
             <figure class="quote-card">
               <blockquote><p data-editable>That's not the food that's coming out of the kitchen. ... That's just a mock-up of what an AI thinks a human would find enticing instead of what's actually being produced.</p></blockquote>
-              <figcaption><span class="quote-card__who" data-editable>Classmate A, audio talk</span><span class="quote-card__shows" data-editable>It dismisses the image as a mock-up: it shows what an AI thinks is enticing, not what the kitchen makes.</span></figcaption>
+              <figcaption><span class="quote-card__who" data-editable>Classmate A, audio talk</span><span class="quote-card__shows" data-editable>it dismisses the image as a mock-up almost immediately as they as a consumerit shows what an AI thinks is enticing, not what the kitchen makes.</span></figcaption>
             </figure>
             <figure class="quote-card">
               <blockquote><p data-editable>Well, then I trust it because I know that there's a real person behind the food that's being made. But I also know that it's actually being made there, and it's not just an AI. Nobody went into an AI generator and went, give me pizza, give me a cocktail, show me a table that's nice.</p></blockquote>
@@ -530,15 +511,15 @@
             </figure>
             <figure class="quote-card">
               <blockquote><p data-editable>They only started that after I started working there. But it was so tacky. I really didn't like it.</p></blockquote>
-              <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>About a football camp's AI-generated adverts: the reaction reaches the organisation, and comes from someone who worked there.</span></figcaption>
+              <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>the reaction reaches inside the organisation, and comes from someone who worked there.</span></figcaption>
             </figure>
             <figure class="quote-card">
               <blockquote><p data-editable>There's a photographer. We have to make the drinks as we would. They're made in one go, and it's usually a drink for the weekend to pair with downstairs food, as the bar is then upstairs.</p></blockquote>
-              <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>A venue that promotes its drinks makes them for real for a photographer, so the image shows what the bar actually serves.</span></figcaption>
+              <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>a venue that promotes its drinks makes them for real for a photographer, so the image shows what the bar actually serves. As well, the reaction also (success in the local area) reaches the organisation via an influx of bookings, parties and very busy weekends, comes from someone who worked there.</span></figcaption>
             </figure>
             <figure class="quote-card">
               <blockquote><p data-editable>For me the image stopped carrying weight once I stopped believing it showed what that kitchen makes.</p></blockquote>
-              <figcaption><span class="quote-card__who" data-editable>Stakeholder reviewer</span><span class="quote-card__shows" data-editable>Speaking as a diner, the reviewer confirms the condition: belief, not polish, gives an image its weight.</span></figcaption>
+              <figcaption><span class="quote-card__who" data-editable>Stakeholder reviewer</span><span class="quote-card__shows" data-editable>Speaking as a diner, the reviewer confirms the condition, belief, not polish, gives an image its weight.</span></figcaption>
             </figure>
           </div>
 
@@ -549,7 +530,7 @@
               <div>
                 <h4 class="insight__title" data-editable>Trust seemed to follow the person behind it</h4>
                 <!-- EDIT: findings / insight 1 -->
-                <p data-editable>Both food quotes turn on the same thing: whether a real person made it. One classmate trusted a venue because "there's a real person behind the food that's being made" and "nobody went into an AI generator and went, give me pizza"; another dismissed an AI image because it was not "the food that's coming out of the kitchen". Trust here is about effort and presence, which fits research showing we judge work by the effort we believe went into it <a class="cite" href="#ref-kruger-et-al-2004">(Kruger et al., 2004)</a>. A bar that promotes its drinks does the same in practice: "There's a photographer. We have to make the drinks as we would." For design, it means provenance has to show the person and the process, not only the word "AI".</p>
+                <p data-editable>Both food quotes turn on the same thing, whether a real person made it. One classmate trusted a venue because "there's a real person behind the food that's being made" and "nobody went into an AI generator and went, give me pizza". Another dismissed an AI image because it was not "the food that's coming out of the kitchen". Trust here is about effort and Presence within the process behind the scenes which fits research showing we judge work by the effort we believe went into it <a class="cite" href="#ref-kruger-et-al-2004">(Kruger et al., 2004)</a>. A bar that promotes its drinks does the same in practice, "There's a photographer. We have to make the drinks as we would." For design, it means provenance has to show the person and the process.</p>
               </div>
             </article>
             <article class="insight">
@@ -557,13 +538,13 @@
               <div>
                 <h4 class="insight__title" data-editable>A mock-up of what a human would find enticing</h4>
                 <!-- EDIT: findings / insight 2 -->
-                <p data-editable>One classmate rejected an AI image at once: "That's just a mock-up of what an AI thinks a human would find enticing instead of what's actually being produced." There was no weighing up and no thought of ordering. The image gave them nothing to want. This is the early failure at 'perceive' and 'interpret', and it happens fast: <a class="cite" href="#ref-kahneman-2011">Kahneman (2011)</a> calls this kind of judgement System 1, which "operates automatically and quickly, with little or no effort", treating what it sees as the whole story. For design, the consumer needs to see what is actually being produced at a glance, and with that glance be able to interpret an entire experience based on previous interactions, then evaluate whether to dine at the venue or not.</p>
+                <p data-editable>One classmate rejected an AI image at once, saying "That's just a mock-up of what an AI thinks a human would find enticing instead of what's actually being produced". There was no weighing up and no thought of ordering. The image gave them nothing to want. This is the early failure at 'perceive' and 'interpret', and it happens fast. <a class="cite" href="#ref-kahneman-2011">Kahneman (2011)</a> calls this kind of judgement System 1, which "operates automatically and quickly, with little or no effort", treating what it sees as the whole story. For design, the consumer needs to see what is actually being produced at a glance, and with that glance be able to interpret an entire experience based on previous interactions, then evaluate whether to dine at the venue or not</p>
               </div>
             </article>
             <article class="insight">
               <span class="insight__num" aria-hidden="true">3</span>
               <div>
-                <h4 class="insight__title" data-editable>Tacky, and it reflects on the maker</h4>
+                <h4 class="insight__title" data-editable>Tacky and it reflect on the maker</h4>
                 <!-- EDIT: findings / insight 3 -->
                 <p data-editable>A classmate who worked at a football camp described its AI-generated children and lion mascot as "so tacky" and said "I really didn't like it", adding that the camp only started doing it after they joined. The reaction was to the organisation, not just the picture, and it came from someone on the inside.</p>
               </div>
@@ -575,7 +556,7 @@
             <!-- EDIT: findings / can show 1 -->
             <p data-editable>The Just Eat case shows that labels and checks can both be in place and still fail.</p>
             <!-- EDIT: findings / can show 2 -->
-            <p data-editable>The talks suggest people trust food when a real person and process are visible behind it, and dismiss images that look made for appeal alone.</p>
+            <p data-editable>The informal discussions suggest people trust food when a real person and process are visible behind it, and dismiss images that look glossied up for the sake of trying to promote perfect meals and environments that in turn only convery a sense of synthetic experiences lacking any foundation.</p>
             <!-- EDIT: findings / can show 3 -->
             <p data-editable>Together with the review, this makes the design direction plausible enough to prototype.</p>
           </div>
@@ -583,17 +564,17 @@
           <h3 data-editable>What it cannot show</h3>
           <div class="prose">
             <!-- EDIT: findings / cannot show 1 -->
-            <p data-editable>It cannot say how common AI food imagery is: I coded seven labelled images from one source.</p>
+            <p data-editable>It cannot say how common AI food imagery is, because I collected no image sample</p>
             <!-- EDIT: findings / cannot show 2 -->
-            <p data-editable>It cannot show that AI imagery causes a loss of trust: these are descriptions, not measured effects.</p>
+            <p data-editable>It cannot show that AI imagery causes a loss of trust in relation to actual behaviors as these are descriptions, not measured effects</p>
             <!-- EDIT: findings / cannot show 3 -->
-            <p data-editable>Two classmates and one reviewer are not diners in general.</p>
+            <p data-editable>Two classmates and one reviewer may not be the core demographic of consumers the advertisements are targeting</p>
           </div>
 
           <h3 data-editable>What this means for the design</h3>
           <div class="prose">
             <!-- EDIT: findings / means for the design -->
-            <p data-editable>Three requirements follow. First, consumers must be able to understand what an image means and what it promotes at the moment of choice, without a negative feeling arriving first. Second, the image has to carry a felt sense of process: that someone cooked this food and someone took this picture. Labelling an image as AI does not do that, which is why a label alone failed Just Eat; real photos, glimpses of the kitchen and customer photos can. Third, a venue's honesty should be visible, because the reaction reaches the maker. As the football camp example showed, a hollow image reflects on the whole organisation, even on the people who work there, so honest imagery protects the venue, not just the diner's order.</p>
+            <p data-editable>Three requirements follow. First, consumers must be able to understand what an image means and what it promotes at the moment of choice, without a negative feeling arriving first. Second, the image has to carry a felt sense of process like someone cooked this food and someone took this picture. Labelling an image as AI does not do that, which is why a label alone failed Just Eat. Real photos, glimpses of the kitchen and customer photos can. Third, a venue's honesty should be visible, because the reaction reaches the maker. As the football camp example showed, a hollow image reflects on the whole organisation, even on the people who work there, so honest imagery protects the venue, not just the consumers experience.</p>
           </div>
         </div>
       </div>
@@ -613,7 +594,7 @@
         <div class="section__body">
           <div class="prose">
             <!-- EDIT: design / intro 1 -->
-            <p data-editable>My design response is simple and budget-friendly. Independent venues use real photos or clearly stylised illustration, and never try to pass off near-realistic images from basic AI tools. Each image shows the process behind it at a glance: who took it, when, and alongside photos from customers, on the listing and on the venue's own social media and posters. This costs little, because phone cameras are now good enough to do the job. And as AI imagery spreads across media, real, simple content feels like a refreshment, letting viewers enjoy what they see without wondering whether it is slop with no meaning behind it.</p>
+            <p data-editable>My design response is simple and budget-friendly. Independent venues use real photos or clearly stylised illustration, and never try to pass off near-realistic images from basic AI tools. Each image shows the process behind it at a glance, who took it, when, and alongside photos from customers, on the listing and on the venue's own social media and posters. This costs little, because phone cameras are now good enough to do the job. And as AI imagery spreads across media, real, simple content feels like a refreshment, letting viewers enjoy what they see without wondering whether it is slop with no meaning behind it.</p>
             <!-- EDIT: design / intro 2 -->
             <p data-editable>With so much AI slop online, the real can work as a break from the fake. Showing the process at the point of decision, whether through a photo, a short video of the dish being made or a glimpse of the kitchen, gives the diner something to feel at "interpret", rather than nothing. Stylised illustration stays an option for owners who enjoy it, and because it doesn't pretend to be real, it avoids the uncanny valley <a class="cite" href="#ref-diel-et-al-2025">(Diel et al., 2025)</a>. That goes further than the bare label Article 50 requires, which Just Eat shows is not enough for clearly flawed images.</p>
           </div>
@@ -627,13 +608,13 @@
                 </div>
                 <div>
                   <h4 class="persona__name" data-editable>Ewan, 29</h4>
-                  <p class="persona__role" data-editable>Hybrid office job in Dublin; recently moved from the country and orders delivery four times a week.</p>
+                  <p class="persona__role" data-editable>Hybrid office job in Dublin, recently moved from the country and orders delivery four times a week.</p>
                 </div>
               </div>
               <dl class="persona__fields">
                 <div><dt data-editable>Goals</dt><dd data-editable>Find something good quickly, and find a local spot he can come back to.</dd></div>
                 <div><dt data-editable>Frustrations</dt><dd data-editable>Photos that look too perfect and clearly synthetic. He can't judge the quality or how a dish is plated, so scrolling through them feels like a waste of time.</dd></div>
-                <div><dt data-editable>Behaviours</dt><dd data-editable>Reads reviews and customer photos; trusts venue photos only when they look real.</dd></div>
+                <div><dt data-editable>Behaviours</dt><dd data-editable>Reads reviews and customer photos, trusts venue photos only when they look real.</dd></div>
               </dl>
               <blockquote class="persona__quote"><p data-editable>That's not the food that's coming out of the kitchen.</p></blockquote>
             </article>
@@ -650,8 +631,8 @@
               </div>
               <dl class="persona__fields">
                 <div><dt data-editable>Goals</dt><dd data-editable>Look as good online as the chains, and build a local social media following on a small budget.</dd></div>
-                <div><dt data-editable>Frustrations</dt><dd data-editable>A photographer is expensive for a small café; she's unsure what she must disclose, and feels she'd need a social media team.</dd></div>
-                <div><dt data-editable>Behaviours</dt><dd data-editable>Knows coffee inside out, but not media; takes phone photos in quiet moments.</dd></div>
+                <div><dt data-editable>Frustrations</dt><dd data-editable>A photographer is expensive for a small café, she's unsure what she must disclose, and feels she'd need a social media team.</dd></div>
+                <div><dt data-editable>Behaviours</dt><dd data-editable>Knows coffee inside out, but not media, takes phone photos in quiet moments.</dd></div>
               </dl>
               <blockquote class="persona__quote"><p data-editable>I know coffee, and I know it well. I just don't know what people want to see online.</p></blockquote>
             </article>
@@ -663,7 +644,7 @@
               <img src="images/fig-04-empathy-map.png" alt="Empathy map for Ewan, 29, in four quadrants (says, thinks, does, feels) around a central circle, with pains and gains below. He says he checks reviews, though photos decide first, and feels uneasy when an image is too polished.">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
-            <figcaption><span class="figure__num"></span><span data-editable>What Ewan says, thinks, does and feels when choosing food: he says he checks reviews, but the photo decides first.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>What Ewan says, thinks, does and feels when choosing food, he says he checks reviews, but the photo decides first.</span></figcaption>
           </figure>
           <div class="prose">
             <!-- EDIT: design / empathy map -->
@@ -676,46 +657,46 @@
               <img src="images/fig-05-journey-current.png" alt="Current-state journey map of Ewan ordering dinner across six stages: goal, perceive, interpret, act, feedback, evaluate. His mood line rises at perceive, drops at interpret, recovers slightly at act, and falls to its lowest at feedback and evaluate.">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
-            <figcaption><span class="figure__num"></span><span data-editable>Today: his mood drops at interpret, when the image gives him nothing, so he rarely goes on to act. If he orders anyway, it drops again at feedback, when the dish doesn't match.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>Today his mood drops at interpret, when the image gives him nothing, so he rarely goes on to act. If he orders anyway, it drops again at feedback, when the dish doesn't match.</span></figcaption>
           </figure>
           <div class="prose">
             <!-- EDIT: design / current journey -->
-            <p data-editable>The first drop happens in a second. An image that is too smooth is easy on the eye at first, but small errors create a feeling that something is off, and an almost-real image unsettles more than an obviously drawn one. That is processing fluency and the uncanny valley at work, and it is why Ewan scrolls past instead of ordering. The second drop comes later, on the occasions he does order: the photo set an expectation the dish couldn't meet (expectation–disconfirmation). His mood line follows the smiley-scale method from <a class="cite" href="#ref-bradley-et-al-2021">Bradley et al. (2021)</a>.</p>
+            <p data-editable>The first drop happens in a second. An image that is too smooth is easy on the eye at first, but small errors create a feeling that something is off, and an almost-real image unsettles more than an obviously drawn one. That is processing fluency and the uncanny valley at work, and it is why Ewan scrolls past instead of ordering. The second drop comes later, on the occasions he does order, the photo set an expectation the dish couldn't meet (expectation–disconfirmation). His mood line follows the smiley-scale method from <a class="cite" href="#ref-bradley-et-al-2021">Bradley et al. (2021)</a>.</p>
           </div>
           <figure class="figure">
             <a class="media figure__link" href="images/fig-06-journey-future.png" target="_blank" rel="noopener" data-placeholder="images/fig-06-journey-future.png">
               <img src="images/fig-06-journey-future.png" alt="Future-state journey map of the same order across the same six stages. His mood line stays level and positive throughout and rises at evaluate.">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
-            <figcaption><span class="figure__num"></span><span data-editable>The same order with the redesign: his mood stays steady because the image gives him something real at interpret.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>The same order with the redesign, his mood stays steady because the image gives him something real at interpret.</span></figcaption>
           </figure>
           <div class="prose">
             <!-- EDIT: design / future journey -->
-            <p data-editable>Real photos, a source line and customer photos each remove one low point. A good feeling at the point of choice matters for the venue too: in shops, pleasant feelings make people more willing to stay and spend <a class="cite" href="#ref-donovan-rossiter-1982">(Donovan &amp; Rossiter, 1982)</a>, so honest imagery could help good local places flourish. This curve is a prediction to test, not a result.</p>
+            <p data-editable>Real photos, a source line and customer photos each remove one low point. A good feeling at the point of choice matters for the venue too, in shops, pleasant feelings make people more willing to stay and spend <a class="cite" href="#ref-donovan-rossiter-1982">(Donovan &amp; Rossiter, 1982)</a>, so honest imagery could help good local places flourish. This curve is a prediction to test, not a result.</p>
           </div>
 
           <h3 data-editable>Wireframes</h3>
           <div class="figure-row">
             <figure class="figure">
               <a class="media figure__link" style="--ratio: 9 / 16" href="images/wire-01.png" target="_blank" rel="noopener" data-placeholder="images/wire-01.png">
-                <img src="images/wire-01.png" alt="[Write here: alt text, wireframe 1]">
+                <img src="images/wire-01.png" alt="Hand-drawn phone wireframe of screen 1, the listing. It shows a café name, a ticked Real photos only filter, and two dishes, each with an image box and a price. The first image has a Photographed by venue line with a date.">
                 <span class="sr-only">(opens full size in a new tab)</span>
               </a>
-              <figcaption><span class="figure__num"></span><span data-editable>Listing: each image shows its source, for example "Photographed by the venue, 2 December", with a real-photos filter.</span></figcaption>
+              <figcaption><span class="figure__num"></span><span data-editable>Listing, each image shows its source, for example "Photographed by the venue, 2 December", with a real-photos filter.</span></figcaption>
             </figure>
             <figure class="figure">
               <a class="media figure__link" style="--ratio: 9 / 16" href="images/wire-02.png" target="_blank" rel="noopener" data-placeholder="images/wire-02.png">
-                <img src="images/wire-02.png" alt="[Write here: alt text, wireframe 2]">
+                <img src="images/wire-02.png" alt="Hand-drawn phone wireframe of screen 2, the dish detail. Under a back arrow are a large image, the title and nutritional information, a Photographed by the venue line with a date, and a scrolling row of customer photos.">
                 <span class="sr-only">(opens full size in a new tab)</span>
               </a>
-              <figcaption><span class="figure__num"></span><span data-editable>Detail: who took the image and when, with customer photos of the same dish below.</span></figcaption>
+              <figcaption><span class="figure__num"></span><span data-editable>Detail, who took the image and when, with customer photos of the same dish below.</span></figcaption>
             </figure>
             <figure class="figure">
               <a class="media figure__link" style="--ratio: 9 / 16" href="images/wire-03.png" target="_blank" rel="noopener" data-placeholder="images/wire-03.png">
-                <img src="images/wire-03.png" alt="[Write here: alt text, wireframe 3]">
+                <img src="images/wire-03.png" alt="Hand-drawn phone wireframe of screen 3, after delivery. It says your order has arrived, with the time, asks Did it look like the picture? with Yes and No buttons, and offers an optional Add a photo button.">
                 <span class="sr-only">(opens full size in a new tab)</span>
               </a>
-              <figcaption><span class="figure__num"></span><span data-editable>After delivery: "Did it look like the picture?", inviting a photo that feeds back into the detail screen.</span></figcaption>
+              <figcaption><span class="figure__num"></span><span data-editable>After delivery, "Did it look like the picture?", inviting a photo that feeds back into the detail screen.</span></figcaption>
             </figure>
           </div>
           <div class="prose">
@@ -726,17 +707,17 @@
           <h3 data-editable>Wireframes: version 1 and version 2</h3>
           <figure class="figure">
             <a class="media figure__link" style="--ratio: 4 / 3" href="images/wire-v1.png" target="_blank" rel="noopener" data-placeholder="images/wire-v1.png">
-              <img src="images/wire-v1.png" alt="[Write here: alt text, version 1]">
+              <img src="images/wire-v1.png" alt="Version 1 of the listing screen, hand-drawn. A café name, a Real photos only filter, and two dishes with image boxes and prices. Only the first image has a Photographed by venue line and a date.">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
             <figcaption><span class="figure__num"></span><span data-editable>Sketched before the review.</span></figcaption>
           </figure>
           <figure class="figure">
             <a class="media figure__link" style="--ratio: 4 / 3" href="images/wire-v2.png" target="_blank" rel="noopener" data-placeholder="images/wire-v2.png">
-              <img src="images/wire-v2.png" alt="[Write here: alt text, version 2]">
+              <img src="images/wire-v2.png" alt="Version 2 of the listing screen, redrawn after the review. Each dish now has a green Verified tick and its own date. Handwritten notes say the filter is a button, a green tick appears on every real photo, and the date shows the photo is recent and real, so the customer knows what the dish should look like.">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
-            <figcaption><span class="figure__num"></span><span data-editable>Version 2: the source line fills in automatically from the upload, with a verified badge, so owners don't tag images by hand.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>Version 2, the source line fills in automatically from the upload, with a verified badge, so owners don't tag images by hand.</span></figcaption>
           </figure>
           <div class="prose">
             <h4 data-editable>What changed and why</h4>
@@ -751,7 +732,7 @@
             <p data-editable>The live site and the wireframe captions, not the images themselves, reviewed by one product manager over email on 3 December 2026.</p>
             <h4 data-editable>What they said</h4>
             <!-- EDIT: design / evaluation, what they said -->
-            <p data-editable>The reviewer's main point was that the design depends on venue owners: a source line only works if adding it costs them nothing. He also urged testing the idea with real diners and owners before building any more.</p>
+            <p data-editable>The reviewer's main point was that the design depends on venue owners, a source line only works if adding it costs them nothing. He also urged testing the idea with real diners and owners before building any more.</p>
             <blockquote class="pullquote pullquote--small">
               <p data-editable>Only if the platform does the work. … If it means tagging every image by hand, most owners will not do it.</p>
               <footer data-editable>Stakeholder reviewer</footer>
@@ -766,7 +747,29 @@
           <h3 data-editable>Spot the slop</h3>
           <div class="prose">
             <!-- EDIT: design / spot the slop intro -->
-            <p data-editable>Each pair shows one restaurant's AI-generated image next to a photo of the real dish it serves; the restaurant is not named. Pick the AI one, then reveal the answer.</p>
+            <p data-editable>Each pair shows one restaurant's AI-generated image next to a photo of the real dish it serves, the restaurant is not named. Pick the AI one, then reveal the answer.</p>
+          </div>
+          <div class="prose">
+            <h4 id="indicators-title" data-editable>Key indicators to look for</h4>
+            <!-- EDIT: design / spot the slop, key indicators line -->
+            <p data-editable>These are the key indicators I broke AI slop down into.</p>
+          </div>
+          <div class="table-wrap" role="region" aria-labelledby="indicators-title" tabindex="0">
+            <table class="table table--indicators" aria-labelledby="indicators-title">
+              <thead>
+                <tr><th scope="col" data-editable>Marker</th><th scope="col" data-editable>What to look for</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" data-editable>Symmetry</th><td data-editable>Food or plating arranged more evenly than a real kitchen would manage</td></tr>
+                <tr><th scope="row" data-editable>Gloss</th><td data-editable>The same shine on every surface, from meat to bread to sauce</td></tr>
+                <tr><th scope="row" data-editable>Lighting</th><td data-editable>Light with no clear source, or shadows that are missing or wrong</td></tr>
+                <tr><th scope="row" data-editable>Portion abundance</th><td data-editable>More food than the plate, box or price could realistically hold</td></tr>
+                <tr><th scope="row" data-editable>Texture impossibility</th><td data-editable>Surfaces with no crumb, grain or fat, so they look like plastic</td></tr>
+                <tr><th scope="row" data-editable>Hand and utensil artefacts</th><td data-editable>Cutlery melting into food, extra fingers or odd hands</td></tr>
+                <tr><th scope="row" data-editable>Text corruption</th><td data-editable>Lettering on menus, packaging or signs that isn't real words</td></tr>
+                <tr><th scope="row" data-editable>Orientation</th><td data-editable>Floating objects, or an angle or plate shape that couldn't exist</td></tr>
+              </tbody>
+            </table>
           </div>
           <div class="spot" id="spot-game">
             <noscript><p>Spot the slop needs JavaScript to run.</p></noscript>
@@ -776,9 +779,9 @@
           <h3 data-editable>How this site practises what it argues</h3>
           <div class="prose">
             <!-- EDIT: design / site design 1 -->
-            <p data-editable>The layout follows the principles the case study discusses. A 30/70 split gives each section the shape of a document or a phone screen, and sticky section numbers, a progress bar and the route map follow patterns readers already know, so they can find their way without thinking (Jakob's law; <a class="cite" href="#ref-yablonski-2024">Yablonski, 2024</a>). The Just Eat conveyor runs by itself and a back-to-top button is always there, so the site carries the complexity, not the reader (Tesler's law).</p>
+            <p data-editable>The layout follows the principles the case study discusses. A 30/70 split gives each section the shape of a document or a phone screen, and sticky section numbers, a progress bar and the route map follow patterns readers already know, so they can find their way without thinking (Jakob's law, <a class="cite" href="#ref-yablonski-2024">Yablonski, 2024</a>). The Just Eat conveyor runs by itself and a back-to-top button is always there, so the site carries the complexity, not the reader (Tesler's law).</p>
             <!-- EDIT: design / site design 2 -->
-            <p data-editable>The intro video follows <a class="cite" href="#ref-mayer-2021">Mayer's (2021)</a> multimedia principles: words with pictures, a conversational tone, and a real human voice rather than an AI one. Every image on the site is sourced in the Appendix, so the site practises the provenance it recommends.</p>
+            <p data-editable>The intro video follows <a class="cite" href="#ref-mayer-2021">Mayer's (2021)</a> multimedia principles, words with pictures, a conversational tone, and a real human voice rather than an AI one. Every image on the site is sourced in the Appendix, so the site practises the provenance it recommends.</p>
           </div>
         </div>
       </div>
@@ -799,25 +802,25 @@
           <h3 data-editable>Reflection</h3>
           <div class="prose">
             <!-- EDIT: reflection / reflection 1 -->
-            <p data-editable>[Write here: reflection, paragraph 1]</p>
+            <p data-editable>My thinking changed more than I expected. I started out treating this as case as a personal issue that only effects myself. The Just Eat case and my classmates moved me somewhere else. People responded to whether a person had made something real, and the label barely mattered. That also changed how I see the module's laws. I now read them as principles with conditions, which hold only while their hidden assumptions do or else the purpose behind the advertisement crumbles due to no foundation of skill and diligence.</p>
             <!-- EDIT: reflection / reflection 2 -->
-            <p data-editable>[Write here: reflection, paragraph 2]</p>
+            <p data-editable>If I did this again, I would schedule the visual content analysis first. It ended up only piloted on seven labelled images, so RQ1 rests on a thin base. I would also structure the site claim first, as my reviewer suggested to lead with the answer then the evidence - following barba minto Pyramid Principle <a class="cite" href="#ref-minto-2009">(Minto, 2009)</a> - and build each section around one clear story point <a class="cite" href="#ref-duarte-2019">(Duarte, 2019)</a>. I also have to name my own position. I started this project already feeling the "ick", so I went looking for distrust, and my empathy for diners is limited by that starting point <a class="cite" href="#ref-chang-arana-et-al-2022">(Chang-Arana et al., 2022)</a>.</p>
             <!-- EDIT: reflection / reflection 3 -->
-            <p data-editable>[Write here: reflection, paragraph 3]</p>
+            <p data-editable>On <a class="cite" href="#ref-arnstein-1969">Arnstein's (1969)</a> ladder, my classmates were consulted, not co-designers. The informal conversation led them to react and contribute to ideas but had no power to shape them. The reviewer also pointed out that venue owners were underserved. Pamela appears as a persona, but no real owner was asked what they could actually manage. Genuine co-design would put owners and diners in the room when the source line is designed, not after.</p>
           </div>
 
           <h3 data-editable>Ethics</h3>
           <div class="prose">
             <!-- EDIT: reflection / ethics 1, consent and anonymity -->
-            <p data-editable>[Write here: ethics, consent and anonymity]</p>
+            <p data-editable>Both classmates and the reviewer consented to their words being published. The classmate recordings are unlisted YouTube videos, viewable only by link, shown with consented cover images, the original files are stored on a google drive and deleted at time the project is graded. The restaurant whose images appear in Spot the slop is not named. The reviewer's email transcript is anonymised. He is a personal connection who also helped shape the ideas, which could colour both his review and my reading of it.</p>
             <!-- EDIT: reflection / ethics 2, how AI was used -->
-            <p data-editable>[Write here: ethics, how AI was used]</p>
+            <p data-editable>The site's code was generated with Claude Code from my own design specification, building on a web-design module I took last year, and I reviewed it throughout. I used AI to help plan the work and suggest example structuring to enure ux principles were shown to a high standard, which I adapted into my own writing. The persona profiles, empathy map and journey maps were made with AI assistance, and are listed in the Appendix. I generated no AI food images as the ones shown are Just Eat's and the restaurant's own.</p>
           </div>
 
           <h3 data-editable>Wider ethics</h3>
           <div class="prose">
             <!-- EDIT: reflection / wider ethics -->
-            <p data-editable>[Write here: wider ethics]</p>
+            <p data-editable>Cheap AI imagery puts small venues in a bind. It saves money, but it risks the trust they depend on to hold their customers and it takes some work from professional photographers. Article 50 sets a minimum, not a solution. This portfolio outlines that a label did not save Just Eat. The harm also reaches beyond food, from a football camp advertising with AI-generated children to tourists travelling to a Buckingham Palace Christmas market that never existed <a class="cite" href="#ref-thejournal-2025">(TheJournal.ie, 2025)</a>. My position is that near-realistic AI images should not be used to sell food at all, labelled or not.</p>
           </div>
         </div>
       </div>
@@ -828,8 +831,6 @@
          Alphabetical by first author, hanging indent, no numbers.
          Each entry's id is ref-author-year, e.g. ref-califano-spence-2024,
          and every in-text <a class="cite"> links to one of these ids.
-         Arnstein (1969) and TheJournal.ie (2025) are listed but not yet
-         cited in the text.
          ================================================================ -->
     <section id="references" class="section" aria-labelledby="references-title">
       <div class="container section__grid">
@@ -848,11 +849,13 @@
             <li id="ref-chang-arana-et-al-2022" data-editable>Chang-Arana, Á. M., Surma-aho, A., Hölttä-Otto, K., &amp; Sams, M. (2022). Under the umbrella: Components of empathy in psychology and design. <em>Design Science</em>, <em>8</em>, e20. <a href="https://doi.org/10.1017/dsj.2022.13">https://doi.org/10.1017/dsj.2022.13</a></li>
             <li id="ref-diel-et-al-2025" data-editable>Diel, A., Lalgi, T., Teufel, M., Bäuerle, A., &amp; MacDorman, K. F. (2025). Eerie edibles: Realism and food neophobia predict an uncanny valley in AI-generated food images. <em>Appetite</em>. <a href="https://doi.org/10.1016/j.appet.2025.107926">https://doi.org/10.1016/j.appet.2025.107926</a></li>
             <li id="ref-donovan-rossiter-1982" data-editable>Donovan, R. J., &amp; Rossiter, J. R. (1982). Store atmosphere: An environmental psychology approach. <em>Journal of Retailing</em>, <em>58</em>(1), 34–57.</li>
+            <li id="ref-duarte-2019" data-editable>Duarte, N. (2019). <em>DataStory: Explain data and inspire action through story</em>. Ideapress Publishing.</li>
             <li id="ref-european-parliament-council-2024" data-editable>European Parliament and Council. (2024). <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>, Article 50.</li>
             <li id="ref-gwilliam-2026" data-editable>Gwilliam, M. (2026, October 23). <em>Just Eat apologizes after AI turns food into literal potato jackets, tiger cubs, bacon soda</em>. Dexerto. <a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></li>
             <li id="ref-kahneman-2011" data-editable>Kahneman, D. (2011). <em>Thinking, fast and slow</em>. Farrar, Straus and Giroux.</li>
             <li id="ref-kruger-et-al-2004" data-editable>Kruger, J., Wirtz, D., Van Boven, L., &amp; Altermatt, T. W. (2004). The effort heuristic. <em>Journal of Experimental Social Psychology</em>, <em>40</em>(1), 91–98. <a href="https://doi.org/10.1016/S0022-1031(03)00065-9">https://doi.org/10.1016/S0022-1031(03)00065-9</a></li>
             <li id="ref-mayer-2021" data-editable>Mayer, R. E. (2021). <em>Multimedia learning</em> (3rd ed.). Cambridge University Press.</li>
+            <li id="ref-minto-2009" data-editable>Minto, B. (2009). <em>The pyramid principle: Logic in writing and thinking</em> (3rd ed.). Pearson.</li>
             <li id="ref-mori-2012" data-editable>Mori, M. (2012). The uncanny valley (K. F. MacDorman &amp; N. Kageki, Trans.). <em>IEEE Robotics &amp; Automation Magazine</em>, <em>19</em>(2), 98–100. <a href="https://doi.org/10.1109/MRA.2012.2192811">https://doi.org/10.1109/MRA.2012.2192811</a> (Original work published 1970)</li>
             <li id="ref-norman-2013" data-editable>Norman, D. A. (2013). <em>The design of everyday things</em> (Rev. ed.). Basic Books.</li>
             <li id="ref-oliver-1980" data-editable>Oliver, R. L. (1980). A cognitive model of the antecedents and consequences of satisfaction decisions. <em>Journal of Marketing Research</em>, <em>17</em>(4), 460–469. <a href="https://doi.org/10.1177/002224378001700405">https://doi.org/10.1177/002224378001700405</a></li>
@@ -937,7 +940,7 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <p class="wordmark wordmark--footer"><span class="hero__slop">Slop</span> on the Menu</p>
-      <p class="meta"><span data-editable>PSY1120 · Psychology of User Experience portfolio · November 2026</span> · <span data-editable>Site code generated with Claude Code from my own design; see the Appendix.</span></p>
+      <p class="meta"><span data-editable>PSY1120 · Psychology of User Experience portfolio · November 2026</span> · <span data-editable>Site code generated with Claude Code from my own design, see the Appendix.</span></p>
     </div>
   </footer>
 

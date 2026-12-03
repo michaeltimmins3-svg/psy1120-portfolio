@@ -17,7 +17,7 @@ window.SPOT_PAIRS = [
   { a: "images/spot-02-a.jpg", b: "images/spot-02-b.jpg", ai: "a", note: "AI image: from the restaurant's own social media. Real photo: the same dish.",
     altA: "Two fried eggs on diced potatoes in a black two-handled pan, set on a plate.",
     altB: "Two fried eggs with chives on diced potatoes and black pudding in a black pan." },
-  { a: "images/spot-03-a.jpg", b: "images/spot-03-b.jpg", ai: "b", note: "AI image: from the restaurant's own social media. Real photo: the same dish.",
+  { a: "images/spot-03-a.jpg", b: "images/spot-03-b.jpg", ai: "b", note: "AI image: from the restaurant's own social media. Real photo: a dish from the same restaurant.",
     altA: "Battered fish goujons with a pot of tartare sauce and chips in a metal cup, on a white plate.",
     altB: "A bowl of salad leaves with cubes of cheese and pieces of fried food, on a plate." }
 ];
