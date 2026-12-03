@@ -11,6 +11,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Click-to-play YouTube covers (intro video, classmate recordings).
+       The frame keeps its shape before, during and after playback. */
+    .yt { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-s); background: var(--night); }
+    .yt--short { aspect-ratio: 9 / 16; max-width: 360px; margin-inline: auto; }
+    .yt__play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+    .yt__play[hidden] { display: none; }
+    .yt__play:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .yt__cover { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .yt--short .yt__cover { object-fit: contain; }
+    .yt__icon { position: absolute; top: 50%; left: 50%; width: 80px; height: 80px; margin: -40px 0 0 -40px; border-radius: 50%; background: rgba(14, 26, 31, .85); box-shadow: 0 0 0 3px #fff, 0 6px 20px rgba(0, 0, 0, .35); transition: background-color .15s ease, transform .15s ease; }
+    .yt__icon::before { content: ""; position: absolute; top: 24px; left: 31px; border-style: solid; border-width: 16px 0 16px 27px; border-color: transparent transparent transparent #fff; }
+    .yt__play:hover .yt__icon, .yt__play:focus-visible .yt__icon { background: var(--accent); transform: scale(1.06); }
+    .yt__frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .yt__label { margin: .5rem 0 0; text-align: center; }
+    @media (prefers-reduced-motion: reduce) { .yt__icon { transition: none; } }
+  </style>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +57,7 @@
   <main id="main" tabindex="-1">
 
     <!-- ================================================================
-         Hero: title band, intro video, prose, visual content analysis (proposed)
+         Hero: title band, intro video, prose, visual content analysis (pilot)
          ================================================================ -->
     <section class="hero" aria-labelledby="project-title">
       <div class="hero__band">
@@ -58,12 +75,14 @@
       <div class="hero__after">
         <div class="container">
           <div class="hero__video">
-            <div class="media media--video" style="--ratio: 16 / 9" data-placeholder="Intro video · videos/intro.mp4 · 16:9">
-              <video controls preload="metadata" playsinline poster="images/intro-poster.jpg">
-                <source src="videos/intro.mp4" type="video/mp4">
-                <p>Your browser cannot play this video.</p>
-              </video>
+            <!-- Intro video: YouTube, click to play (script at the end of the page) -->
+            <div class="yt" data-yt-id="nVIt8xwp10c">
+              <button type="button" class="yt__play" aria-label="Play video: Slop on the Menu intro">
+                <img class="yt__cover" src="images/intro-poster.png" alt="">
+                <span class="yt__icon" aria-hidden="true"></span>
+              </button>
             </div>
+            <noscript><p class="meta"><a href="https://youtu.be/nVIt8xwp10c">Watch on YouTube</a></p></noscript>
             <!-- Transcript box: hidden while empty. Paste <p> paragraphs
                  inside .transcript__body and it appears. -->
             <details class="transcript">
@@ -74,14 +93,14 @@
 
           <div class="prose hero__prose">
             <!-- EDIT: hero / under video 1 -->
-            <p data-editable>I kept getting the same small "ick" from AI-generated food adverts, and wondered whether an image like that would pull me towards a restaurant or push me away. This site is a UX case study of that question, built around Just Eat's 2026 AI menu trial. My argument: a polished image only earns trust while people believe it is real, and a label alone does not win that trust back.</p>
+            <p data-editable>I kept getting the same small "ick" from AI-generated food adverts, and wondered whether an image like that would pull me towards a restaurant or push me away. This site is a UX case study of that question, built around Just Eat's 2026 AI menu trial. My argument: a polished image only earns trust while people believe it is real, and a label did not rescue clearly flawed images.</p>
             <!-- EDIT: hero / under video 2 -->
             <p data-editable>About 15 to 20 minutes, top to bottom. The interactive parts are the Just Eat conveyor, the classmate recordings and Spot the slop.</p>
           </div>
 
           <div class="specimens">
             <!-- EDIT: visual content analysis heading -->
-            <h2 id="analysis-title" class="specimens__title" data-editable>Visual content analysis (proposed)</h2>
+            <h2 id="analysis-title" class="specimens__title" data-editable>Visual content analysis (piloted on seven labelled images)</h2>
 
             <div class="prose specimens__text">
               <h3 data-editable>What a visual content analysis is</h3>
@@ -89,9 +108,9 @@
               <p data-editable>A visual content analysis would score about twelve real listing images, from platforms and independent venues, against eight visible markers. It is a case series, not a survey: it shows what AI food imagery looks like and how it is labelled, not how common it is.</p>
               <!-- EDIT: visual content analysis / what it is 2 -->
               <p data-editable>It has two limits: it cannot prove that an unlabelled image is AI, and a chosen sample cannot measure how widespread AI imagery is.</p>
-              <h3 data-editable>Why it is proposed</h3>
-              <!-- EDIT: visual content analysis / why it is proposed -->
-              <p data-editable>I ran out of time to capture and code these images, so this describes the method, not results. Reflection returns to what that cost.</p>
+              <h3 data-editable>How it was piloted</h3>
+              <!-- EDIT: visual content analysis / how it was piloted -->
+              <p data-editable>I piloted the method on the seven Just Eat images, all labelled as AI, scoring each against the eight markers. The full analysis, about twelve mixed images from platforms and independent venues with a second coder, remains future work.</p>
             </div>
           </div>
         </div>
@@ -115,7 +134,7 @@
             <!-- EDIT: overview / context 1 -->
             <p data-editable>Generative AI has made polished imagery cheap and instant, and advertisers have noticed. In food and hospitality the stakes are higher than usual, because a photo is often the only thing a diner has to judge a dish by before paying for it. In this project, "AI slop" means imagery made cheaply, at volume and without care, that misrepresents what is actually being sold. It also has a feel. Looking at it, I know something is wrong before I can say what. The image is clearly trying to tell me something, yet there is nothing behind it: no weight, no sign that anyone made it or meant it. That emptiness leaves room for the ick, a faint, almost physical unease close to the uncanny valley (<a class="cite" href="#ref-mori-2012">Mori, 2012</a>; <a class="cite" href="#ref-diel-et-al-2025">Diel et al., 2025</a>).</p>
             <!-- EDIT: overview / context 2 -->
-            <p data-editable>The clearest evidence that this is more than a matter of taste came in October 2026, when Just Eat trialled AI-generated menu images. The images were labelled as AI and had been checked, yet still showed dishes that could not exist, and Just Eat apologised and paused the trial <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a>. A label tells diners what an image is; it does not put anything behind it. If labelling and checking together still failed, the problem is not only one of disclosure.</p>
+            <p data-editable>The clearest evidence that this is more than a matter of taste came in October 2026, when Just Eat trialled AI-generated menu images. The images were labelled as AI and had been checked, yet still showed dishes that could not exist, and Just Eat apologised and paused the trial <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a>. A label tells diners what an image is; it does not put anything behind it. If labelling and checking together still failed, the problem is not only one of disclosure.</p>
           </div>
 
           <h3 data-editable>The design challenge</h3>
@@ -158,14 +177,15 @@
           <div class="prose">
             <!-- EDIT: overview / route map, how to read the site -->
             <p data-editable>Read from top to bottom: each section builds on the one before, and the interactive parts sit where they support the argument.</p>
+            <h4 data-editable>The site itself is part of the work</h4>
             <!-- EDIT: overview / route map, the site itself is part of the work -->
-            <p data-editable>[Write here: the site itself is part of the work]</p>
+            <p data-editable>This site is part of the work, not just a container for it. Its layout, navigation and video apply the same module principles the case study discusses, and the end of the Design section explains how each choice was made.</p>
           </div>
           <nav class="route" aria-labelledby="route-title">
             <ol class="route__list">
               <li><a class="route__item" href="#overview"><span class="route__num">01</span><span class="route__name" data-editable>Overview</span><span class="route__what" data-editable>The problem and who it affects.</span></a></li>
               <li><a class="route__item" href="#evidence"><span class="route__num">02</span><span class="route__name" data-editable>Evidence</span><span class="route__what" data-editable>The psychology, UX research and the Just Eat conveyor.</span></a></li>
-              <li><a class="route__item" href="#methods"><span class="route__num">03</span><span class="route__name" data-editable>Methods</span><span class="route__what" data-editable>Classmate talks, stakeholder review and the proposed image analysis.</span></a></li>
+              <li><a class="route__item" href="#methods"><span class="route__num">03</span><span class="route__name" data-editable>Methods</span><span class="route__what" data-editable>Classmate talks, stakeholder review and a pilot image analysis.</span></a></li>
               <li><a class="route__item" href="#findings"><span class="route__num">04</span><span class="route__name" data-editable>Findings</span><span class="route__what" data-editable>Quotes, three insights, and what the evidence can and cannot show.</span></a></li>
               <li><a class="route__item" href="#design"><span class="route__num">05</span><span class="route__name" data-editable>Design</span><span class="route__what" data-editable>Personas, maps, wireframes, the evaluation and Spot the slop.</span></a></li>
               <li><a class="route__item" href="#reflection"><span class="route__num">06</span><span class="route__name" data-editable>Reflection</span><span class="route__what" data-editable>What worked, what didn't, and the ethics.</span></a></li>
@@ -236,7 +256,7 @@
             <!-- EDIT: evidence / UX HCI 1 -->
             <p data-editable>HCI has long recognised that how something looks shapes how good we think it is <a class="cite" href="#ref-yablonski-2024">(Yablonski, 2024)</a>, and that experience is emotional as well as functional <a class="cite" href="#ref-norman-2013">(Norman, 2013)</a>. These accounts take authenticity for granted, and research on AI food shows how fragile it is: AI food images were rated more appealing than real ones when their origin was hidden, but rated about as appealing as real ones once it was disclosed <a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a>.</p>
             <!-- EDIT: evidence / UX HCI 2 -->
-            <p data-editable><a class="cite" href="#ref-diel-et-al-2025">Diel et al. (2025)</a> add that near-realistic, slightly flawed food images were the most unsettling, while stylised ones were not. The wider picture is contested: <a class="cite" href="#ref-raj-et-al-2026">Raj, Berg and Seamans (2026)</a> report a penalty when content is known to be AI, but others read this as favouritism for human work rather than aversion to AI. Either way, what people react to is where an image comes from, not only how it looks.</p>
+            <p data-editable><a class="cite" href="#ref-diel-et-al-2025">Diel et al. (2025)</a> add that near-realistic, slightly flawed food images were the most unsettling, while stylised ones were not. Disclosure matters beyond food too: across sixteen experiments, <a class="cite" href="#ref-raj-et-al-2026">Raj, Berg and Seamans (2026)</a> found readers rated the same creative writing lower once told it was AI-generated, and the penalty held even when human involvement was added. Either way, what people react to is where something comes from, not only how it looks.</p>
             <!-- EDIT: evidence / UX HCI 3 -->
             <p data-editable>These studies test images in isolation, not at the moment of choice inside a real listing where labels and checks are already in place. That is exactly where Just Eat failed. I would argue that authenticity, then, is not only whether an image is real, but whether it feels like there is something behind it, or whether it feels empty.</p>
           </div>
@@ -268,7 +288,7 @@
           <h3 data-editable>The Just Eat conveyor</h3>
           <div class="prose">
             <!-- EDIT: evidence / conveyor intro -->
-            <p data-editable>These images come from Just Eat's AI menu trial in October 2026 <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a>. Each was labelled as AI and checked before going live. Look at what still went wrong.</p>
+            <p data-editable>These images come from Just Eat's AI menu trial in October 2026 <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a>. Each was labelled as AI and checked before going live. Look at what still went wrong.</p>
           </div>
           <figure class="figure">
             <div class="conveyor">
@@ -277,66 +297,66 @@
               <div class="conveyor__viewport" role="region" aria-label="Just Eat conveyor, image cards" tabindex="0">
                 <ul class="conveyor__track">
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.jpg"><img src="images/conveyor-01.jpg" alt="Just Eat listing, labelled AI generated: Salt &amp; Pepper Chips, thick-cut chips with black pepper on a white plate, £4.90."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.png"><img src="images/conveyor-01.png" alt="Just Eat listing, labelled AI generated: Salt &amp; Pepper Chips, thick-cut chips with black pepper on a white plate, £4.90."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.jpg"><img src="images/conveyor-02.jpg" alt="Just Eat listing, labelled AI generated: Half Pizza in Butter, a folded fried pizza with a pat of butter melting on top, on a white plate on wooden boards."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.png"><img src="images/conveyor-02.png" alt="Just Eat listing, labelled AI generated: Half Pizza in Butter, a folded fried pizza with a pat of butter melting on top, on a white plate on wooden boards."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.jpg"><img src="images/conveyor-03.jpg" alt="Just Eat listing, labelled AI generated: Peppers Pizza, a pizza topped with whole red and green chilli peppers on a white plate."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.png"><img src="images/conveyor-03.png" alt="Just Eat listing, labelled AI generated: Peppers Pizza, a pizza topped with whole red and green chilli peppers on a white plate."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.jpg"><img src="images/conveyor-04.jpg" alt="Just Eat listing, labelled AI generated: Filled Soda, two glasses of fizzy soda with bacon, sausage and egg floating on top."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.png"><img src="images/conveyor-04.png" alt="Just Eat listing, labelled AI generated: Filled Soda, two glasses of fizzy soda with bacon, sausage and egg floating on top."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.jpg"><img src="images/conveyor-05.jpg" alt="Just Eat listing, labelled AI generated: Tiger Prawn, a bowl of sauce with chillies and peppers in which five tiger cubs sit in place of prawns."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.png"><img src="images/conveyor-05.png" alt="Just Eat listing, labelled AI generated: Tiger Prawn, a bowl of sauce with chillies and peppers in which five tiger cubs sit in place of prawns."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.jpg"><img src="images/conveyor-06.jpg" alt="Just Eat listing, labelled AI generated: Chip Muffin and Sauce in a Tray, muffin-shaped bakes made of chips with a pot of curry sauce in a foam tray."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.png"><img src="images/conveyor-06.png" alt="Just Eat listing, labelled AI generated: Chip Muffin and Sauce in a Tray, muffin-shaped bakes made of chips with a pot of curry sauce in a foam tray."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-07.jpg"><img src="images/conveyor-07.jpg" alt="Just Eat listing, labelled "Generata da IA": Cheese Roll, six sushi maki rolls with a yellow filling on a white plate, £3.50."></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-07.png"><img src="images/conveyor-07.png" alt="Just Eat listing, labelled "Generata da IA": Cheese Roll, six sushi maki rolls with a yellow filling on a white plate, £3.50."></div>
                     <p class="conveyor__src" data-editable>Just Eat AI menu trial, October 2026</p>
                   </li>
                   <!-- Duplicate set for the loop (hidden from assistive tech) -->
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.jpg"><img src="images/conveyor-01.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-01.png"><img src="images/conveyor-01.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.jpg"><img src="images/conveyor-02.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-02.png"><img src="images/conveyor-02.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.jpg"><img src="images/conveyor-03.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-03.png"><img src="images/conveyor-03.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.jpg"><img src="images/conveyor-04.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-04.png"><img src="images/conveyor-04.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.jpg"><img src="images/conveyor-05.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-05.png"><img src="images/conveyor-05.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.jpg"><img src="images/conveyor-06.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-06.png"><img src="images/conveyor-06.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                   <li class="conveyor__card conveyor__card--dup" aria-hidden="true">
-                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-07.jpg"><img src="images/conveyor-07.jpg" alt=""></div>
+                    <div class="media" style="--ratio: 4 / 3" data-placeholder="images/conveyor-07.png"><img src="images/conveyor-07.png" alt=""></div>
                     <p class="conveyor__src">Just Eat AI menu trial, October 2026</p>
                   </li>
                 </ul>
               </div>
             </div>
-            <figcaption><span class="figure__num"></span><span data-editable>Images from the Just Eat AI menu trial, as reported by Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a>.</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>Images from the Just Eat AI menu trial, as reported by Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a>.</span></figcaption>
           </figure>
         </div>
       </div>
@@ -359,10 +379,10 @@
             <p data-editable>Two small methods and one documented case, each answering a research question: the case shows what happened, the talks show how people react, and the review tests the design.</p>
           </div>
 
-          <h3 data-editable>Visual content analysis (proposed)</h3>
+          <h3 data-editable>Visual content analysis (piloted on seven labelled images)</h3>
           <div class="prose">
             <!-- EDIT: methods / visual content analysis 1 -->
-            <p data-editable>The visual content analysis at the top of the site is proposed, not completed. It would give RQ1 a wider base than one case, using the coding scheme below.</p>
+            <p data-editable>I piloted the visual content analysis on the seven Just Eat images, all labelled as AI, using the coding scheme below. The results are in Findings; a fuller analysis is future work.</p>
           </div>
 
           <aside class="coding" aria-labelledby="coding-title">
@@ -383,14 +403,13 @@
           <h3 data-editable>Talking it through with classmates</h3>
           <div class="prose">
             <!-- EDIT: methods / classmates 1 -->
-            <p data-editable>I recorded two short conversations with classmates, each under six minutes, asking deliberately provoking questions such as "As you said your bar promotes many events, when they are doing this, would someone have to make the drinks and food?". Both agreed to public use; the recordings appear as faceless video with a consented cover image of each speaker.</p>
+            <p data-editable>I recorded two short conversations with classmates, each under six minutes, asking deliberately provoking questions such as "[your real question]". Both agreed to public use; the recordings appear as faceless video with a consented cover image of each speaker.</p>
             <!-- EDIT: methods / classmates 2 -->
             <p data-editable>I listened back and picked out moments of noticing, distrust or acceptance. These were informal conversations, not an interview study.</p>
           </div>
 
-          <!-- Classmate recordings: two players, media/classmate-a.mp4 and
-               media/classmate-b.mp4. Each shows a labelled placeholder until
-               its file exists. Keep each file under 50 MB. -->
+          <!-- Classmate recordings: two YouTube videos, click to play.
+               Classmate A is a vertical Short (9:16); Classmate B is 16:9. -->
           <div class="recording">
             <blockquote class="pullquote">
               <!-- EDIT: methods / pull quote above recording -->
@@ -401,22 +420,24 @@
             <figure class="figure recording__figure">
               <div style="display: grid; gap: var(--space-m)">
                 <div>
-                  <div class="recording__player" data-placeholder="Classmate A recording · media/classmate-a.mp4">
-                    <video class="recording__video" controls preload="metadata" playsinline poster="images/classmate-a-poster.jpg">
-                      <source src="media/classmate-a.mp4" type="video/mp4">
-                      <p>Your browser cannot play this recording.</p>
-                    </video>
+                  <div class="yt yt--short" data-yt-id="9h50DdQ00-s">
+                    <button type="button" class="yt__play" aria-label="Play video: Classmate A, audio talk">
+                      <img class="yt__cover" src="images/cover-classmate-a.png" alt="">
+                      <span class="yt__icon" aria-hidden="true"></span>
+                    </button>
                   </div>
-                  <p class="meta" style="margin: .5rem 0 0" data-editable>Classmate A, audio talk</p>
+                  <noscript><p class="meta"><a href="https://youtube.com/shorts/9h50DdQ00-s">Watch on YouTube</a></p></noscript>
+                  <p class="meta yt__label" data-editable>Classmate A, audio talk</p>
                 </div>
                 <div>
-                  <div class="recording__player" data-placeholder="Classmate B recording · media/classmate-b.mp4">
-                    <video class="recording__video" controls preload="metadata" playsinline poster="images/classmate-b-poster.jpg">
-                      <source src="media/classmate-b.mp4" type="video/mp4">
-                      <p>Your browser cannot play this recording.</p>
-                    </video>
+                  <div class="yt" data-yt-id="iAKGcGzQAyE">
+                    <button type="button" class="yt__play" aria-label="Play video: Classmate B, audio talk">
+                      <img class="yt__cover" src="images/cover-classmate-b.png" alt="">
+                      <span class="yt__icon" aria-hidden="true"></span>
+                    </button>
                   </div>
-                  <p class="meta" style="margin: .5rem 0 0" data-editable>Classmate B, audio talk</p>
+                  <noscript><p class="meta"><a href="https://youtu.be/iAKGcGzQAyE">Watch on YouTube</a></p></noscript>
+                  <p class="meta yt__label" data-editable>Classmate B, audio talk</p>
                 </div>
               </div>
               <figcaption><span class="figure__num"></span><span data-editable>Two short classmate talks, audio only, shown with consented cover images.</span></figcaption>
@@ -437,15 +458,15 @@
           <h3 data-editable>Stakeholder review</h3>
           <div class="prose">
             <!-- EDIT: methods / stakeholder review -->
-            <p data-editable>A project manager with agency experience is reviewing the live site and my first wireframes by email, answering a set of questions. As one practitioner who also helped me develop the ideas, this is informed feedback, not independent evaluation.</p>
+            <p data-editable>A product manager in enterprise software reviewed the live site and the wireframe captions by email on 3 December 2026, answering six set questions; the full exchange is in the linked transcript. Because of an injury, he dictated his reply using an AI assistant. As one practitioner who also helped me develop the ideas, this is informed feedback, not independent evaluation.</p>
           </div>
 
           <h3 data-editable>Limits of this approach</h3>
           <div class="prose">
             <!-- EDIT: methods / limits 1 -->
-            <p data-editable>With only two short talks and one professional reviewer, my sample is very small and was chosen by convenience, so I acknowledge that these findings cannot be generalised beyond this project. Classmates who know me may have been polite. They understand the project and how stressful it is at this time of year, and may have given answers that supported my ideas, a risk known as social desirability bias. The reviewer was not independent, because I reached them through a personal connection. A friendly reviewer may soften criticism, and I may read their feedback more favourably than a stranger's. I also did not collect or analyse a systematic sample of images myself, so my claims about AI imagery rest on one documented case and on what people told me.</p>
+            <p data-editable>With only two short talks and one professional reviewer, my sample is very small and was chosen by convenience, so I acknowledge that these findings cannot be generalised beyond this project. Classmates who know me may have been polite. They understand the project and how stressful it is at this time of year, and may have given answers that supported my ideas, a risk known as social desirability bias. The reviewer was not independent, because I reached them through a personal connection. A friendly reviewer may soften criticism, and I may read their feedback more favourably than a stranger's. I also coded only seven labelled images, so my claims about AI imagery rest on a small pilot, one documented case and what people told me.</p>
             <!-- EDIT: methods / limits 2 -->
-            <p data-editable>For a future study, with a clear schedule, I would run the visual content analysis with a second coder I trust, so we could check how closely our scores agree. I would also run an A/B test where half the participants see a real photo and the other half an AI image of the same dish, and each rates appeal and trust. I would be interested in withholding where each image came from until after the ratings, then asking whether participants noticed. As mentioned in Evidence, <a class="cite" href="#ref-califano-spence-2024">Califano and Spence (2024)</a> did something similar, comparing people who weren't told an image's origin with people who were. My version would need ethical approval and a debrief afterwards.</p>
+            <p data-editable>For a future study, with a clear schedule, I would run the visual content analysis with a second coder I trust, so we could check how closely our scores agree. I would also run an A/B test where half the participants see a real photo and the other half an AI image of the same dish, and each rates appeal and trust. The reviewer suggested the same direction: two coders, a test crossing labelled and unlabelled images with faithful and flawed ones, and a journey map for venue owners. I would be interested in withholding where each image came from until after the ratings, then asking whether participants noticed. As mentioned in Evidence, <a class="cite" href="#ref-califano-spence-2024">Califano and Spence (2024)</a> did something similar, comparing people who weren't told an image's origin with people who were. My version would need ethical approval and a debrief afterwards.</p>
           </div>
         </div>
       </div>
@@ -467,7 +488,34 @@
             <!-- EDIT: findings / headline 1 -->
             <p data-editable>People trusted food when they could see a real person and a real process behind it, and dismissed it when they couldn't. In the talks, an AI image was called "just a mock-up of what an AI thinks a human would find enticing instead of what's actually being produced", while a real venue earned trust because "there's a real person behind the food that's being made".</p>
             <!-- EDIT: findings / headline 2 -->
-            <p data-editable>[Write here: headline, paragraph 2]</p>
+            <p data-editable>The review supports the thesis, with one refinement: what matters is whether people believe an image shows what the kitchen actually makes, not simply whether it is labelled. That also marks a limit. Just Eat's labels failed on clearly flawed images; nobody here tested a label on a faithful, well-made AI image.</p>
+          </div>
+
+          <div class="table-wrap" role="region" aria-labelledby="coding-table-caption" tabindex="0">
+            <table class="table table--compact">
+              <caption id="coding-table-caption"><span class="table__num"></span><span data-editable>Just Eat images coded against the marker scheme (n=7, all labelled AI)</span></caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-editable>Image</th>
+                  <th scope="col" data-editable>Markers seen</th>
+                  <th scope="col" data-editable>Score /8</th>
+                  <th scope="col" data-editable>Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" data-editable>JE1</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+                <tr><th scope="row" data-editable>JE2</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+                <tr><th scope="row" data-editable>JE3</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+                <tr><th scope="row" data-editable>JE4</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+                <tr><th scope="row" data-editable>JE5</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+                <tr><th scope="row" data-editable>JE6</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+                <tr><th scope="row" data-editable>JE7</th><td data-editable>[ ]</td><td data-editable>[ ]</td><td data-editable>[ ]</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="prose">
+            <!-- EDIT: findings / what the coding shows -->
+            <p data-editable>[Write here: what the coding shows]</p>
           </div>
 
           <h3 data-editable>In their words</h3>
@@ -489,8 +537,8 @@
               <figcaption><span class="quote-card__who" data-editable>Classmate B, audio talk</span><span class="quote-card__shows" data-editable>A venue that promotes its drinks makes them for real for a photographer, so the image shows what the bar actually serves.</span></figcaption>
             </figure>
             <figure class="quote-card">
-              <blockquote><p data-editable>[Write here: quote 6]</p></blockquote>
-              <figcaption><span class="quote-card__who" data-editable>Stakeholder reviewer</span><span class="quote-card__shows" data-editable>[Write here: what this quote shows]</span></figcaption>
+              <blockquote><p data-editable>For me the image stopped carrying weight once I stopped believing it showed what that kitchen makes.</p></blockquote>
+              <figcaption><span class="quote-card__who" data-editable>Stakeholder reviewer</span><span class="quote-card__shows" data-editable>Speaking as a diner, the reviewer confirms the condition: belief, not polish, gives an image its weight.</span></figcaption>
             </figure>
           </div>
 
@@ -499,7 +547,7 @@
             <article class="insight">
               <span class="insight__num" aria-hidden="true">1</span>
               <div>
-                <h4 class="insight__title" data-editable>Trust follows the person behind it</h4>
+                <h4 class="insight__title" data-editable>Trust seemed to follow the person behind it</h4>
                 <!-- EDIT: findings / insight 1 -->
                 <p data-editable>Both food quotes turn on the same thing: whether a real person made it. One classmate trusted a venue because "there's a real person behind the food that's being made" and "nobody went into an AI generator and went, give me pizza"; another dismissed an AI image because it was not "the food that's coming out of the kitchen". Trust here is about effort and presence, which fits research showing we judge work by the effort we believe went into it <a class="cite" href="#ref-kruger-et-al-2004">(Kruger et al., 2004)</a>. A bar that promotes its drinks does the same in practice: "There's a photographer. We have to make the drinks as we would." For design, it means provenance has to show the person and the process, not only the word "AI".</p>
               </div>
@@ -535,7 +583,7 @@
           <h3 data-editable>What it cannot show</h3>
           <div class="prose">
             <!-- EDIT: findings / cannot show 1 -->
-            <p data-editable>It cannot say how common AI food imagery is, because I collected no image sample.</p>
+            <p data-editable>It cannot say how common AI food imagery is: I coded seven labelled images from one source.</p>
             <!-- EDIT: findings / cannot show 2 -->
             <p data-editable>It cannot show that AI imagery causes a loss of trust: these are descriptions, not measured effects.</p>
             <!-- EDIT: findings / cannot show 3 -->
@@ -567,7 +615,7 @@
             <!-- EDIT: design / intro 1 -->
             <p data-editable>My design response is simple and budget-friendly. Independent venues use real photos or clearly stylised illustration, and never try to pass off near-realistic images from basic AI tools. Each image shows the process behind it at a glance: who took it, when, and alongside photos from customers, on the listing and on the venue's own social media and posters. This costs little, because phone cameras are now good enough to do the job. And as AI imagery spreads across media, real, simple content feels like a refreshment, letting viewers enjoy what they see without wondering whether it is slop with no meaning behind it.</p>
             <!-- EDIT: design / intro 2 -->
-            <p data-editable>With so much AI slop online, the real can work as a break from the fake. Showing the process at the point of decision, whether through a photo, a short video of the dish being made or a glimpse of the kitchen, gives the diner something to feel at "interpret", rather than nothing. Stylised illustration stays an option for owners who enjoy it, and because it doesn't pretend to be real, it avoids the uncanny valley <a class="cite" href="#ref-diel-et-al-2025">(Diel et al., 2025)</a>. That goes further than the bare label Article 50 requires, which Just Eat shows is not enough on its own.</p>
+            <p data-editable>With so much AI slop online, the real can work as a break from the fake. Showing the process at the point of decision, whether through a photo, a short video of the dish being made or a glimpse of the kitchen, gives the diner something to feel at "interpret", rather than nothing. Stylised illustration stays an option for owners who enjoy it, and because it doesn't pretend to be real, it avoids the uncanny valley <a class="cite" href="#ref-diel-et-al-2025">(Diel et al., 2025)</a>. That goes further than the bare label Article 50 requires, which Just Eat shows is not enough for clearly flawed images.</p>
           </div>
 
           <h3 data-editable>Personas</h3>
@@ -575,7 +623,7 @@
             <article class="persona">
               <div class="persona__head">
                 <div class="persona__portrait" data-initials="P1">
-                  <img src="images/persona-01.png" alt="[Write here: alt text, persona 1 portrait]">
+                  <img src="images/persona-01.png" alt="Placeholder profile image for Ewan">
                 </div>
                 <div>
                   <h4 class="persona__name" data-editable>Ewan, 29</h4>
@@ -593,7 +641,7 @@
             <article class="persona">
               <div class="persona__head">
                 <div class="persona__portrait" data-initials="P2">
-                  <img src="images/persona-02.png" alt="[Write here: alt text, persona 2 portrait]">
+                  <img src="images/persona-02.png" alt="Placeholder profile image for Pamela">
                 </div>
                 <div>
                   <h4 class="persona__name" data-editable>Pamela, 42</h4>
@@ -688,37 +736,29 @@
               <img src="images/wire-v2.png" alt="[Write here: alt text, version 2]">
               <span class="sr-only">(opens full size in a new tab)</span>
             </a>
-            <figcaption><span class="figure__num"></span><span data-editable>[Write here: version 2 caption]</span></figcaption>
+            <figcaption><span class="figure__num"></span><span data-editable>Version 2: the source line fills in automatically from the upload, with a verified badge, so owners don't tag images by hand.</span></figcaption>
           </figure>
           <div class="prose">
             <h4 data-editable>What changed and why</h4>
             <!-- EDIT: design / what changed and why -->
-            <p data-editable>[Write here: what changed and why]</p>
+            <p data-editable>The reviewer's sharpest point was that owners will only show the process if the platform does the work. In version 2, the source line fills in automatically when a photo is uploaded, and verified photos get a badge. By Tesler's law the complexity still exists, but now the platform carries it, not Pamela.</p>
           </div>
 
           <h3 data-editable>Evaluation (stakeholder review)</h3>
           <div class="prose eval">
             <h4 data-editable>What was evaluated</h4>
             <!-- EDIT: design / evaluation, what was evaluated -->
-            <p data-editable>[Write here: what was evaluated]</p>
+            <p data-editable>The live site and the wireframe captions, not the images themselves, reviewed by one product manager over email on 3 December 2026.</p>
             <h4 data-editable>What they said</h4>
             <!-- EDIT: design / evaluation, what they said -->
-            <p data-editable>[Write here: what they said, paragraph]</p>
+            <p data-editable>The reviewer's main point was that the design depends on venue owners: a source line only works if adding it costs them nothing. He also urged testing the idea with real diners and owners before building any more.</p>
             <blockquote class="pullquote pullquote--small">
-              <p data-editable>[Write here: reviewer quote]</p>
+              <p data-editable>Only if the platform does the work. … If it means tagging every image by hand, most owners will not do it.</p>
               <footer data-editable>Stakeholder reviewer</footer>
             </blockquote>
             <h4 data-editable>What I changed</h4>
             <!-- EDIT: design / evaluation, what I changed -->
-            <p data-editable>[Write here: what I changed, paragraph]</p>
-          </div>
-
-          <h3 data-editable>How this site practises what it argues</h3>
-          <div class="prose">
-            <!-- EDIT: design / site design 1 -->
-            <p data-editable>[Write here: site design, paragraph 1]</p>
-            <!-- EDIT: design / site design 2 -->
-            <p data-editable>[Write here: site design, paragraph 2]</p>
+            <p data-editable>I moved the work from the owner to the platform in version 2. The next step is testing version 2 with owners and diners before adding anything else.</p>
           </div>
 
           <!-- Spot the slop: the pairs live in js/spot-pairs.js.
@@ -726,12 +766,20 @@
           <h3 data-editable>Spot the slop</h3>
           <div class="prose">
             <!-- EDIT: design / spot the slop intro -->
-            <p data-editable>Each pair shows one real photo and one AI image of the same kind of dish. The real photos are from a local café, which I have not named. Pick the AI one, then reveal the answer. In one study, people found AI food images easy to spot <a class="cite" href="#ref-califano-spence-2024">(Califano &amp; Spence, 2024)</a>. See whether you do.</p>
+            <p data-editable>Each pair shows one restaurant's AI-generated image next to a photo of the real dish it serves; the restaurant is not named. Pick the AI one, then reveal the answer.</p>
           </div>
           <div class="spot" id="spot-game">
             <noscript><p>Spot the slop needs JavaScript to run.</p></noscript>
           </div>
           <p class="spot__note" data-editable>This is a demonstration of the detection test, not data.</p>
+
+          <h3 data-editable>How this site practises what it argues</h3>
+          <div class="prose">
+            <!-- EDIT: design / site design 1 -->
+            <p data-editable>The layout follows the principles the case study discusses. A 30/70 split gives each section the shape of a document or a phone screen, and sticky section numbers, a progress bar and the route map follow patterns readers already know, so they can find their way without thinking (Jakob's law; <a class="cite" href="#ref-yablonski-2024">Yablonski, 2024</a>). The Just Eat conveyor runs by itself and a back-to-top button is always there, so the site carries the complexity, not the reader (Tesler's law).</p>
+            <!-- EDIT: design / site design 2 -->
+            <p data-editable>The intro video follows <a class="cite" href="#ref-mayer-2021">Mayer's (2021)</a> multimedia principles: words with pictures, a conversational tone, and a real human voice rather than an AI one. Every image on the site is sourced in the Appendix, so the site practises the provenance it recommends.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -780,8 +828,8 @@
          Alphabetical by first author, hanging indent, no numbers.
          Each entry's id is ref-author-year, e.g. ref-califano-spence-2024,
          and every in-text <a class="cite"> links to one of these ids.
-         Arnstein (1969) and Mayer (2009) are listed for the Reflection and
-         site design text, which will cite them.
+         Arnstein (1969) and TheJournal.ie (2025) are listed but not yet
+         cited in the text.
          ================================================================ -->
     <section id="references" class="section" aria-labelledby="references-title">
       <div class="container section__grid">
@@ -801,15 +849,16 @@
             <li id="ref-diel-et-al-2025" data-editable>Diel, A., Lalgi, T., Teufel, M., Bäuerle, A., &amp; MacDorman, K. F. (2025). Eerie edibles: Realism and food neophobia predict an uncanny valley in AI-generated food images. <em>Appetite</em>. <a href="https://doi.org/10.1016/j.appet.2025.107926">https://doi.org/10.1016/j.appet.2025.107926</a></li>
             <li id="ref-donovan-rossiter-1982" data-editable>Donovan, R. J., &amp; Rossiter, J. R. (1982). Store atmosphere: An environmental psychology approach. <em>Journal of Retailing</em>, <em>58</em>(1), 34–57.</li>
             <li id="ref-european-parliament-council-2024" data-editable>European Parliament and Council. (2024). <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>, Article 50.</li>
+            <li id="ref-gwilliam-2026" data-editable>Gwilliam, M. (2026, October 23). <em>Just Eat apologizes after AI turns food into literal potato jackets, tiger cubs, bacon soda</em>. Dexerto. <a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></li>
             <li id="ref-kahneman-2011" data-editable>Kahneman, D. (2011). <em>Thinking, fast and slow</em>. Farrar, Straus and Giroux.</li>
             <li id="ref-kruger-et-al-2004" data-editable>Kruger, J., Wirtz, D., Van Boven, L., &amp; Altermatt, T. W. (2004). The effort heuristic. <em>Journal of Experimental Social Psychology</em>, <em>40</em>(1), 91–98. <a href="https://doi.org/10.1016/S0022-1031(03)00065-9">https://doi.org/10.1016/S0022-1031(03)00065-9</a></li>
-            <li id="ref-mayer-2009" data-editable>Mayer, R. E. (2009). <em>Multimedia learning</em> (2nd ed.). Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511811678">https://doi.org/10.1017/CBO9780511811678</a></li>
+            <li id="ref-mayer-2021" data-editable>Mayer, R. E. (2021). <em>Multimedia learning</em> (3rd ed.). Cambridge University Press.</li>
             <li id="ref-mori-2012" data-editable>Mori, M. (2012). The uncanny valley (K. F. MacDorman &amp; N. Kageki, Trans.). <em>IEEE Robotics &amp; Automation Magazine</em>, <em>19</em>(2), 98–100. <a href="https://doi.org/10.1109/MRA.2012.2192811">https://doi.org/10.1109/MRA.2012.2192811</a> (Original work published 1970)</li>
             <li id="ref-norman-2013" data-editable>Norman, D. A. (2013). <em>The design of everyday things</em> (Rev. ed.). Basic Books.</li>
             <li id="ref-oliver-1980" data-editable>Oliver, R. L. (1980). A cognitive model of the antecedents and consequences of satisfaction decisions. <em>Journal of Marketing Research</em>, <em>17</em>(4), 460–469. <a href="https://doi.org/10.1177/002224378001700405">https://doi.org/10.1177/002224378001700405</a></li>
-            <li id="ref-patel-2026" data-editable>Patel, R. (2026, October 23). <em>Just Eat apologizes after AI turns food into literal potato jackets, tiger cubs, bacon soda</em>. Dexerto. <a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></li>
-            <li id="ref-raj-et-al-2026" data-editable>Raj, M., Berg, J. M., &amp; Seamans, R. (2026). [Full title]. <em>Journal of Experimental Psychology</em>. [Volume, issue, pages]</li>
+            <li id="ref-raj-et-al-2026" data-editable>Raj, M., Berg, J. M., &amp; Seamans, R. (2026). The artificial intelligence disclosure penalty: Humans persistently devalue AI-generated creative writing. <em>Journal of Experimental Psychology: General</em>, <em>155</em>(4), 896–915. <a href="https://doi.org/10.1037/xge0001889">https://doi.org/10.1037/xge0001889</a></li>
             <li id="ref-reber-et-al-2004" data-editable>Reber, R., Schwarz, N., &amp; Winkielman, P. (2004). Processing fluency and aesthetic pleasure: Is beauty in the perceiver's processing experience? <em>Personality and Social Psychology Review</em>, <em>8</em>(4), 364–382. <a href="https://doi.org/10.1207/s15327957pspr0804_3">https://doi.org/10.1207/s15327957pspr0804_3</a></li>
+            <li id="ref-thejournal-2025" data-editable>TheJournal.ie. (2025, November). <em>Tourists have flocked to a 'Christmas market' outside Buckingham Palace, but it's not real</em>. <a href="https://www.thejournal.ie/article.php?id=6882497">https://www.thejournal.ie/article.php?id=6882497</a></li>
             <li id="ref-yablonski-2024" data-editable>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products and services</em> (2nd ed.). O'Reilly Media.</li>
           </ul>
         </div>
@@ -836,19 +885,22 @@
               <thead>
                 <tr>
                   <th scope="col" data-editable>Asset</th>
-                  <th scope="col" data-editable>Tool</th>
-                  <th scope="col" data-editable>Prompt</th>
-                  <th scope="col" data-editable>Date</th>
+                  <th scope="col" data-editable>How it was made</th>
+                  <th scope="col" data-editable>Agreed use</th>
                   <th scope="col" data-editable>Where used</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row" data-editable>images/spot-01-[a or b].jpg</th><td data-editable>[tool]</td><td data-editable>[prompt]</td><td data-editable>[date]</td><td data-editable>Spot the slop, pair 1 (AI image)</td></tr>
-                <tr><th scope="row" data-editable>images/spot-02-[a or b].jpg</th><td data-editable>[tool]</td><td data-editable>[prompt]</td><td data-editable>[date]</td><td data-editable>Spot the slop, pair 2 (AI image)</td></tr>
-                <tr><th scope="row" data-editable>images/spot-03-[a or b].jpg</th><td data-editable>[tool]</td><td data-editable>[prompt]</td><td data-editable>[date]</td><td data-editable>Spot the slop, pair 3 (AI image)</td></tr>
+                <tr><th scope="row" data-editable>Persona profiles (Ewan, Pamela)</th><td data-editable>Text generated with AI assistance, adapted by me</td><td data-editable>As agreed with the module lecturer</td><td data-editable>Design, Personas</td></tr>
+                <tr><th scope="row" data-editable>Empathy map (fig-04)</th><td data-editable>Generated with AI assistance</td><td data-editable>As agreed with the module lecturer</td><td data-editable>Design</td></tr>
+                <tr><th scope="row" data-editable>Current journey map (fig-05)</th><td data-editable>Generated with AI assistance</td><td data-editable>As agreed with the module lecturer</td><td data-editable>Design</td></tr>
+                <tr><th scope="row" data-editable>Future journey map (fig-06)</th><td data-editable>Generated with AI assistance</td><td data-editable>As agreed with the module lecturer</td><td data-editable>Design</td></tr>
+                <tr><th scope="row" data-editable>Framework figure (fig-01)</th><td data-editable>[AI-assisted or made by me]</td><td data-editable></td><td data-editable>Evidence</td></tr>
               </tbody>
             </table>
           </div>
+
+          <p class="meta" data-editable>The persona portraits are plain placeholders. No AI food images were generated for this site; the AI images shown are Just Eat's and the restaurant's own, listed in the screenshot sources.</p>
 
           <h3 data-editable>Screenshot sources</h3>
           <div class="table-wrap" role="region" aria-labelledby="screens-caption" tabindex="0">
@@ -863,13 +915,16 @@
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row" data-editable>images/conveyor-01.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
-                <tr><th scope="row" data-editable>images/conveyor-02.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
-                <tr><th scope="row" data-editable>images/conveyor-03.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
-                <tr><th scope="row" data-editable>images/conveyor-04.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
-                <tr><th scope="row" data-editable>images/conveyor-05.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
-                <tr><th scope="row" data-editable>images/conveyor-06.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
-                <tr><th scope="row" data-editable>images/conveyor-07.jpg</th><td data-editable>Dexerto <a class="cite" href="#ref-patel-2026">(Patel, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-01.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-02.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-03.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-04.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-05.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-06.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/conveyor-07.png</th><td data-editable>Dexerto <a class="cite" href="#ref-gwilliam-2026">(Gwilliam, 2026)</a></td><td data-editable><a href="https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/">https://www.dexerto.com/food/just-eat-apologizes-after-ai-turns-food-into-literal-potato-jackets-tiger-cubs-bacon-soda-3421330/</a></td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/spot-01-b.jpg</th><td data-editable>The restaurant's own social media (not named)</td><td data-editable>[URL]</td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/spot-02-a.jpg</th><td data-editable>The restaurant's own social media (not named)</td><td data-editable>[URL]</td><td data-editable>[date]</td></tr>
+                <tr><th scope="row" data-editable>images/spot-03-b.jpg</th><td data-editable>The restaurant's own social media (not named)</td><td data-editable>[URL]</td><td data-editable>[date]</td></tr>
               </tbody>
             </table>
           </div>
@@ -890,5 +945,63 @@
 
   <script src="js/spot-pairs.js"></script>
   <script src="js/main.js"></script>
+  <script>
+    /* Click-to-play YouTube covers. Nothing loads from YouTube until the
+       viewer presses play. On click the cover is swapped for a
+       youtube-nocookie embed that starts at once; when the video ends the
+       YouTube IFrame API reports it, the embed is removed and the cover
+       and play button come back. */
+    (function () {
+      var boxes = Array.prototype.slice.call(document.querySelectorAll('.yt[data-yt-id]'));
+      if (!boxes.length) return;
+      var api = null;
+      function loadApi() {
+        if (api) return api;
+        api = new Promise(function (resolve) {
+          if (window.YT && window.YT.Player) { resolve(); return; }
+          var previous = window.onYouTubeIframeAPIReady;
+          window.onYouTubeIframeAPIReady = function () { if (previous) previous(); resolve(); };
+          var s = document.createElement('script');
+          s.src = 'https://www.youtube.com/iframe_api';
+          s.async = true;
+          document.head.appendChild(s);
+        });
+        return api;
+      }
+      boxes.forEach(function (box) {
+        var button = box.querySelector('.yt__play');
+        if (!button) return;
+        button.addEventListener('click', function () {
+          var params = 'autoplay=1&rel=0&playsinline=1&enablejsapi=1';
+          if (/^https?:$/.test(window.location.protocol)) params += '&origin=' + encodeURIComponent(window.location.origin);
+          var frame = document.createElement('iframe');
+          frame.className = 'yt__frame';
+          frame.src = 'https://www.youtube-nocookie.com/embed/' + box.getAttribute('data-yt-id') + '?' + params;
+          frame.title = button.getAttribute('aria-label').replace(/^Play video: /, '');
+          frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+          frame.setAttribute('allowfullscreen', '');
+          button.hidden = true;
+          box.appendChild(frame);
+          frame.focus();
+          var done = false;
+          function reset() {
+            if (done) return;
+            done = true;
+            if (frame.parentNode) frame.parentNode.removeChild(frame);
+            button.hidden = false;
+            button.focus();
+          }
+          loadApi().then(function () {
+            if (done) return;
+            new window.YT.Player(frame, {
+              events: {
+                onStateChange: function (e) { if (e.data === window.YT.PlayerState.ENDED) reset(); }
+              }
+            });
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
